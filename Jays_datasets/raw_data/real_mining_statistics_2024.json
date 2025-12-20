@@ -1,0 +1,38 @@
+{
+  "copper": {
+    "global_production_2023": 22000000,
+    "top_producers": {
+      "Chile": 5300000,
+      "Peru": 2400000,
+      "China": 1700000,
+      "Congo": 1600000,
+      "USA": 1200000,
+      "Zambia": 763287
+    },
+    "price_2024": 8500
+  },
+  "cobalt": {
+    "global_production_2023": 190000,
+    "top_producers": {
+      "Congo": 130000,
+      "Russia": 7500,
+      "Australia": 5600,
+      "Philippines": 4600,
+      "Cuba": 3500,
+      "Zambia": 2900
+    },
+    "price_2024": 45000
+  },
+  "gold": {
+    "global_production_2023": 3100,
+    "top_producers": {
+      "China": 370,
+      "Australia": 310,
+      "Russia": 300,
+      "USA": 170,
+      "Canada": 170,
+      "Zambia": 2.5
+    },
+    "price_2024": 60000000
+  }
+}

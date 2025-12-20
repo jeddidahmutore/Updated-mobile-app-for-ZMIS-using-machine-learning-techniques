@@ -1,0 +1,7 @@
+company_id,report_date,mineral_type,quantity_produced,unit,market_price
+1,2024-01-15,Copper,1500.5,MT,8500.00
+1,2024-01-22,Copper,1750.3,MT,8600.00
+2,2024-01-15,Cobalt,500.2,MT,35000.00
+2,2024-01-22,Cobalt,550.8,MT,35200.00
+3,2024-01-15,Gold,25.5,kg,58000.00
+3,2024-01-22,Gold,28.3,kg,58500.00

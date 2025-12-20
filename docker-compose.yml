@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgis/postgis:15-3.3
+    environment:
+      POSTGRES_DB: zmis_db
+      POSTGRES_USER: zmis_user
+      POSTGRES_PASSWORD: zmis_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/setup.sql:/docker-entrypoint-initdb.d/setup.sql
+
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    environment:
+      DB_HOST: postgres
+      DB_NAME: zmis_db
+      DB_USER: zmis_user
+      DB_PASSWORD: zmis_password
+      FLASK_ENV: development
+    depends_on:
+      - postgres
+    volumes:
+      - ./backend:/app
+      - ./backend/uploads:/app/uploads
+
+volumes:
+  postgres_data:

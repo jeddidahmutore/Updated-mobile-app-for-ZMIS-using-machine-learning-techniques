@@ -1,0 +1,711 @@
+date,mine,company,mineral,production_mt,country,province
+2020-01-01,Kansanshi,First Quantum,Copper,26879.42566105642,Zambia,North-Western
+2020-02-01,Kansanshi,First Quantum,Copper,22311.339656765773,Zambia,North-Western
+2020-03-01,Kansanshi,First Quantum,Copper,22082.948569364504,Zambia,North-Western
+2020-04-01,Kansanshi,First Quantum,Copper,18261.04790727163,Zambia,North-Western
+2020-05-01,Kansanshi,First Quantum,Copper,19430.136641695157,Zambia,North-Western
+2020-06-01,Kansanshi,First Quantum,Copper,19762.498731465887,Zambia,North-Western
+2020-07-01,Kansanshi,First Quantum,Copper,23323.0667376307,Zambia,North-Western
+2020-08-01,Kansanshi,First Quantum,Copper,18686.1635058771,Zambia,North-Western
+2020-09-01,Kansanshi,First Quantum,Copper,17263.606171856634,Zambia,North-Western
+2020-10-01,Kansanshi,First Quantum,Copper,15059.888217499996,Zambia,North-Western
+2020-11-01,Kansanshi,First Quantum,Copper,19598.109240485068,Zambia,North-Western
+2020-12-01,Kansanshi,First Quantum,Copper,22467.14012539807,Zambia,North-Western
+2021-01-01,Kansanshi,First Quantum,Copper,20123.87389462756,Zambia,North-Western
+2021-02-01,Kansanshi,First Quantum,Copper,21553.829199311713,Zambia,North-Western
+2021-03-01,Kansanshi,First Quantum,Copper,15666.079771279881,Zambia,North-Western
+2021-04-01,Kansanshi,First Quantum,Copper,19313.311273461943,Zambia,North-Western
+2021-05-01,Kansanshi,First Quantum,Copper,20660.89616649628,Zambia,North-Western
+2021-06-01,Kansanshi,First Quantum,Copper,19238.392646679844,Zambia,North-Western
+2021-07-01,Kansanshi,First Quantum,Copper,21803.437638228537,Zambia,North-Western
+2021-08-01,Kansanshi,First Quantum,Copper,23395.446010875905,Zambia,North-Western
+2021-09-01,Kansanshi,First Quantum,Copper,17835.09804826297,Zambia,North-Western
+2021-10-01,Kansanshi,First Quantum,Copper,19852.423522695655,Zambia,North-Western
+2021-11-01,Kansanshi,First Quantum,Copper,19163.025269355367,Zambia,North-Western
+2021-12-01,Kansanshi,First Quantum,Copper,17626.958057339718,Zambia,North-Western
+2022-01-01,Kansanshi,First Quantum,Copper,18376.77582296009,Zambia,North-Western
+2022-02-01,Kansanshi,First Quantum,Copper,19961.260195261875,Zambia,North-Western
+2022-03-01,Kansanshi,First Quantum,Copper,18379.95223826544,Zambia,North-Western
+2022-04-01,Kansanshi,First Quantum,Copper,22521.53713560335,Zambia,North-Western
+2022-05-01,Kansanshi,First Quantum,Copper,16539.028846864858,Zambia,North-Western
+2022-06-01,Kansanshi,First Quantum,Copper,22572.84474708428,Zambia,North-Western
+2022-07-01,Kansanshi,First Quantum,Copper,20263.014410009386,Zambia,North-Western
+2022-08-01,Kansanshi,First Quantum,Copper,20962.15401213121,Zambia,North-Western
+2022-09-01,Kansanshi,First Quantum,Copper,21868.340260464454,Zambia,North-Western
+2022-10-01,Kansanshi,First Quantum,Copper,16425.938887311768,Zambia,North-Western
+2022-11-01,Kansanshi,First Quantum,Copper,18032.382542876694,Zambia,North-Western
+2022-12-01,Kansanshi,First Quantum,Copper,16791.897971504604,Zambia,North-Western
+2023-01-01,Kansanshi,First Quantum,Copper,22326.508130092763,Zambia,North-Western
+2023-02-01,Kansanshi,First Quantum,Copper,20601.892752488817,Zambia,North-Western
+2023-03-01,Kansanshi,First Quantum,Copper,23255.382567513654,Zambia,North-Western
+2023-04-01,Kansanshi,First Quantum,Copper,17139.079669579933,Zambia,North-Western
+2023-05-01,Kansanshi,First Quantum,Copper,22662.410273208283,Zambia,North-Western
+2023-06-01,Kansanshi,First Quantum,Copper,20342.366609779598,Zambia,North-Western
+2023-07-01,Kansanshi,First Quantum,Copper,22851.010061277713,Zambia,North-Western
+2023-08-01,Kansanshi,First Quantum,Copper,20774.44451642249,Zambia,North-Western
+2023-09-01,Kansanshi,First Quantum,Copper,22870.830455917498,Zambia,North-Western
+2023-10-01,Kansanshi,First Quantum,Copper,19794.428134058297,Zambia,North-Western
+2023-11-01,Kansanshi,First Quantum,Copper,21763.633580805763,Zambia,North-Western
+2023-12-01,Kansanshi,First Quantum,Copper,19052.68218032794,Zambia,North-Western
+2024-01-01,Kansanshi,First Quantum,Copper,16481.642562858957,Zambia,North-Western
+2024-02-01,Kansanshi,First Quantum,Copper,25329.886012755374,Zambia,North-Western
+2024-03-01,Kansanshi,First Quantum,Copper,18145.63996020099,Zambia,North-Western
+2024-04-01,Kansanshi,First Quantum,Copper,27340.07356376905,Zambia,North-Western
+2024-05-01,Kansanshi,First Quantum,Copper,17918.681315230675,Zambia,North-Western
+2024-06-01,Kansanshi,First Quantum,Copper,18299.92640633912,Zambia,North-Western
+2024-07-01,Kansanshi,First Quantum,Copper,23581.353052986073,Zambia,North-Western
+2024-08-01,Kansanshi,First Quantum,Copper,19064.967103742347,Zambia,North-Western
+2024-09-01,Kansanshi,First Quantum,Copper,19022.745006466175,Zambia,North-Western
+2024-10-01,Kansanshi,First Quantum,Copper,19877.417074310983,Zambia,North-Western
+2024-11-01,Kansanshi,First Quantum,Copper,24544.417423782575,Zambia,North-Western
+2024-12-01,Kansanshi,First Quantum,Copper,21847.314799483058,Zambia,North-Western
+2025-01-01,Kansanshi,First Quantum,Copper,23020.60070461661,Zambia,North-Western
+2025-02-01,Kansanshi,First Quantum,Copper,23056.391357250057,Zambia,North-Western
+2025-03-01,Kansanshi,First Quantum,Copper,18720.60368685105,Zambia,North-Western
+2025-04-01,Kansanshi,First Quantum,Copper,20586.57617331064,Zambia,North-Western
+2025-05-01,Kansanshi,First Quantum,Copper,14337.244189673023,Zambia,North-Western
+2025-06-01,Kansanshi,First Quantum,Copper,23547.157932160317,Zambia,North-Western
+2025-07-01,Kansanshi,First Quantum,Copper,20650.491018741744,Zambia,North-Western
+2025-08-01,Kansanshi,First Quantum,Copper,19104.995907268047,Zambia,North-Western
+2025-09-01,Kansanshi,First Quantum,Copper,18870.79044845003,Zambia,North-Western
+2025-10-01,Kansanshi,First Quantum,Copper,17182.155507530828,Zambia,North-Western
+2025-11-01,Kansanshi,First Quantum,Copper,18358.3122277274,Zambia,North-Western
+2020-01-01,Mopani,Mopani Copper Mines,Copper,6437.871563734712,Zambia,Copperbelt
+2020-02-01,Mopani,Mopani Copper Mines,Copper,8033.977423640078,Zambia,Copperbelt
+2020-03-01,Mopani,Mopani Copper Mines,Copper,7001.5266346707085,Zambia,Copperbelt
+2020-04-01,Mopani,Mopani Copper Mines,Copper,7955.6043811597,Zambia,Copperbelt
+2020-05-01,Mopani,Mopani Copper Mines,Copper,7626.038225252501,Zambia,Copperbelt
+2020-06-01,Mopani,Mopani Copper Mines,Copper,7972.474959278132,Zambia,Copperbelt
+2020-07-01,Mopani,Mopani Copper Mines,Copper,8652.608653027273,Zambia,Copperbelt
+2020-08-01,Mopani,Mopani Copper Mines,Copper,7761.654124811416,Zambia,Copperbelt
+2020-09-01,Mopani,Mopani Copper Mines,Copper,7550.640546115478,Zambia,Copperbelt
+2020-10-01,Mopani,Mopani Copper Mines,Copper,7096.722145597297,Zambia,Copperbelt
+2020-11-01,Mopani,Mopani Copper Mines,Copper,7407.428417223241,Zambia,Copperbelt
+2020-12-01,Mopani,Mopani Copper Mines,Copper,6819.295214312879,Zambia,Copperbelt
+2021-01-01,Mopani,Mopani Copper Mines,Copper,6159.1966493598875,Zambia,Copperbelt
+2021-02-01,Mopani,Mopani Copper Mines,Copper,6809.795594675012,Zambia,Copperbelt
+2021-03-01,Mopani,Mopani Copper Mines,Copper,9863.1684022883,Zambia,Copperbelt
+2021-04-01,Mopani,Mopani Copper Mines,Copper,7983.834001259785,Zambia,Copperbelt
+2021-05-01,Mopani,Mopani Copper Mines,Copper,8277.287494777933,Zambia,Copperbelt
+2021-06-01,Mopani,Mopani Copper Mines,Copper,6729.344005613474,Zambia,Copperbelt
+2021-07-01,Mopani,Mopani Copper Mines,Copper,7756.041607165316,Zambia,Copperbelt
+2021-08-01,Mopani,Mopani Copper Mines,Copper,8154.760889085777,Zambia,Copperbelt
+2021-09-01,Mopani,Mopani Copper Mines,Copper,7370.12664458497,Zambia,Copperbelt
+2021-10-01,Mopani,Mopani Copper Mines,Copper,6590.0969973176825,Zambia,Copperbelt
+2021-11-01,Mopani,Mopani Copper Mines,Copper,6884.544763542051,Zambia,Copperbelt
+2021-12-01,Mopani,Mopani Copper Mines,Copper,6951.558055277197,Zambia,Copperbelt
+2022-01-01,Mopani,Mopani Copper Mines,Copper,7240.910894071633,Zambia,Copperbelt
+2022-02-01,Mopani,Mopani Copper Mines,Copper,7714.454840510545,Zambia,Copperbelt
+2022-03-01,Mopani,Mopani Copper Mines,Copper,9291.081897589702,Zambia,Copperbelt
+2022-04-01,Mopani,Mopani Copper Mines,Copper,6041.588687174954,Zambia,Copperbelt
+2022-05-01,Mopani,Mopani Copper Mines,Copper,7503.6874157253005,Zambia,Copperbelt
+2022-06-01,Mopani,Mopani Copper Mines,Copper,6818.159240818479,Zambia,Copperbelt
+2022-07-01,Mopani,Mopani Copper Mines,Copper,7350.519004886027,Zambia,Copperbelt
+2022-08-01,Mopani,Mopani Copper Mines,Copper,6989.187658755799,Zambia,Copperbelt
+2022-09-01,Mopani,Mopani Copper Mines,Copper,5228.727850435909,Zambia,Copperbelt
+2022-10-01,Mopani,Mopani Copper Mines,Copper,7444.519487781001,Zambia,Copperbelt
+2022-11-01,Mopani,Mopani Copper Mines,Copper,5515.051656415615,Zambia,Copperbelt
+2022-12-01,Mopani,Mopani Copper Mines,Copper,7774.9101340644065,Zambia,Copperbelt
+2023-01-01,Mopani,Mopani Copper Mines,Copper,7469.284874525963,Zambia,Copperbelt
+2023-02-01,Mopani,Mopani Copper Mines,Copper,9318.553007363593,Zambia,Copperbelt
+2023-03-01,Mopani,Mopani Copper Mines,Copper,7116.997105759661,Zambia,Copperbelt
+2023-04-01,Mopani,Mopani Copper Mines,Copper,6046.245775318029,Zambia,Copperbelt
+2023-05-01,Mopani,Mopani Copper Mines,Copper,7200.164507996059,Zambia,Copperbelt
+2023-06-01,Mopani,Mopani Copper Mines,Copper,6178.614950671263,Zambia,Copperbelt
+2023-07-01,Mopani,Mopani Copper Mines,Copper,8145.813686978401,Zambia,Copperbelt
+2023-08-01,Mopani,Mopani Copper Mines,Copper,6375.052842059177,Zambia,Copperbelt
+2023-09-01,Mopani,Mopani Copper Mines,Copper,8154.144848450672,Zambia,Copperbelt
+2023-10-01,Mopani,Mopani Copper Mines,Copper,7981.833104248017,Zambia,Copperbelt
+2023-11-01,Mopani,Mopani Copper Mines,Copper,7862.807424085643,Zambia,Copperbelt
+2023-12-01,Mopani,Mopani Copper Mines,Copper,7813.708798573261,Zambia,Copperbelt
+2024-01-01,Mopani,Mopani Copper Mines,Copper,9931.000243793198,Zambia,Copperbelt
+2024-02-01,Mopani,Mopani Copper Mines,Copper,8906.07805616261,Zambia,Copperbelt
+2024-03-01,Mopani,Mopani Copper Mines,Copper,7883.7056397865335,Zambia,Copperbelt
+2024-04-01,Mopani,Mopani Copper Mines,Copper,7495.442416903241,Zambia,Copperbelt
+2024-05-01,Mopani,Mopani Copper Mines,Copper,8269.051232698033,Zambia,Copperbelt
+2024-06-01,Mopani,Mopani Copper Mines,Copper,8403.298248783649,Zambia,Copperbelt
+2024-07-01,Mopani,Mopani Copper Mines,Copper,6565.602643773241,Zambia,Copperbelt
+2024-08-01,Mopani,Mopani Copper Mines,Copper,6922.105108106136,Zambia,Copperbelt
+2024-09-01,Mopani,Mopani Copper Mines,Copper,6727.059843128881,Zambia,Copperbelt
+2024-10-01,Mopani,Mopani Copper Mines,Copper,7211.716027939626,Zambia,Copperbelt
+2024-11-01,Mopani,Mopani Copper Mines,Copper,8834.39636170412,Zambia,Copperbelt
+2024-12-01,Mopani,Mopani Copper Mines,Copper,7567.175540398315,Zambia,Copperbelt
+2025-01-01,Mopani,Mopani Copper Mines,Copper,8093.691745284402,Zambia,Copperbelt
+2025-02-01,Mopani,Mopani Copper Mines,Copper,6268.242715744573,Zambia,Copperbelt
+2025-03-01,Mopani,Mopani Copper Mines,Copper,5745.30988357804,Zambia,Copperbelt
+2025-04-01,Mopani,Mopani Copper Mines,Copper,7296.973598941345,Zambia,Copperbelt
+2025-05-01,Mopani,Mopani Copper Mines,Copper,7279.983280434348,Zambia,Copperbelt
+2025-06-01,Mopani,Mopani Copper Mines,Copper,5808.859366822634,Zambia,Copperbelt
+2025-07-01,Mopani,Mopani Copper Mines,Copper,5798.876502527664,Zambia,Copperbelt
+2025-08-01,Mopani,Mopani Copper Mines,Copper,7884.809849897089,Zambia,Copperbelt
+2025-09-01,Mopani,Mopani Copper Mines,Copper,6698.469580012804,Zambia,Copperbelt
+2025-10-01,Mopani,Mopani Copper Mines,Copper,7487.311787634491,Zambia,Copperbelt
+2025-11-01,Mopani,Mopani Copper Mines,Copper,8582.394195852505,Zambia,Copperbelt
+2020-01-01,Lumwana,Barrick Lumwana,Copper,12226.320496669721,Zambia,North-Western
+2020-02-01,Lumwana,Barrick Lumwana,Copper,11331.879930298945,Zambia,North-Western
+2020-03-01,Lumwana,Barrick Lumwana,Copper,11075.86676899483,Zambia,North-Western
+2020-04-01,Lumwana,Barrick Lumwana,Copper,12084.094724171733,Zambia,North-Western
+2020-05-01,Lumwana,Barrick Lumwana,Copper,12176.801777333381,Zambia,North-Western
+2020-06-01,Lumwana,Barrick Lumwana,Copper,10222.078276555048,Zambia,North-Western
+2020-07-01,Lumwana,Barrick Lumwana,Copper,11442.047229110492,Zambia,North-Western
+2020-08-01,Lumwana,Barrick Lumwana,Copper,8026.38708966895,Zambia,North-Western
+2020-09-01,Lumwana,Barrick Lumwana,Copper,10517.10604825484,Zambia,North-Western
+2020-10-01,Lumwana,Barrick Lumwana,Copper,10639.459561063837,Zambia,North-Western
+2020-11-01,Lumwana,Barrick Lumwana,Copper,10996.459082924493,Zambia,North-Western
+2020-12-01,Lumwana,Barrick Lumwana,Copper,9842.728116668257,Zambia,North-Western
+2021-01-01,Lumwana,Barrick Lumwana,Copper,11903.304801730581,Zambia,North-Western
+2021-02-01,Lumwana,Barrick Lumwana,Copper,9331.214445332098,Zambia,North-Western
+2021-03-01,Lumwana,Barrick Lumwana,Copper,10393.749430713116,Zambia,North-Western
+2021-04-01,Lumwana,Barrick Lumwana,Copper,12543.237763327337,Zambia,North-Western
+2021-05-01,Lumwana,Barrick Lumwana,Copper,11282.642493402353,Zambia,North-Western
+2021-06-01,Lumwana,Barrick Lumwana,Copper,10970.754784320294,Zambia,North-Western
+2021-07-01,Lumwana,Barrick Lumwana,Copper,12742.675876495307,Zambia,North-Western
+2021-08-01,Lumwana,Barrick Lumwana,Copper,11457.55950246731,Zambia,North-Western
+2021-09-01,Lumwana,Barrick Lumwana,Copper,14649.528279210506,Zambia,North-Western
+2021-10-01,Lumwana,Barrick Lumwana,Copper,10816.418188732487,Zambia,North-Western
+2021-11-01,Lumwana,Barrick Lumwana,Copper,10744.827788894676,Zambia,North-Western
+2021-12-01,Lumwana,Barrick Lumwana,Copper,10800.833793447913,Zambia,North-Western
+2022-01-01,Lumwana,Barrick Lumwana,Copper,10120.956680923859,Zambia,North-Western
+2022-02-01,Lumwana,Barrick Lumwana,Copper,10722.87769523007,Zambia,North-Western
+2022-03-01,Lumwana,Barrick Lumwana,Copper,11682.61556344107,Zambia,North-Western
+2022-04-01,Lumwana,Barrick Lumwana,Copper,10121.786367358813,Zambia,North-Western
+2022-05-01,Lumwana,Barrick Lumwana,Copper,11305.8171100965,Zambia,North-Western
+2022-06-01,Lumwana,Barrick Lumwana,Copper,9429.074513193631,Zambia,North-Western
+2022-07-01,Lumwana,Barrick Lumwana,Copper,9319.575100433898,Zambia,North-Western
+2022-08-01,Lumwana,Barrick Lumwana,Copper,9391.254873251226,Zambia,North-Western
+2022-09-01,Lumwana,Barrick Lumwana,Copper,12904.665570333931,Zambia,North-Western
+2022-10-01,Lumwana,Barrick Lumwana,Copper,10602.356424983102,Zambia,North-Western
+2022-11-01,Lumwana,Barrick Lumwana,Copper,11696.819331803415,Zambia,North-Western
+2022-12-01,Lumwana,Barrick Lumwana,Copper,9731.566349746392,Zambia,North-Western
+2023-01-01,Lumwana,Barrick Lumwana,Copper,9057.05460409326,Zambia,North-Western
+2023-02-01,Lumwana,Barrick Lumwana,Copper,9920.443365372346,Zambia,North-Western
+2023-03-01,Lumwana,Barrick Lumwana,Copper,10506.915022021132,Zambia,North-Western
+2023-04-01,Lumwana,Barrick Lumwana,Copper,11210.198654573558,Zambia,North-Western
+2023-05-01,Lumwana,Barrick Lumwana,Copper,9705.890843032885,Zambia,North-Western
+2023-06-01,Lumwana,Barrick Lumwana,Copper,10346.220508745395,Zambia,North-Western
+2023-07-01,Lumwana,Barrick Lumwana,Copper,12177.891450244046,Zambia,North-Western
+2023-08-01,Lumwana,Barrick Lumwana,Copper,9206.79063916185,Zambia,North-Western
+2023-09-01,Lumwana,Barrick Lumwana,Copper,8185.412103478109,Zambia,North-Western
+2023-10-01,Lumwana,Barrick Lumwana,Copper,10605.579171057056,Zambia,North-Western
+2023-11-01,Lumwana,Barrick Lumwana,Copper,10615.96065671428,Zambia,North-Western
+2023-12-01,Lumwana,Barrick Lumwana,Copper,11471.371575568479,Zambia,North-Western
+2024-01-01,Lumwana,Barrick Lumwana,Copper,9618.21917587702,Zambia,North-Western
+2024-02-01,Lumwana,Barrick Lumwana,Copper,12027.637332847924,Zambia,North-Western
+2024-03-01,Lumwana,Barrick Lumwana,Copper,12442.115732248854,Zambia,North-Western
+2024-04-01,Lumwana,Barrick Lumwana,Copper,11923.762058594835,Zambia,North-Western
+2024-05-01,Lumwana,Barrick Lumwana,Copper,11989.865951612823,Zambia,North-Western
+2024-06-01,Lumwana,Barrick Lumwana,Copper,11728.233187751952,Zambia,North-Western
+2024-07-01,Lumwana,Barrick Lumwana,Copper,11598.025830514061,Zambia,North-Western
+2024-08-01,Lumwana,Barrick Lumwana,Copper,11212.417331427185,Zambia,North-Western
+2024-09-01,Lumwana,Barrick Lumwana,Copper,10148.518228906793,Zambia,North-Western
+2024-10-01,Lumwana,Barrick Lumwana,Copper,8374.300973394244,Zambia,North-Western
+2024-11-01,Lumwana,Barrick Lumwana,Copper,8650.788591817845,Zambia,North-Western
+2024-12-01,Lumwana,Barrick Lumwana,Copper,10056.950390864535,Zambia,North-Western
+2025-01-01,Lumwana,Barrick Lumwana,Copper,8767.373076387039,Zambia,North-Western
+2025-02-01,Lumwana,Barrick Lumwana,Copper,10411.39384397696,Zambia,North-Western
+2025-03-01,Lumwana,Barrick Lumwana,Copper,10790.446254478056,Zambia,North-Western
+2025-04-01,Lumwana,Barrick Lumwana,Copper,10394.135456329434,Zambia,North-Western
+2025-05-01,Lumwana,Barrick Lumwana,Copper,8294.797687018934,Zambia,North-Western
+2025-06-01,Lumwana,Barrick Lumwana,Copper,11306.986643924327,Zambia,North-Western
+2025-07-01,Lumwana,Barrick Lumwana,Copper,12266.663227859903,Zambia,North-Western
+2025-08-01,Lumwana,Barrick Lumwana,Copper,8227.474422265812,Zambia,North-Western
+2025-09-01,Lumwana,Barrick Lumwana,Copper,10473.264782020107,Zambia,North-Western
+2025-10-01,Lumwana,Barrick Lumwana,Copper,9718.355197702647,Zambia,North-Western
+2025-11-01,Lumwana,Barrick Lumwana,Copper,8222.110122468395,Zambia,North-Western
+2020-01-01,Konkola,KCM,Copper,14307.1996516373,Zambia,Copperbelt
+2020-02-01,Konkola,KCM,Copper,10424.277595656033,Zambia,Copperbelt
+2020-03-01,Konkola,KCM,Copper,13541.663066065305,Zambia,Copperbelt
+2020-04-01,Konkola,KCM,Copper,12899.110886797036,Zambia,Copperbelt
+2020-05-01,Konkola,KCM,Copper,12694.980355837963,Zambia,Copperbelt
+2020-06-01,Konkola,KCM,Copper,13414.972107898635,Zambia,Copperbelt
+2020-07-01,Konkola,KCM,Copper,13710.16609592898,Zambia,Copperbelt
+2020-08-01,Konkola,KCM,Copper,12935.15736559536,Zambia,Copperbelt
+2020-09-01,Konkola,KCM,Copper,10882.532350933043,Zambia,Copperbelt
+2020-10-01,Konkola,KCM,Copper,12711.834476157315,Zambia,Copperbelt
+2020-11-01,Konkola,KCM,Copper,11282.174324902566,Zambia,Copperbelt
+2020-12-01,Konkola,KCM,Copper,17097.715977394066,Zambia,Copperbelt
+2021-01-01,Konkola,KCM,Copper,13659.112395923417,Zambia,Copperbelt
+2021-02-01,Konkola,KCM,Copper,10320.342788291387,Zambia,Copperbelt
+2021-03-01,Konkola,KCM,Copper,12244.040238127087,Zambia,Copperbelt
+2021-04-01,Konkola,KCM,Copper,13855.775015668107,Zambia,Copperbelt
+2021-05-01,Konkola,KCM,Copper,13472.54787875294,Zambia,Copperbelt
+2021-06-01,Konkola,KCM,Copper,15392.516788425679,Zambia,Copperbelt
+2021-07-01,Konkola,KCM,Copper,14512.044376033844,Zambia,Copperbelt
+2021-08-01,Konkola,KCM,Copper,9973.065970422873,Zambia,Copperbelt
+2021-09-01,Konkola,KCM,Copper,11765.199631688902,Zambia,Copperbelt
+2021-10-01,Konkola,KCM,Copper,11954.938856949946,Zambia,Copperbelt
+2021-11-01,Konkola,KCM,Copper,11307.37315333769,Zambia,Copperbelt
+2021-12-01,Konkola,KCM,Copper,12591.036362847135,Zambia,Copperbelt
+2022-01-01,Konkola,KCM,Copper,11072.03750857359,Zambia,Copperbelt
+2022-02-01,Konkola,KCM,Copper,10615.28850722209,Zambia,Copperbelt
+2022-03-01,Konkola,KCM,Copper,12903.162203814045,Zambia,Copperbelt
+2022-04-01,Konkola,KCM,Copper,13034.434973304013,Zambia,Copperbelt
+2022-05-01,Konkola,KCM,Copper,14811.659495370144,Zambia,Copperbelt
+2022-06-01,Konkola,KCM,Copper,11931.88782183368,Zambia,Copperbelt
+2022-07-01,Konkola,KCM,Copper,12574.700449385806,Zambia,Copperbelt
+2022-08-01,Konkola,KCM,Copper,16130.07674449673,Zambia,Copperbelt
+2022-09-01,Konkola,KCM,Copper,11480.911473905473,Zambia,Copperbelt
+2022-10-01,Konkola,KCM,Copper,7456.109825910526,Zambia,Copperbelt
+2022-11-01,Konkola,KCM,Copper,13280.090924947255,Zambia,Copperbelt
+2022-12-01,Konkola,KCM,Copper,11534.41434685171,Zambia,Copperbelt
+2023-01-01,Konkola,KCM,Copper,11820.556112451475,Zambia,Copperbelt
+2023-02-01,Konkola,KCM,Copper,14210.271186159882,Zambia,Copperbelt
+2023-03-01,Konkola,KCM,Copper,9862.115727153063,Zambia,Copperbelt
+2023-04-01,Konkola,KCM,Copper,13013.19468564996,Zambia,Copperbelt
+2023-05-01,Konkola,KCM,Copper,12600.76241338145,Zambia,Copperbelt
+2023-06-01,Konkola,KCM,Copper,11138.433490583335,Zambia,Copperbelt
+2023-07-01,Konkola,KCM,Copper,14222.327168513233,Zambia,Copperbelt
+2023-08-01,Konkola,KCM,Copper,11284.967596998444,Zambia,Copperbelt
+2023-09-01,Konkola,KCM,Copper,14473.446926101196,Zambia,Copperbelt
+2023-10-01,Konkola,KCM,Copper,13185.674317568086,Zambia,Copperbelt
+2023-11-01,Konkola,KCM,Copper,12331.148350927864,Zambia,Copperbelt
+2023-12-01,Konkola,KCM,Copper,12373.094825768565,Zambia,Copperbelt
+2024-01-01,Konkola,KCM,Copper,11653.295233257795,Zambia,Copperbelt
+2024-02-01,Konkola,KCM,Copper,12782.695539107253,Zambia,Copperbelt
+2024-03-01,Konkola,KCM,Copper,10437.783527903743,Zambia,Copperbelt
+2024-04-01,Konkola,KCM,Copper,10182.389148187016,Zambia,Copperbelt
+2024-05-01,Konkola,KCM,Copper,11013.781976223376,Zambia,Copperbelt
+2024-06-01,Konkola,KCM,Copper,9340.749065328539,Zambia,Copperbelt
+2024-07-01,Konkola,KCM,Copper,12983.138124255978,Zambia,Copperbelt
+2024-08-01,Konkola,KCM,Copper,9259.117484123886,Zambia,Copperbelt
+2024-09-01,Konkola,KCM,Copper,12554.704339092701,Zambia,Copperbelt
+2024-10-01,Konkola,KCM,Copper,10808.098417871237,Zambia,Copperbelt
+2024-11-01,Konkola,KCM,Copper,14516.150155952108,Zambia,Copperbelt
+2024-12-01,Konkola,KCM,Copper,14215.702896978317,Zambia,Copperbelt
+2025-01-01,Konkola,KCM,Copper,13420.966158229758,Zambia,Copperbelt
+2025-02-01,Konkola,KCM,Copper,13456.66612290043,Zambia,Copperbelt
+2025-03-01,Konkola,KCM,Copper,11005.393652690378,Zambia,Copperbelt
+2025-04-01,Konkola,KCM,Copper,10273.93752407137,Zambia,Copperbelt
+2025-05-01,Konkola,KCM,Copper,11665.259973132326,Zambia,Copperbelt
+2025-06-01,Konkola,KCM,Copper,12364.753167467921,Zambia,Copperbelt
+2025-07-01,Konkola,KCM,Copper,11402.010446382566,Zambia,Copperbelt
+2025-08-01,Konkola,KCM,Copper,11281.362960521754,Zambia,Copperbelt
+2025-09-01,Konkola,KCM,Copper,12202.528697913545,Zambia,Copperbelt
+2025-10-01,Konkola,KCM,Copper,13397.982670728392,Zambia,Copperbelt
+2025-11-01,Konkola,KCM,Copper,12650.275663945684,Zambia,Copperbelt
+2020-01-01,Chibuluma,Chibuluma Mines,Copper,1239.1366078015153,Zambia,Copperbelt
+2020-02-01,Chibuluma,Chibuluma Mines,Copper,1683.3548560594138,Zambia,Copperbelt
+2020-03-01,Chibuluma,Chibuluma Mines,Copper,1545.1073335090887,Zambia,Copperbelt
+2020-04-01,Chibuluma,Chibuluma Mines,Copper,1605.684205000177,Zambia,Copperbelt
+2020-05-01,Chibuluma,Chibuluma Mines,Copper,1292.887802844494,Zambia,Copperbelt
+2020-06-01,Chibuluma,Chibuluma Mines,Copper,1774.0923583223662,Zambia,Copperbelt
+2020-07-01,Chibuluma,Chibuluma Mines,Copper,1496.6000401869783,Zambia,Copperbelt
+2020-08-01,Chibuluma,Chibuluma Mines,Copper,1512.8656530755914,Zambia,Copperbelt
+2020-09-01,Chibuluma,Chibuluma Mines,Copper,1365.5164943275936,Zambia,Copperbelt
+2020-10-01,Chibuluma,Chibuluma Mines,Copper,1373.629226945186,Zambia,Copperbelt
+2020-11-01,Chibuluma,Chibuluma Mines,Copper,1379.8687319338692,Zambia,Copperbelt
+2020-12-01,Chibuluma,Chibuluma Mines,Copper,1447.0988566926128,Zambia,Copperbelt
+2021-01-01,Chibuluma,Chibuluma Mines,Copper,1754.5411063412828,Zambia,Copperbelt
+2021-02-01,Chibuluma,Chibuluma Mines,Copper,1247.0830702461237,Zambia,Copperbelt
+2021-03-01,Chibuluma,Chibuluma Mines,Copper,1348.0320561282858,Zambia,Copperbelt
+2021-04-01,Chibuluma,Chibuluma Mines,Copper,1821.5465887886494,Zambia,Copperbelt
+2021-05-01,Chibuluma,Chibuluma Mines,Copper,1458.6028257021806,Zambia,Copperbelt
+2021-06-01,Chibuluma,Chibuluma Mines,Copper,1724.2909197371496,Zambia,Copperbelt
+2021-07-01,Chibuluma,Chibuluma Mines,Copper,1512.3906931786294,Zambia,Copperbelt
+2021-08-01,Chibuluma,Chibuluma Mines,Copper,1481.3789985670371,Zambia,Copperbelt
+2021-09-01,Chibuluma,Chibuluma Mines,Copper,1393.5040076325533,Zambia,Copperbelt
+2021-10-01,Chibuluma,Chibuluma Mines,Copper,1486.954981913491,Zambia,Copperbelt
+2021-11-01,Chibuluma,Chibuluma Mines,Copper,1913.9034778340035,Zambia,Copperbelt
+2021-12-01,Chibuluma,Chibuluma Mines,Copper,1429.2152609503805,Zambia,Copperbelt
+2022-01-01,Chibuluma,Chibuluma Mines,Copper,1410.630588695062,Zambia,Copperbelt
+2022-02-01,Chibuluma,Chibuluma Mines,Copper,1543.4101165166182,Zambia,Copperbelt
+2022-03-01,Chibuluma,Chibuluma Mines,Copper,1440.0975863213682,Zambia,Copperbelt
+2022-04-01,Chibuluma,Chibuluma Mines,Copper,1725.4973140540428,Zambia,Copperbelt
+2022-05-01,Chibuluma,Chibuluma Mines,Copper,1441.904360755393,Zambia,Copperbelt
+2022-06-01,Chibuluma,Chibuluma Mines,Copper,1408.462536880407,Zambia,Copperbelt
+2022-07-01,Chibuluma,Chibuluma Mines,Copper,1574.595415630555,Zambia,Copperbelt
+2022-08-01,Chibuluma,Chibuluma Mines,Copper,1355.5959008537247,Zambia,Copperbelt
+2022-09-01,Chibuluma,Chibuluma Mines,Copper,1883.5903211570167,Zambia,Copperbelt
+2022-10-01,Chibuluma,Chibuluma Mines,Copper,1652.8328117742901,Zambia,Copperbelt
+2022-11-01,Chibuluma,Chibuluma Mines,Copper,1587.9173397247027,Zambia,Copperbelt
+2022-12-01,Chibuluma,Chibuluma Mines,Copper,1554.183491913449,Zambia,Copperbelt
+2023-01-01,Chibuluma,Chibuluma Mines,Copper,1301.8246975481654,Zambia,Copperbelt
+2023-02-01,Chibuluma,Chibuluma Mines,Copper,1647.996220119869,Zambia,Copperbelt
+2023-03-01,Chibuluma,Chibuluma Mines,Copper,1322.8060874650164,Zambia,Copperbelt
+2023-04-01,Chibuluma,Chibuluma Mines,Copper,1660.8201185208638,Zambia,Copperbelt
+2023-05-01,Chibuluma,Chibuluma Mines,Copper,1673.0250642198232,Zambia,Copperbelt
+2023-06-01,Chibuluma,Chibuluma Mines,Copper,1609.2461308037718,Zambia,Copperbelt
+2023-07-01,Chibuluma,Chibuluma Mines,Copper,1390.2496637584193,Zambia,Copperbelt
+2023-08-01,Chibuluma,Chibuluma Mines,Copper,1627.7635789489323,Zambia,Copperbelt
+2023-09-01,Chibuluma,Chibuluma Mines,Copper,1582.0340353713239,Zambia,Copperbelt
+2023-10-01,Chibuluma,Chibuluma Mines,Copper,1525.6349259910853,Zambia,Copperbelt
+2023-11-01,Chibuluma,Chibuluma Mines,Copper,1625.8650128746558,Zambia,Copperbelt
+2023-12-01,Chibuluma,Chibuluma Mines,Copper,1402.2512204318255,Zambia,Copperbelt
+2024-01-01,Chibuluma,Chibuluma Mines,Copper,1374.7009457076133,Zambia,Copperbelt
+2024-02-01,Chibuluma,Chibuluma Mines,Copper,1626.1365094126515,Zambia,Copperbelt
+2024-03-01,Chibuluma,Chibuluma Mines,Copper,1490.8996543162305,Zambia,Copperbelt
+2024-04-01,Chibuluma,Chibuluma Mines,Copper,1708.2007188891723,Zambia,Copperbelt
+2024-05-01,Chibuluma,Chibuluma Mines,Copper,1435.2452171323405,Zambia,Copperbelt
+2024-06-01,Chibuluma,Chibuluma Mines,Copper,1432.1919870827296,Zambia,Copperbelt
+2024-07-01,Chibuluma,Chibuluma Mines,Copper,1231.8809981731586,Zambia,Copperbelt
+2024-08-01,Chibuluma,Chibuluma Mines,Copper,1399.1007057838424,Zambia,Copperbelt
+2024-09-01,Chibuluma,Chibuluma Mines,Copper,1363.5885741209368,Zambia,Copperbelt
+2024-10-01,Chibuluma,Chibuluma Mines,Copper,1386.4499753951204,Zambia,Copperbelt
+2024-11-01,Chibuluma,Chibuluma Mines,Copper,1216.8587449681745,Zambia,Copperbelt
+2024-12-01,Chibuluma,Chibuluma Mines,Copper,1451.474814083055,Zambia,Copperbelt
+2025-01-01,Chibuluma,Chibuluma Mines,Copper,1262.361353774538,Zambia,Copperbelt
+2025-02-01,Chibuluma,Chibuluma Mines,Copper,1707.0462166124732,Zambia,Copperbelt
+2025-03-01,Chibuluma,Chibuluma Mines,Copper,1551.7865337624332,Zambia,Copperbelt
+2025-04-01,Chibuluma,Chibuluma Mines,Copper,1822.867584408526,Zambia,Copperbelt
+2025-05-01,Chibuluma,Chibuluma Mines,Copper,1409.5636210084665,Zambia,Copperbelt
+2025-06-01,Chibuluma,Chibuluma Mines,Copper,1586.1737689712531,Zambia,Copperbelt
+2025-07-01,Chibuluma,Chibuluma Mines,Copper,1467.8903563056951,Zambia,Copperbelt
+2025-08-01,Chibuluma,Chibuluma Mines,Copper,1425.772069972962,Zambia,Copperbelt
+2025-09-01,Chibuluma,Chibuluma Mines,Copper,1457.2726891005946,Zambia,Copperbelt
+2025-10-01,Chibuluma,Chibuluma Mines,Copper,1256.3488804858466,Zambia,Copperbelt
+2025-11-01,Chibuluma,Chibuluma Mines,Copper,1537.1217806283455,Zambia,Copperbelt
+2020-01-01,Chambishi,China Nonferrous,Copper,5464.060042776989,Zambia,Copperbelt
+2020-02-01,Chambishi,China Nonferrous,Copper,4702.73537818293,Zambia,Copperbelt
+2020-03-01,Chambishi,China Nonferrous,Copper,5306.590693150873,Zambia,Copperbelt
+2020-04-01,Chambishi,China Nonferrous,Copper,4234.851428952769,Zambia,Copperbelt
+2020-05-01,Chambishi,China Nonferrous,Copper,4922.030124602381,Zambia,Copperbelt
+2020-06-01,Chambishi,China Nonferrous,Copper,4957.227733997014,Zambia,Copperbelt
+2020-07-01,Chambishi,China Nonferrous,Copper,5105.301095443868,Zambia,Copperbelt
+2020-08-01,Chambishi,China Nonferrous,Copper,4732.011992163012,Zambia,Copperbelt
+2020-09-01,Chambishi,China Nonferrous,Copper,4568.417700858402,Zambia,Copperbelt
+2020-10-01,Chambishi,China Nonferrous,Copper,4806.207145572217,Zambia,Copperbelt
+2020-11-01,Chambishi,China Nonferrous,Copper,4503.490579731236,Zambia,Copperbelt
+2020-12-01,Chambishi,China Nonferrous,Copper,4572.09544162047,Zambia,Copperbelt
+2021-01-01,Chambishi,China Nonferrous,Copper,4327.32668186293,Zambia,Copperbelt
+2021-02-01,Chambishi,China Nonferrous,Copper,4169.400576135172,Zambia,Copperbelt
+2021-03-01,Chambishi,China Nonferrous,Copper,4472.065098765719,Zambia,Copperbelt
+2021-04-01,Chambishi,China Nonferrous,Copper,4148.3652588004925,Zambia,Copperbelt
+2021-05-01,Chambishi,China Nonferrous,Copper,3713.6915591828624,Zambia,Copperbelt
+2021-06-01,Chambishi,China Nonferrous,Copper,4628.960348694315,Zambia,Copperbelt
+2021-07-01,Chambishi,China Nonferrous,Copper,4435.22247617803,Zambia,Copperbelt
+2021-08-01,Chambishi,China Nonferrous,Copper,3765.1579691392076,Zambia,Copperbelt
+2021-09-01,Chambishi,China Nonferrous,Copper,4682.005714032247,Zambia,Copperbelt
+2021-10-01,Chambishi,China Nonferrous,Copper,5090.197560855221,Zambia,Copperbelt
+2021-11-01,Chambishi,China Nonferrous,Copper,5770.721246201587,Zambia,Copperbelt
+2021-12-01,Chambishi,China Nonferrous,Copper,4414.476902210258,Zambia,Copperbelt
+2022-01-01,Chambishi,China Nonferrous,Copper,4596.510269743159,Zambia,Copperbelt
+2022-02-01,Chambishi,China Nonferrous,Copper,5208.057268357739,Zambia,Copperbelt
+2022-03-01,Chambishi,China Nonferrous,Copper,4884.334633821728,Zambia,Copperbelt
+2022-04-01,Chambishi,China Nonferrous,Copper,4054.401873974239,Zambia,Copperbelt
+2022-05-01,Chambishi,China Nonferrous,Copper,5140.339812825431,Zambia,Copperbelt
+2022-06-01,Chambishi,China Nonferrous,Copper,4977.425531944636,Zambia,Copperbelt
+2022-07-01,Chambishi,China Nonferrous,Copper,4287.790220530616,Zambia,Copperbelt
+2022-08-01,Chambishi,China Nonferrous,Copper,4886.408610041887,Zambia,Copperbelt
+2022-09-01,Chambishi,China Nonferrous,Copper,3553.916686582012,Zambia,Copperbelt
+2022-10-01,Chambishi,China Nonferrous,Copper,3811.5565688685683,Zambia,Copperbelt
+2022-11-01,Chambishi,China Nonferrous,Copper,5091.151442082861,Zambia,Copperbelt
+2022-12-01,Chambishi,China Nonferrous,Copper,4647.607946617605,Zambia,Copperbelt
+2023-01-01,Chambishi,China Nonferrous,Copper,4970.616341744629,Zambia,Copperbelt
+2023-02-01,Chambishi,China Nonferrous,Copper,5216.382367849414,Zambia,Copperbelt
+2023-03-01,Chambishi,China Nonferrous,Copper,4601.902026124236,Zambia,Copperbelt
+2023-04-01,Chambishi,China Nonferrous,Copper,5054.2276107592015,Zambia,Copperbelt
+2023-05-01,Chambishi,China Nonferrous,Copper,4372.998855598928,Zambia,Copperbelt
+2023-06-01,Chambishi,China Nonferrous,Copper,5703.263154828663,Zambia,Copperbelt
+2023-07-01,Chambishi,China Nonferrous,Copper,5046.723423813499,Zambia,Copperbelt
+2023-08-01,Chambishi,China Nonferrous,Copper,3880.4563228730553,Zambia,Copperbelt
+2023-09-01,Chambishi,China Nonferrous,Copper,3139.119357226603,Zambia,Copperbelt
+2023-10-01,Chambishi,China Nonferrous,Copper,5109.501340188999,Zambia,Copperbelt
+2023-11-01,Chambishi,China Nonferrous,Copper,4761.266852409239,Zambia,Copperbelt
+2023-12-01,Chambishi,China Nonferrous,Copper,4602.602053559164,Zambia,Copperbelt
+2024-01-01,Chambishi,China Nonferrous,Copper,3919.2670070649847,Zambia,Copperbelt
+2024-02-01,Chambishi,China Nonferrous,Copper,3390.825133321355,Zambia,Copperbelt
+2024-03-01,Chambishi,China Nonferrous,Copper,4539.201934461916,Zambia,Copperbelt
+2024-04-01,Chambishi,China Nonferrous,Copper,5341.009919012611,Zambia,Copperbelt
+2024-05-01,Chambishi,China Nonferrous,Copper,4279.186954890996,Zambia,Copperbelt
+2024-06-01,Chambishi,China Nonferrous,Copper,5951.981361969046,Zambia,Copperbelt
+2024-07-01,Chambishi,China Nonferrous,Copper,4579.1259388816225,Zambia,Copperbelt
+2024-08-01,Chambishi,China Nonferrous,Copper,4404.13340169263,Zambia,Copperbelt
+2024-09-01,Chambishi,China Nonferrous,Copper,4080.807430073299,Zambia,Copperbelt
+2024-10-01,Chambishi,China Nonferrous,Copper,4757.661030177302,Zambia,Copperbelt
+2024-11-01,Chambishi,China Nonferrous,Copper,4460.446739739794,Zambia,Copperbelt
+2024-12-01,Chambishi,China Nonferrous,Copper,3863.922696710781,Zambia,Copperbelt
+2025-01-01,Chambishi,China Nonferrous,Copper,3113.934346333254,Zambia,Copperbelt
+2025-02-01,Chambishi,China Nonferrous,Copper,4455.275958736392,Zambia,Copperbelt
+2025-03-01,Chambishi,China Nonferrous,Copper,4186.028442363588,Zambia,Copperbelt
+2025-04-01,Chambishi,China Nonferrous,Copper,5018.0464334865665,Zambia,Copperbelt
+2025-05-01,Chambishi,China Nonferrous,Copper,3955.760076752878,Zambia,Copperbelt
+2025-06-01,Chambishi,China Nonferrous,Copper,4101.813142563077,Zambia,Copperbelt
+2025-07-01,Chambishi,China Nonferrous,Copper,3830.346376111847,Zambia,Copperbelt
+2025-08-01,Chambishi,China Nonferrous,Copper,4944.46528078876,Zambia,Copperbelt
+2025-09-01,Chambishi,China Nonferrous,Copper,3598.088671500641,Zambia,Copperbelt
+2025-10-01,Chambishi,China Nonferrous,Copper,5356.997418882614,Zambia,Copperbelt
+2025-11-01,Chambishi,China Nonferrous,Copper,4712.260781029081,Zambia,Copperbelt
+2020-01-01,Mufulira,Mopani,Copper,3766.1898775513337,Zambia,Copperbelt
+2020-02-01,Mufulira,Mopani,Copper,3520.8025769946867,Zambia,Copperbelt
+2020-03-01,Mufulira,Mopani,Copper,3863.566766609099,Zambia,Copperbelt
+2020-04-01,Mufulira,Mopani,Copper,3591.9768207676884,Zambia,Copperbelt
+2020-05-01,Mufulira,Mopani,Copper,3907.969664771829,Zambia,Copperbelt
+2020-06-01,Mufulira,Mopani,Copper,3732.457135468908,Zambia,Copperbelt
+2020-07-01,Mufulira,Mopani,Copper,2832.2338495976746,Zambia,Copperbelt
+2020-08-01,Mufulira,Mopani,Copper,3984.523857602317,Zambia,Copperbelt
+2020-09-01,Mufulira,Mopani,Copper,3076.526788529628,Zambia,Copperbelt
+2020-10-01,Mufulira,Mopani,Copper,3474.921533709424,Zambia,Copperbelt
+2020-11-01,Mufulira,Mopani,Copper,3806.9912043465956,Zambia,Copperbelt
+2020-12-01,Mufulira,Mopani,Copper,4148.736378262796,Zambia,Copperbelt
+2021-01-01,Mufulira,Mopani,Copper,3879.096788652641,Zambia,Copperbelt
+2021-02-01,Mufulira,Mopani,Copper,3764.3494317950685,Zambia,Copperbelt
+2021-03-01,Mufulira,Mopani,Copper,3557.9033735127823,Zambia,Copperbelt
+2021-04-01,Mufulira,Mopani,Copper,3112.377786977542,Zambia,Copperbelt
+2021-05-01,Mufulira,Mopani,Copper,4063.3270585682412,Zambia,Copperbelt
+2021-06-01,Mufulira,Mopani,Copper,4188.890413395815,Zambia,Copperbelt
+2021-07-01,Mufulira,Mopani,Copper,3637.8184361497188,Zambia,Copperbelt
+2021-08-01,Mufulira,Mopani,Copper,3822.9450418497136,Zambia,Copperbelt
+2021-09-01,Mufulira,Mopani,Copper,4549.029259470903,Zambia,Copperbelt
+2021-10-01,Mufulira,Mopani,Copper,2861.620739679401,Zambia,Copperbelt
+2021-11-01,Mufulira,Mopani,Copper,3726.7022550561264,Zambia,Copperbelt
+2021-12-01,Mufulira,Mopani,Copper,3781.5887954612585,Zambia,Copperbelt
+2022-01-01,Mufulira,Mopani,Copper,3224.451080060268,Zambia,Copperbelt
+2022-02-01,Mufulira,Mopani,Copper,3983.823621353561,Zambia,Copperbelt
+2022-03-01,Mufulira,Mopani,Copper,3358.164750405069,Zambia,Copperbelt
+2022-04-01,Mufulira,Mopani,Copper,4111.537312453812,Zambia,Copperbelt
+2022-05-01,Mufulira,Mopani,Copper,3379.9290553741143,Zambia,Copperbelt
+2022-06-01,Mufulira,Mopani,Copper,4288.23560034055,Zambia,Copperbelt
+2022-07-01,Mufulira,Mopani,Copper,4010.8735221454167,Zambia,Copperbelt
+2022-08-01,Mufulira,Mopani,Copper,3522.7521459758086,Zambia,Copperbelt
+2022-09-01,Mufulira,Mopani,Copper,3877.223335089983,Zambia,Copperbelt
+2022-10-01,Mufulira,Mopani,Copper,3716.606634495476,Zambia,Copperbelt
+2022-11-01,Mufulira,Mopani,Copper,3774.6713263465485,Zambia,Copperbelt
+2022-12-01,Mufulira,Mopani,Copper,3245.078113903636,Zambia,Copperbelt
+2023-01-01,Mufulira,Mopani,Copper,2763.781935455946,Zambia,Copperbelt
+2023-02-01,Mufulira,Mopani,Copper,3951.7593727074786,Zambia,Copperbelt
+2023-03-01,Mufulira,Mopani,Copper,4255.0985584597465,Zambia,Copperbelt
+2023-04-01,Mufulira,Mopani,Copper,3017.127565360112,Zambia,Copperbelt
+2023-05-01,Mufulira,Mopani,Copper,3806.2437427238797,Zambia,Copperbelt
+2023-06-01,Mufulira,Mopani,Copper,3961.0654340021283,Zambia,Copperbelt
+2023-07-01,Mufulira,Mopani,Copper,3402.4113021556905,Zambia,Copperbelt
+2023-08-01,Mufulira,Mopani,Copper,3965.834799778666,Zambia,Copperbelt
+2023-09-01,Mufulira,Mopani,Copper,3691.939769378695,Zambia,Copperbelt
+2023-10-01,Mufulira,Mopani,Copper,4055.902935871617,Zambia,Copperbelt
+2023-11-01,Mufulira,Mopani,Copper,4287.365540091068,Zambia,Copperbelt
+2023-12-01,Mufulira,Mopani,Copper,4199.783662216047,Zambia,Copperbelt
+2024-01-01,Mufulira,Mopani,Copper,3284.9585858978016,Zambia,Copperbelt
+2024-02-01,Mufulira,Mopani,Copper,4459.438678831793,Zambia,Copperbelt
+2024-03-01,Mufulira,Mopani,Copper,3835.868451477358,Zambia,Copperbelt
+2024-04-01,Mufulira,Mopani,Copper,4307.26425529087,Zambia,Copperbelt
+2024-05-01,Mufulira,Mopani,Copper,3388.4266358580203,Zambia,Copperbelt
+2024-06-01,Mufulira,Mopani,Copper,4391.703973991181,Zambia,Copperbelt
+2024-07-01,Mufulira,Mopani,Copper,2900.677971071992,Zambia,Copperbelt
+2024-08-01,Mufulira,Mopani,Copper,4001.1816787809016,Zambia,Copperbelt
+2024-09-01,Mufulira,Mopani,Copper,4173.684103515483,Zambia,Copperbelt
+2024-10-01,Mufulira,Mopani,Copper,4364.151022621834,Zambia,Copperbelt
+2024-11-01,Mufulira,Mopani,Copper,3845.545506902756,Zambia,Copperbelt
+2024-12-01,Mufulira,Mopani,Copper,4014.432164273419,Zambia,Copperbelt
+2025-01-01,Mufulira,Mopani,Copper,3779.3981679124067,Zambia,Copperbelt
+2025-02-01,Mufulira,Mopani,Copper,4306.647953075802,Zambia,Copperbelt
+2025-03-01,Mufulira,Mopani,Copper,3347.2177841754024,Zambia,Copperbelt
+2025-04-01,Mufulira,Mopani,Copper,3545.1221203131136,Zambia,Copperbelt
+2025-05-01,Mufulira,Mopani,Copper,2919.2362030180843,Zambia,Copperbelt
+2025-06-01,Mufulira,Mopani,Copper,3764.2703931779033,Zambia,Copperbelt
+2025-07-01,Mufulira,Mopani,Copper,3902.6858764463354,Zambia,Copperbelt
+2025-08-01,Mufulira,Mopani,Copper,3601.4937527414727,Zambia,Copperbelt
+2025-09-01,Mufulira,Mopani,Copper,3750.5084191889337,Zambia,Copperbelt
+2025-10-01,Mufulira,Mopani,Copper,3816.158557609969,Zambia,Copperbelt
+2025-11-01,Mufulira,Mopani,Copper,4203.539529694306,Zambia,Copperbelt
+2020-01-01,Nkana,Mopani,Copper,3579.674716423662,Zambia,Copperbelt
+2020-02-01,Nkana,Mopani,Copper,2420.4886463613975,Zambia,Copperbelt
+2020-03-01,Nkana,Mopani,Copper,3287.786918048417,Zambia,Copperbelt
+2020-04-01,Nkana,Mopani,Copper,3139.2550601921034,Zambia,Copperbelt
+2020-05-01,Nkana,Mopani,Copper,2760.3582977548285,Zambia,Copperbelt
+2020-06-01,Nkana,Mopani,Copper,2355.9466450374207,Zambia,Copperbelt
+2020-07-01,Nkana,Mopani,Copper,2794.891105513,Zambia,Copperbelt
+2020-08-01,Nkana,Mopani,Copper,2794.9447062374343,Zambia,Copperbelt
+2020-09-01,Nkana,Mopani,Copper,2700.855376980011,Zambia,Copperbelt
+2020-10-01,Nkana,Mopani,Copper,2851.8262986755194,Zambia,Copperbelt
+2020-11-01,Nkana,Mopani,Copper,3200.3613417667534,Zambia,Copperbelt
+2020-12-01,Nkana,Mopani,Copper,2931.0406898451724,Zambia,Copperbelt
+2021-01-01,Nkana,Mopani,Copper,2519.9427397504883,Zambia,Copperbelt
+2021-02-01,Nkana,Mopani,Copper,2793.23889325676,Zambia,Copperbelt
+2021-03-01,Nkana,Mopani,Copper,3293.741207089006,Zambia,Copperbelt
+2021-04-01,Nkana,Mopani,Copper,2985.2454120427424,Zambia,Copperbelt
+2021-05-01,Nkana,Mopani,Copper,2707.085807164136,Zambia,Copperbelt
+2021-06-01,Nkana,Mopani,Copper,2735.882469984778,Zambia,Copperbelt
+2021-07-01,Nkana,Mopani,Copper,2726.855708065618,Zambia,Copperbelt
+2021-08-01,Nkana,Mopani,Copper,2750.789510971565,Zambia,Copperbelt
+2021-09-01,Nkana,Mopani,Copper,2752.366478799485,Zambia,Copperbelt
+2021-10-01,Nkana,Mopani,Copper,3336.0794357790874,Zambia,Copperbelt
+2021-11-01,Nkana,Mopani,Copper,2767.9248880696764,Zambia,Copperbelt
+2021-12-01,Nkana,Mopani,Copper,3200.3162157367165,Zambia,Copperbelt
+2022-01-01,Nkana,Mopani,Copper,2401.1547821478744,Zambia,Copperbelt
+2022-02-01,Nkana,Mopani,Copper,2989.7925203700665,Zambia,Copperbelt
+2022-03-01,Nkana,Mopani,Copper,2895.1797749571792,Zambia,Copperbelt
+2022-04-01,Nkana,Mopani,Copper,3001.8789994442795,Zambia,Copperbelt
+2022-05-01,Nkana,Mopani,Copper,2900.4384934409704,Zambia,Copperbelt
+2022-06-01,Nkana,Mopani,Copper,2333.8377472690286,Zambia,Copperbelt
+2022-07-01,Nkana,Mopani,Copper,2937.9785633781607,Zambia,Copperbelt
+2022-08-01,Nkana,Mopani,Copper,2704.475536024967,Zambia,Copperbelt
+2022-09-01,Nkana,Mopani,Copper,2943.9238066676016,Zambia,Copperbelt
+2022-10-01,Nkana,Mopani,Copper,3568.1735895745205,Zambia,Copperbelt
+2022-11-01,Nkana,Mopani,Copper,3098.991696442319,Zambia,Copperbelt
+2022-12-01,Nkana,Mopani,Copper,2876.385772669108,Zambia,Copperbelt
+2023-01-01,Nkana,Mopani,Copper,3065.329572258567,Zambia,Copperbelt
+2023-02-01,Nkana,Mopani,Copper,2805.8360991565633,Zambia,Copperbelt
+2023-03-01,Nkana,Mopani,Copper,3025.201993620105,Zambia,Copperbelt
+2023-04-01,Nkana,Mopani,Copper,2934.9683618163003,Zambia,Copperbelt
+2023-05-01,Nkana,Mopani,Copper,3451.637248146982,Zambia,Copperbelt
+2023-06-01,Nkana,Mopani,Copper,3358.760963787744,Zambia,Copperbelt
+2023-07-01,Nkana,Mopani,Copper,2538.439021113488,Zambia,Copperbelt
+2023-08-01,Nkana,Mopani,Copper,3200.788331383415,Zambia,Copperbelt
+2023-09-01,Nkana,Mopani,Copper,2589.671575448252,Zambia,Copperbelt
+2023-10-01,Nkana,Mopani,Copper,2725.9560584490914,Zambia,Copperbelt
+2023-11-01,Nkana,Mopani,Copper,2512.809365410585,Zambia,Copperbelt
+2023-12-01,Nkana,Mopani,Copper,2698.838880446194,Zambia,Copperbelt
+2024-01-01,Nkana,Mopani,Copper,2747.2429171995427,Zambia,Copperbelt
+2024-02-01,Nkana,Mopani,Copper,3058.660702135901,Zambia,Copperbelt
+2024-03-01,Nkana,Mopani,Copper,3102.8995662877246,Zambia,Copperbelt
+2024-04-01,Nkana,Mopani,Copper,2933.8329715728046,Zambia,Copperbelt
+2024-05-01,Nkana,Mopani,Copper,3587.5198570594052,Zambia,Copperbelt
+2024-06-01,Nkana,Mopani,Copper,2940.5922354842187,Zambia,Copperbelt
+2024-07-01,Nkana,Mopani,Copper,3309.4657336373966,Zambia,Copperbelt
+2024-08-01,Nkana,Mopani,Copper,2948.5835417461717,Zambia,Copperbelt
+2024-09-01,Nkana,Mopani,Copper,3118.7611299624946,Zambia,Copperbelt
+2024-10-01,Nkana,Mopani,Copper,3499.927317896149,Zambia,Copperbelt
+2024-11-01,Nkana,Mopani,Copper,3116.1836865446435,Zambia,Copperbelt
+2024-12-01,Nkana,Mopani,Copper,3090.4978917438366,Zambia,Copperbelt
+2025-01-01,Nkana,Mopani,Copper,2353.9185693722034,Zambia,Copperbelt
+2025-02-01,Nkana,Mopani,Copper,2572.7528754648533,Zambia,Copperbelt
+2025-03-01,Nkana,Mopani,Copper,2332.961912704141,Zambia,Copperbelt
+2025-04-01,Nkana,Mopani,Copper,2580.9096812715434,Zambia,Copperbelt
+2025-05-01,Nkana,Mopani,Copper,3201.524151313674,Zambia,Copperbelt
+2025-06-01,Nkana,Mopani,Copper,3101.4966643812654,Zambia,Copperbelt
+2025-07-01,Nkana,Mopani,Copper,3295.076209510801,Zambia,Copperbelt
+2025-08-01,Nkana,Mopani,Copper,2366.8973265734853,Zambia,Copperbelt
+2025-09-01,Nkana,Mopani,Copper,3365.751879831873,Zambia,Copperbelt
+2025-10-01,Nkana,Mopani,Copper,2641.719210838489,Zambia,Copperbelt
+2025-11-01,Nkana,Mopani,Copper,2867.094602349257,Zambia,Copperbelt
+2020-01-01,Kagem,Gemfields,Emerald,3.578299620362657,Zambia,Copperbelt
+2020-02-01,Kagem,Gemfields,Emerald,3.2610534752812876,Zambia,Copperbelt
+2020-03-01,Kagem,Gemfields,Emerald,3.6332083954329857,Zambia,Copperbelt
+2020-04-01,Kagem,Gemfields,Emerald,2.947550222163632,Zambia,Copperbelt
+2020-05-01,Kagem,Gemfields,Emerald,4.268610108876896,Zambia,Copperbelt
+2020-06-01,Kagem,Gemfields,Emerald,3.057267249395941,Zambia,Copperbelt
+2020-07-01,Kagem,Gemfields,Emerald,3.612128372290166,Zambia,Copperbelt
+2020-08-01,Kagem,Gemfields,Emerald,4.364293933247272,Zambia,Copperbelt
+2020-09-01,Kagem,Gemfields,Emerald,3.6706561005639227,Zambia,Copperbelt
+2020-10-01,Kagem,Gemfields,Emerald,3.8643062313332823,Zambia,Copperbelt
+2020-11-01,Kagem,Gemfields,Emerald,3.3158886394169533,Zambia,Copperbelt
+2020-12-01,Kagem,Gemfields,Emerald,3.407547588534869,Zambia,Copperbelt
+2021-01-01,Kagem,Gemfields,Emerald,5.081544001363588,Zambia,Copperbelt
+2021-02-01,Kagem,Gemfields,Emerald,3.76200173263535,Zambia,Copperbelt
+2021-03-01,Kagem,Gemfields,Emerald,3.6982468181941277,Zambia,Copperbelt
+2021-04-01,Kagem,Gemfields,Emerald,3.8011535934304144,Zambia,Copperbelt
+2021-05-01,Kagem,Gemfields,Emerald,3.296803392297405,Zambia,Copperbelt
+2021-06-01,Kagem,Gemfields,Emerald,3.569660487788818,Zambia,Copperbelt
+2021-07-01,Kagem,Gemfields,Emerald,4.2306999510855245,Zambia,Copperbelt
+2021-08-01,Kagem,Gemfields,Emerald,3.662442584523647,Zambia,Copperbelt
+2021-09-01,Kagem,Gemfields,Emerald,4.014226845984938,Zambia,Copperbelt
+2021-10-01,Kagem,Gemfields,Emerald,3.8075952647205566,Zambia,Copperbelt
+2021-11-01,Kagem,Gemfields,Emerald,3.750571132863482,Zambia,Copperbelt
+2021-12-01,Kagem,Gemfields,Emerald,4.390524636400651,Zambia,Copperbelt
+2022-01-01,Kagem,Gemfields,Emerald,3.681278813303338,Zambia,Copperbelt
+2022-02-01,Kagem,Gemfields,Emerald,3.403431102432318,Zambia,Copperbelt
+2022-03-01,Kagem,Gemfields,Emerald,4.09609844574862,Zambia,Copperbelt
+2022-04-01,Kagem,Gemfields,Emerald,3.7206540722306034,Zambia,Copperbelt
+2022-05-01,Kagem,Gemfields,Emerald,4.304259279724871,Zambia,Copperbelt
+2022-06-01,Kagem,Gemfields,Emerald,4.253910315252405,Zambia,Copperbelt
+2022-07-01,Kagem,Gemfields,Emerald,3.22201092592253,Zambia,Copperbelt
+2022-08-01,Kagem,Gemfields,Emerald,3.551888392126256,Zambia,Copperbelt
+2022-09-01,Kagem,Gemfields,Emerald,3.5124437299084925,Zambia,Copperbelt
+2022-10-01,Kagem,Gemfields,Emerald,4.133927916366388,Zambia,Copperbelt
+2022-11-01,Kagem,Gemfields,Emerald,3.9132780835693177,Zambia,Copperbelt
+2022-12-01,Kagem,Gemfields,Emerald,3.4516994398329865,Zambia,Copperbelt
+2023-01-01,Kagem,Gemfields,Emerald,3.773842935362432,Zambia,Copperbelt
+2023-02-01,Kagem,Gemfields,Emerald,3.426548932900083,Zambia,Copperbelt
+2023-03-01,Kagem,Gemfields,Emerald,2.9902037037580893,Zambia,Copperbelt
+2023-04-01,Kagem,Gemfields,Emerald,4.383529747165161,Zambia,Copperbelt
+2023-05-01,Kagem,Gemfields,Emerald,3.4814610265787365,Zambia,Copperbelt
+2023-06-01,Kagem,Gemfields,Emerald,3.823611232574498,Zambia,Copperbelt
+2023-07-01,Kagem,Gemfields,Emerald,3.4806363297073433,Zambia,Copperbelt
+2023-08-01,Kagem,Gemfields,Emerald,4.355937916458272,Zambia,Copperbelt
+2023-09-01,Kagem,Gemfields,Emerald,3.5942045548422117,Zambia,Copperbelt
+2023-10-01,Kagem,Gemfields,Emerald,3.1214754477720925,Zambia,Copperbelt
+2023-11-01,Kagem,Gemfields,Emerald,3.5460141737451827,Zambia,Copperbelt
+2023-12-01,Kagem,Gemfields,Emerald,4.087927537869429,Zambia,Copperbelt
+2024-01-01,Kagem,Gemfields,Emerald,3.3100962710804858,Zambia,Copperbelt
+2024-02-01,Kagem,Gemfields,Emerald,3.4553106821763677,Zambia,Copperbelt
+2024-03-01,Kagem,Gemfields,Emerald,4.213402450624921,Zambia,Copperbelt
+2024-04-01,Kagem,Gemfields,Emerald,3.869308968910408,Zambia,Copperbelt
+2024-05-01,Kagem,Gemfields,Emerald,4.061951009628189,Zambia,Copperbelt
+2024-06-01,Kagem,Gemfields,Emerald,3.128463691101111,Zambia,Copperbelt
+2024-07-01,Kagem,Gemfields,Emerald,3.474345519963383,Zambia,Copperbelt
+2024-08-01,Kagem,Gemfields,Emerald,3.647851887776435,Zambia,Copperbelt
+2024-09-01,Kagem,Gemfields,Emerald,3.6557976092899005,Zambia,Copperbelt
+2024-10-01,Kagem,Gemfields,Emerald,3.7975984856109113,Zambia,Copperbelt
+2024-11-01,Kagem,Gemfields,Emerald,3.5472779706542927,Zambia,Copperbelt
+2024-12-01,Kagem,Gemfields,Emerald,3.484896311594711,Zambia,Copperbelt
+2025-01-01,Kagem,Gemfields,Emerald,3.745438981962656,Zambia,Copperbelt
+2025-02-01,Kagem,Gemfields,Emerald,3.264727294699713,Zambia,Copperbelt
+2025-03-01,Kagem,Gemfields,Emerald,2.9263736163511225,Zambia,Copperbelt
+2025-04-01,Kagem,Gemfields,Emerald,3.730887205685049,Zambia,Copperbelt
+2025-05-01,Kagem,Gemfields,Emerald,4.371606386690215,Zambia,Copperbelt
+2025-06-01,Kagem,Gemfields,Emerald,3.9701260247759422,Zambia,Copperbelt
+2025-07-01,Kagem,Gemfields,Emerald,3.568731667119347,Zambia,Copperbelt
+2025-08-01,Kagem,Gemfields,Emerald,2.5719907018140917,Zambia,Copperbelt
+2025-09-01,Kagem,Gemfields,Emerald,4.071378598402085,Zambia,Copperbelt
+2025-10-01,Kagem,Gemfields,Emerald,3.6677377487239706,Zambia,Copperbelt
+2025-11-01,Kagem,Gemfields,Emerald,2.7685875354418217,Zambia,Copperbelt
+2020-01-01,Kalumbila,First Quantum,Copper,6824.604916444285,Zambia,North-Western
+2020-02-01,Kalumbila,First Quantum,Copper,6998.364635605034,Zambia,North-Western
+2020-03-01,Kalumbila,First Quantum,Copper,7130.672009235697,Zambia,North-Western
+2020-04-01,Kalumbila,First Quantum,Copper,6356.64453104832,Zambia,North-Western
+2020-05-01,Kalumbila,First Quantum,Copper,7379.467518690512,Zambia,North-Western
+2020-06-01,Kalumbila,First Quantum,Copper,8144.50850619654,Zambia,North-Western
+2020-07-01,Kalumbila,First Quantum,Copper,6876.774804105277,Zambia,North-Western
+2020-08-01,Kalumbila,First Quantum,Copper,7134.975934364299,Zambia,North-Western
+2020-09-01,Kalumbila,First Quantum,Copper,6968.827109342187,Zambia,North-Western
+2020-10-01,Kalumbila,First Quantum,Copper,6488.604181154695,Zambia,North-Western
+2020-11-01,Kalumbila,First Quantum,Copper,7430.270340404628,Zambia,North-Western
+2020-12-01,Kalumbila,First Quantum,Copper,7406.407079967011,Zambia,North-Western
+2021-01-01,Kalumbila,First Quantum,Copper,7021.233414382542,Zambia,North-Western
+2021-02-01,Kalumbila,First Quantum,Copper,8157.7373484805385,Zambia,North-Western
+2021-03-01,Kalumbila,First Quantum,Copper,7373.808873857653,Zambia,North-Western
+2021-04-01,Kalumbila,First Quantum,Copper,6048.456904698808,Zambia,North-Western
+2021-05-01,Kalumbila,First Quantum,Copper,6998.932404890824,Zambia,North-Western
+2021-06-01,Kalumbila,First Quantum,Copper,6952.986576079958,Zambia,North-Western
+2021-07-01,Kalumbila,First Quantum,Copper,5290.665048953746,Zambia,North-Western
+2021-08-01,Kalumbila,First Quantum,Copper,8192.559609858905,Zambia,North-Western
+2021-09-01,Kalumbila,First Quantum,Copper,8120.404558687718,Zambia,North-Western
+2021-10-01,Kalumbila,First Quantum,Copper,7390.094776651546,Zambia,North-Western
+2021-11-01,Kalumbila,First Quantum,Copper,6872.039704785234,Zambia,North-Western
+2021-12-01,Kalumbila,First Quantum,Copper,6869.616378974363,Zambia,North-Western
+2022-01-01,Kalumbila,First Quantum,Copper,6487.630851421523,Zambia,North-Western
+2022-02-01,Kalumbila,First Quantum,Copper,6412.327377889916,Zambia,North-Western
+2022-03-01,Kalumbila,First Quantum,Copper,8652.545150733607,Zambia,North-Western
+2022-04-01,Kalumbila,First Quantum,Copper,8052.624193743875,Zambia,North-Western
+2022-05-01,Kalumbila,First Quantum,Copper,8047.264905223391,Zambia,North-Western
+2022-06-01,Kalumbila,First Quantum,Copper,7205.032537354752,Zambia,North-Western
+2022-07-01,Kalumbila,First Quantum,Copper,6653.7339759922015,Zambia,North-Western
+2022-08-01,Kalumbila,First Quantum,Copper,7430.740411554551,Zambia,North-Western
+2022-09-01,Kalumbila,First Quantum,Copper,6633.323594340354,Zambia,North-Western
+2022-10-01,Kalumbila,First Quantum,Copper,7197.222832717653,Zambia,North-Western
+2022-11-01,Kalumbila,First Quantum,Copper,6388.817067869171,Zambia,North-Western
+2022-12-01,Kalumbila,First Quantum,Copper,7433.061382774996,Zambia,North-Western
+2023-01-01,Kalumbila,First Quantum,Copper,7306.900841123588,Zambia,North-Western
+2023-02-01,Kalumbila,First Quantum,Copper,6055.931058493598,Zambia,North-Western
+2023-03-01,Kalumbila,First Quantum,Copper,8336.800423918026,Zambia,North-Western
+2023-04-01,Kalumbila,First Quantum,Copper,7155.870453956719,Zambia,North-Western
+2023-05-01,Kalumbila,First Quantum,Copper,6310.821674892622,Zambia,North-Western
+2023-06-01,Kalumbila,First Quantum,Copper,8997.681175002335,Zambia,North-Western
+2023-07-01,Kalumbila,First Quantum,Copper,8611.60914632077,Zambia,North-Western
+2023-08-01,Kalumbila,First Quantum,Copper,6167.796488847284,Zambia,North-Western
+2023-09-01,Kalumbila,First Quantum,Copper,7628.992554058533,Zambia,North-Western
+2023-10-01,Kalumbila,First Quantum,Copper,6973.66385626168,Zambia,North-Western
+2023-11-01,Kalumbila,First Quantum,Copper,7043.283132272042,Zambia,North-Western
+2023-12-01,Kalumbila,First Quantum,Copper,6641.283710898984,Zambia,North-Western
+2024-01-01,Kalumbila,First Quantum,Copper,7712.55348009413,Zambia,North-Western
+2024-02-01,Kalumbila,First Quantum,Copper,7104.090111368637,Zambia,North-Western
+2024-03-01,Kalumbila,First Quantum,Copper,5913.820825910093,Zambia,North-Western
+2024-04-01,Kalumbila,First Quantum,Copper,5701.743965474626,Zambia,North-Western
+2024-05-01,Kalumbila,First Quantum,Copper,5612.996344091994,Zambia,North-Western
+2024-06-01,Kalumbila,First Quantum,Copper,8870.146239461157,Zambia,North-Western
+2024-07-01,Kalumbila,First Quantum,Copper,5673.131442753332,Zambia,North-Western
+2024-08-01,Kalumbila,First Quantum,Copper,7791.123851149154,Zambia,North-Western
+2024-09-01,Kalumbila,First Quantum,Copper,5609.043979305594,Zambia,North-Western
+2024-10-01,Kalumbila,First Quantum,Copper,7069.499351800441,Zambia,North-Western
+2024-11-01,Kalumbila,First Quantum,Copper,8211.23475680627,Zambia,North-Western
+2024-12-01,Kalumbila,First Quantum,Copper,7388.257549542925,Zambia,North-Western
+2025-01-01,Kalumbila,First Quantum,Copper,8285.034898022644,Zambia,North-Western
+2025-02-01,Kalumbila,First Quantum,Copper,7659.502266747118,Zambia,North-Western
+2025-03-01,Kalumbila,First Quantum,Copper,5738.520998391987,Zambia,North-Western
+2025-04-01,Kalumbila,First Quantum,Copper,7336.453764439542,Zambia,North-Western
+2025-05-01,Kalumbila,First Quantum,Copper,6364.188374973236,Zambia,North-Western
+2025-06-01,Kalumbila,First Quantum,Copper,7473.7388916724985,Zambia,North-Western
+2025-07-01,Kalumbila,First Quantum,Copper,8847.79321570745,Zambia,North-Western
+2025-08-01,Kalumbila,First Quantum,Copper,7902.394832585948,Zambia,North-Western
+2025-09-01,Kalumbila,First Quantum,Copper,5051.644974555018,Zambia,North-Western
+2025-10-01,Kalumbila,First Quantum,Copper,7960.401890282689,Zambia,North-Western
+2025-11-01,Kalumbila,First Quantum,Copper,8403.98265298476,Zambia,North-Western

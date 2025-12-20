@@ -1,0 +1,23 @@
+{
+  "collection_date": "2025-11-12T13:59:53.259073",
+  "datasets": [
+    {
+      "source": "Mega Commodity Prices (2015-2025)",
+      "records": 3969,
+      "file": "/media/typo/Jays_datasets/raw_data/mega_commodity_prices_2015_2025.csv"
+    },
+    {
+      "source": "Mega Zambian Mining Dataset",
+      "records": 59535,
+      "file": "/media/typo/Jays_datasets/raw_data/mega_zambian_mining_dataset.csv"
+    },
+    {
+      "source": "Global Mining Production",
+      "records": 407,
+      "file": "/media/typo/Jays_datasets/raw_data/global_mining_production_2015_2025.csv"
+    }
+  ],
+  "total_datasets": 3,
+  "total_records": 63911,
+  "target_achieved": true
+}

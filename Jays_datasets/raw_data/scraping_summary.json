@@ -1,0 +1,27 @@
+{
+  "scrape_date": "2025-11-12T13:54:25.099302",
+  "datasets": [
+    {
+      "source": "World Mining Data",
+      "records": 63,
+      "file": "/media/typo/Jays_datasets/raw_data/world_mining_data_2024_2025.csv"
+    },
+    {
+      "source": "USGS Mineral Summaries",
+      "records": 4,
+      "file": "/media/typo/Jays_datasets/raw_data/usgs_mineral_summaries_2024.csv"
+    },
+    {
+      "source": "Historical Commodity Prices",
+      "records": 2143,
+      "file": "/media/typo/Jays_datasets/raw_data/historical_commodity_prices_2020_2025.csv"
+    },
+    {
+      "source": "Zambia Mine Production (Detailed)",
+      "records": 710,
+      "file": "/media/typo/Jays_datasets/raw_data/zambia_mine_production_detailed.csv"
+    }
+  ],
+  "total_datasets": 4,
+  "total_records": 2920
+}

@@ -1,0 +1,5 @@
+mineral,world_mine_production_2023,world_reserves,us_production_2023,us_consumption_2023,average_price_2023_usd_per_mt,top_producers,average_price_2023_usd_per_oz
+Copper,22000000,1000000000,1200000,1800000,8500.0,"['Chile', 'Peru', 'Congo', 'China', 'USA']",
+Cobalt,190000,8300000,0,11000,45000.0,"['Congo', 'Russia', 'Australia', 'Philippines', 'Cuba']",
+Gold,3100,57000,170,200,,"['China', 'Australia', 'Russia', 'Canada', 'USA']",1950.0
+Nickel,3300000,95000000,17000,130000,21000.0,"['Indonesia', 'Philippines', 'Russia', 'New_Caledonia', 'Australia']",

@@ -1,0 +1,1418 @@
+report_date,company_name,license_type,mineral_type,quantity_produced,unit,market_price,total_value,royalty_rate,royalty_due,royalty_paid,payment_status,is_fraudulent,fraud_type
+2020-01-01,Konkola Copper Mines,Large Scale Mining License,Cobalt,1.34,MT,55000.0,73823.19,0.08,5905.86,4173.44,partial,0,none
+2020-01-01,Konkola Copper Mines,Exploration License,Manganese,6.39,MT,249.48,1593.15,0.05,79.66,79.66,paid,0,none
+2020-01-01,Konkola Copper Mines,Gemstone Mining License,Emerald,0.01,MT,118361.44,1771.87,0.06,106.31,99.74,partial,0,none
+2020-01-01,First Quantum Minerals,Gemstone Mining License,Copper,358.79,MT,7854.52,2818126.83,0.055,154996.98,154996.98,paid,0,none
+2020-01-01,First Quantum Minerals,Small Scale Mining License,Cobalt,0.42,MT,49649.74,21066.79,0.08,1685.34,1685.34,paid,0,none
+2020-01-01,Mopani Copper Mines,Exploration License,Copper,143.15,MT,8504.66,1217404.4,0.055,66957.24,66957.24,paid,0,none
+2020-01-01,Kansanshi Mining,Exploration License,Copper,178.27,MT,8596.69,1532546.59,0.055,84290.06,84290.06,paid,0,none
+2020-01-01,Kansanshi Mining,Exploration License,Emerald,0.03,MT,126711.03,4264.81,0.06,255.89,255.89,paid,0,none
+2020-01-01,Barrick Lumwana,Large Scale Mining License,Manganese,9.35,MT,356.74,3336.14,0.05,166.81,166.81,paid,0,none
+2020-01-01,Barrick Lumwana,Large Scale Mining License,Emerald,0.01,MT,104291.07,1259.77,0.06,75.59,75.59,paid,0,none
+2020-01-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.02,MT,120591.22,2411.8244,0.06,144.709464,122.78,paid,0,none
+2020-01-01,Chibuluma Mines,Exploration License,Manganese,6.66,MT,266.28,1773.95,0.05,88.7,88.7,paid,0,none
+2020-01-01,Chibuluma Mines,Gemstone Mining License,Gold,0.0,MT,64644901.26,61957.42,0.06,3717.45,3717.45,paid,0,none
+2020-01-01,Chibuluma Mines,Gemstone Mining License,Emerald,0.01,MT,124126.06,1440.32,0.06,86.42,86.42,paid,0,none
+2020-01-01,Chambishi Copper Smelter,Large Scale Mining License,Cobalt,0.45,MT,39604.22,18008.05,0.08,1440.64,1440.64,paid,0,none
+2020-01-01,Chambishi Copper Smelter,Large Scale Mining License,Gold,0.0,MT,60188442.45,52837.46,0.06,3170.25,3170.25,paid,0,none
+2020-01-01,Kagem Mining,Small Scale Mining License,Manganese,7.71,MT,293.34,2263.04,0.05,113.15,113.15,paid,0,none
+2020-01-01,Kagem Mining,Small Scale Mining License,Cobalt,1.46,MT,45929.49,66960.81,0.08,5356.86,5356.86,paid,0,none
+2020-01-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,57461237.42,78847.77,0.06,4730.87,4730.87,paid,0,none
+2020-01-01,Gemfields Zambia,Gemstone Mining License,Gold,0.0,MT,55000000.0,15054.4,0.06,903.26,903.26,paid,0,none
+2020-02-01,Konkola Copper Mines,Large Scale Mining License,Gold,0.0,MT,64581330.8,50727.23,0.06,3043.63,3043.63,paid,0,none
+2020-02-01,First Quantum Minerals,Small Scale Mining License,Emerald,0.02,MT,78243.51,1344.14,0.06,80.65,62.45,partial,0,none
+2020-02-01,Mopani Copper Mines,Exploration License,Cobalt,0.77,MT,32824.41,25402.27,0.08,2032.18,2032.18,paid,0,none
+2020-02-01,Mopani Copper Mines,Small Scale Mining License,Emerald,0.02,MT,87345.27,1951.76,0.06,117.11,117.11,paid,0,none
+2020-02-01,Kansanshi Mining,Gemstone Mining License,Copper,279.81,MT,8148.33,2280002.54,0.055,125400.14,96044.2,partial,0,none
+2020-02-01,Barrick Lumwana,Gemstone Mining License,Manganese,5.24,MT,167.61,877.69,0.05,43.88,43.88,paid,0,none
+2020-02-01,Barrick Lumwana,Small Scale Mining License,Copper,233.98,MT,9579.42,2241380.06,0.055,123275.9,123275.9,paid,0,none
+2020-02-01,Barrick Lumwana,Small Scale Mining License,Gold,0.0,MT,62528809.77,78462.46,0.06,4707.75,4707.75,paid,0,none
+2020-02-01,ZCCM Investments Holdings,Exploration License,Cobalt,1.12,MT,36028.18,40294.87,0.08,3223.59,3223.59,paid,0,none
+2020-02-01,Chibuluma Mines,Gemstone Mining License,Cobalt,0.68,MT,54245.25,36685.9,0.08,2934.87,1601.45,partial,0,none
+2020-02-01,Chibuluma Mines,Gemstone Mining License,Manganese,8.57,MT,235.71,2020.26,0.05,101.01,101.01,paid,0,none
+2020-02-01,Chambishi Copper Smelter,Gemstone Mining License,Emerald,0.02,MT,83400.63,1306.83,0.06,78.41,78.41,paid,0,none
+2020-02-01,Kagem Mining,Small Scale Mining License,Emerald,0.01,MT,84867.67,634.89,0.06,38.09,38.09,paid,0,none
+2020-02-01,Kagem Mining,Large Scale Mining License,Cobalt,2.22,MT,44925.78,99711.11,0.08,7976.89,7976.89,paid,0,none
+2020-02-01,Kagem Mining,Large Scale Mining License,Manganese,5.94,MT,400.0,2376.19,0.05,118.81,118.81,paid,0,none
+2020-02-01,Gemfields Zambia,Large Scale Mining License,Manganese,3.39,MT,325.2,1103.36,0.05,55.17,50.63,partial,0,none
+2020-02-01,Gemfields Zambia,Exploration License,Cobalt,1.34,MT,45779.55,61344.34,0.08,4907.55,3128.87,partial,0,none
+2020-02-01,Gemfields Zambia,Gemstone Mining License,Copper,396.57,MT,8216.33,3258323.27,0.055,179207.78,179207.78,paid,0,none
+2020-03-01,Konkola Copper Mines,Small Scale Mining License,Copper,158.89,MT,10000.0,1588942.67,0.055,87391.85,87391.85,paid,0,none
+2020-03-01,Konkola Copper Mines,Exploration License,Gold,0.0,MT,65000000.0,113519.3,0.06,6811.16,6811.16,paid,0,none
+2020-03-01,First Quantum Minerals,Large Scale Mining License,Copper,477.64,MT,10000.0,4776356.18,0.055,262699.59,262699.59,paid,0,none
+2020-03-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,61879938.57,24936.52,0.06,1496.19,1496.19,paid,0,none
+2020-03-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.02,MT,87662.74,1539.67,0.06,92.38,65.55,partial,0,none
+2020-03-01,Mopani Copper Mines,Large Scale Mining License,Copper,101.6,MT,8690.92,882994.7,0.055,48564.71,48564.71,paid,0,none
+2020-03-01,Mopani Copper Mines,Exploration License,Emerald,0.01,MT,128901.45,1828.69,0.06,109.72,109.72,paid,0,none
+2020-03-01,Kansanshi Mining,Exploration License,Gold,0.0,MT,58273927.16,70788.06,0.06,4247.28,4247.28,paid,0,none
+2020-03-01,Kansanshi Mining,Exploration License,Cobalt,1.41,MT,40919.56,57531.81,0.08,4602.54,3188.37,partial,0,none
+2020-03-01,Barrick Lumwana,Large Scale Mining License,Emerald,0.02,MT,107202.12,1936.06,0.06,116.16,116.16,paid,0,none
+2020-03-01,ZCCM Investments Holdings,Gemstone Mining License,Cobalt,1.8,MT,42145.17,75834.91,0.08,6066.79,4578.71,partial,0,none
+2020-03-01,Chibuluma Mines,Gemstone Mining License,Gold,0.0,MT,65000000.0,25417.88,0.06,1525.07,1099.92,partial,0,none
+2020-03-01,Chambishi Copper Smelter,Exploration License,Copper,477.13,MT,9786.69,4669484.66,0.055,256821.66,236287.82,partial,0,none
+2020-03-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,63707512.1,26473.83,0.06,1588.43,1588.43,paid,0,none
+2020-03-01,Gemfields Zambia,Small Scale Mining License,Cobalt,1.24,MT,53314.62,65869.32,0.08,5269.55,5269.55,paid,0,none
+2020-03-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.01,MT,92359.27,1002.52,0.06,60.15,60.15,paid,0,none
+2020-03-01,Gemfields Zambia,Small Scale Mining License,Manganese,2.62,MT,310.04,813.68,0.05,40.68,40.68,paid,0,none
+2020-04-01,Konkola Copper Mines,Large Scale Mining License,Emerald,0.02,MT,94710.09,1453.96,0.06,87.24,87.24,paid,0,none
+2020-04-01,Konkola Copper Mines,Large Scale Mining License,Copper,129.09,MT,9121.94,1177539.72,0.055,64764.68,64764.68,paid,0,none
+2020-04-01,First Quantum Minerals,Exploration License,Gold,0.0,MT,55000000.0,30556.74,0.06,1833.4,1833.4,paid,0,none
+2020-04-01,Mopani Copper Mines,Exploration License,Cobalt,1.43,MT,33552.67,47815.84,0.08,3825.27,3825.27,paid,0,none
+2020-04-01,Kansanshi Mining,Exploration License,Cobalt,0.51,MT,46488.41,23737.45,0.08,1899.0,1899.0,paid,0,none
+2020-04-01,Barrick Lumwana,Gemstone Mining License,Manganese,3.186317394648876,MT,211.94195540736175,675.3143391703732,0.05,33.76571695851866,64.48,paid,1,combined_underreport
+2020-04-01,Barrick Lumwana,Large Scale Mining License,Gold,0.0,MT,65000000.0,116809.46,0.06,7008.57,7008.57,paid,0,none
+2020-04-01,Barrick Lumwana,Small Scale Mining License,Copper,370.88,MT,9533.03,3535582.3,0.055,194457.03,158567.28,partial,0,none
+2020-04-01,ZCCM Investments Holdings,Gemstone Mining License,Copper,108.48,MT,7427.81,805777.23,0.055,44317.75,44317.75,paid,0,none
+2020-04-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,65000000.0,31080.14,0.06,1864.81,1864.81,paid,0,none
+2020-04-01,Chibuluma Mines,Small Scale Mining License,Emerald,0.01,MT,102832.06,1245.73,0.06,74.74,74.74,paid,0,none
+2020-04-01,Chibuluma Mines,Small Scale Mining License,Cobalt,0.58,MT,55000.0,31899.999999999996,0.08,2551.9999999999995,2549.95,paid,0,none
+2020-04-01,Chambishi Copper Smelter,Large Scale Mining License,Emerald,0.03,MT,106906.98,2744.49,0.06,164.67,164.67,paid,0,none
+2020-04-01,Kagem Mining,Small Scale Mining License,Emerald,0.03,MT,92307.09,3189.47,0.06,191.37,191.37,paid,0,none
+2020-04-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.02,MT,150000.0,3416.72,0.06,205.0,205.0,paid,0,none
+2020-04-01,Gemfields Zambia,Small Scale Mining License,Gold,0.0,MT,61608020.06,85425.56,0.06,5125.53,5125.53,paid,0,none
+2020-04-01,Gemfields Zambia,Exploration License,Cobalt,0.47,MT,42225.35,20031.56,0.08,1602.52,1602.52,paid,0,none
+2020-05-01,Konkola Copper Mines,Exploration License,Manganese,2.1,MT,221.33,463.86,0.05,23.19,23.19,paid,0,none
+2020-05-01,First Quantum Minerals,Small Scale Mining License,Gold,0.0,MT,55000000.0,112364.43,0.06,6741.87,6741.87,paid,0,none
+2020-05-01,Mopani Copper Mines,Large Scale Mining License,Manganese,2.67,MT,277.34,741.42,0.05,37.07,37.07,paid,0,none
+2020-05-01,Mopani Copper Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,50650.89,0.06,3039.05,3039.05,paid,0,none
+2020-05-01,Kansanshi Mining,Gemstone Mining License,Gold,0.0,MT,65000000.0,35934.32,0.06,2156.06,2156.06,paid,0,none
+2020-05-01,Barrick Lumwana,Gemstone Mining License,Emerald,0.03,MT,65636.44,1884.6,0.06,113.08,113.08,paid,0,none
+2020-05-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.02,MT,150000.0,2916.17,0.06,174.97,174.97,paid,0,none
+2020-05-01,Chibuluma Mines,Small Scale Mining License,Emerald,0.02,MT,148207.5,3206.96,0.06,192.42,192.42,paid,0,none
+2020-05-01,Chibuluma Mines,Large Scale Mining License,Copper,398.92,MT,10000.0,3989150.78,0.055,219403.29,219403.29,paid,0,none
+2020-05-01,Chambishi Copper Smelter,Gemstone Mining License,Manganese,2.35,MT,372.05,874.76,0.05,43.74,43.74,paid,0,none
+2020-05-01,Kagem Mining,Large Scale Mining License,Emerald,0.04,MT,72207.1,2544.39,0.06,152.66,152.66,paid,0,none
+2020-05-01,Kagem Mining,Exploration License,Manganese,10.17,MT,293.43,2982.72,0.05,149.14,149.14,paid,0,none
+2020-05-01,Gemfields Zambia,Gemstone Mining License,Emerald,0.01,MT,133700.32,1705.16,0.06,102.31,57.09,partial,0,none
+2020-06-01,Konkola Copper Mines,Gemstone Mining License,Gold,0.0,MT,62067007.7,102300.67,0.06,6138.04,6138.04,paid,0,none
+2020-06-01,Konkola Copper Mines,Large Scale Mining License,Manganese,2.2,MT,251.42,553.25,0.05,27.66,27.66,paid,0,none
+2020-06-01,Konkola Copper Mines,Large Scale Mining License,Copper,226.53,MT,7540.578170269014,1708167.1729110398,0.055,93949.19451010719,119052.58,paid,1,price_underreport
+2020-06-01,First Quantum Minerals,Gemstone Mining License,Manganese,3.64,MT,280.9,1023.11,0.05,51.16,51.16,paid,0,none
+2020-06-01,First Quantum Minerals,Large Scale Mining License,Gold,0.0,MT,60367563.03,95194.2,0.06,5711.65,5711.65,paid,0,none
+2020-06-01,Mopani Copper Mines,Exploration License,Cobalt,1.34,MT,42032.52,56200.65,0.08,4496.05,4496.05,paid,0,none
+2020-06-01,Mopani Copper Mines,Gemstone Mining License,Copper,430.28,MT,7901.21,3399699.27,0.055,186983.46,186983.46,paid,0,none
+2020-06-01,Mopani Copper Mines,Gemstone Mining License,Emerald,0.02,MT,79460.75,1670.0,0.06,100.2,100.2,paid,0,none
+2020-06-01,Kansanshi Mining,Large Scale Mining License,Emerald,0.01,MT,75680.53,1071.13,0.06,64.27,64.27,paid,0,none
+2020-06-01,Barrick Lumwana,Gemstone Mining License,Emerald,0.03,MT,89406.47,3051.5,0.06,183.09,183.09,paid,0,none
+2020-06-01,ZCCM Investments Holdings,Gemstone Mining License,Manganese,4.99,MT,332.23,1658.5,0.05,82.92,82.92,paid,0,none
+2020-06-01,Chibuluma Mines,Gemstone Mining License,Cobalt,0.52,MT,38682.79,20137.66,0.08,1611.01,1611.01,paid,0,none
+2020-06-01,Chambishi Copper Smelter,Gemstone Mining License,Cobalt,0.44,MT,54980.1,24046.72,0.08,1923.74,1923.74,paid,0,none
+2020-06-01,Chambishi Copper Smelter,Large Scale Mining License,Manganese,7.82,MT,264.3,2066.29,0.05,103.31,103.31,paid,0,none
+2020-06-01,Kagem Mining,Exploration License,Manganese,7.73,MT,322.27,2490.01,0.05,124.5,124.5,paid,0,none
+2020-06-01,Kagem Mining,Gemstone Mining License,Copper,117.7,MT,9918.57,1167422.31,0.055,64208.23,64208.23,paid,0,none
+2020-06-01,Gemfields Zambia,Large Scale Mining License,Cobalt,0.42,MT,41248.06,17229.75,0.08,1378.38,1303.23,partial,0,none
+2020-06-01,Gemfields Zambia,Gemstone Mining License,Manganese,10.44,MT,260.74,2720.88,0.05,136.04,136.04,paid,0,none
+2020-06-01,Gemfields Zambia,Exploration License,Emerald,0.03,MT,90007.41,3070.6,0.06,184.24,184.24,paid,0,none
+2020-07-01,Konkola Copper Mines,Small Scale Mining License,Gold,0.0,MT,57607021.02,90523.47,0.06,5431.41,5431.41,paid,0,none
+2020-07-01,Konkola Copper Mines,Small Scale Mining License,Manganese,8.08,MT,243.81,1969.05,0.05,98.45,98.45,paid,0,none
+2020-07-01,Konkola Copper Mines,Gemstone Mining License,Cobalt,0.93,MT,52948.37,49149.07,0.08,3931.93,3931.93,paid,0,none
+2020-07-01,First Quantum Minerals,Gemstone Mining License,Manganese,6.26,MT,278.3,1741.03,0.05,87.05,87.05,paid,0,none
+2020-07-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,65000000.0,45713.66,0.06,2742.82,2742.82,paid,0,none
+2020-07-01,Mopani Copper Mines,Large Scale Mining License,Cobalt,1.27,MT,55000.0,69834.54,0.08,5586.76,5586.76,paid,0,none
+2020-07-01,Mopani Copper Mines,Small Scale Mining License,Copper,264.2,MT,7487.41,1978139.28,0.055,108797.66,82300.03,partial,0,none
+2020-07-01,Kansanshi Mining,Large Scale Mining License,Manganese,8.45,MT,229.06,1935.17,0.05,96.76,96.76,paid,0,none
+2020-07-01,Barrick Lumwana,Gemstone Mining License,Emerald,0.01,MT,150000.0,1292.59,0.06,77.56,77.56,paid,0,none
+2020-07-01,ZCCM Investments Holdings,Gemstone Mining License,Copper,232.69,MT,7000.0,1628829.05,0.055,89585.6,89585.6,paid,0,none
+2020-07-01,Chibuluma Mines,Exploration License,Copper,366.21,MT,9504.27,3480522.32,0.055,191428.73,191428.73,paid,0,none
+2020-07-01,Chibuluma Mines,Large Scale Mining License,Emerald,0.01,MT,121040.91,1069.04,0.06,64.14,64.14,paid,0,none
+2020-07-01,Chambishi Copper Smelter,Gemstone Mining License,Gold,0.0,MT,57005732.62,77138.54,0.06,4628.31,4628.31,paid,0,none
+2020-07-01,Chambishi Copper Smelter,Large Scale Mining License,Manganese,9.7,MT,331.67,3218.44,0.05,160.92,160.92,paid,0,none
+2020-07-01,Kagem Mining,Small Scale Mining License,Emerald,0.03,MT,50000.0,1626.64,0.06,97.6,97.6,paid,0,none
+2020-07-01,Kagem Mining,Gemstone Mining License,Cobalt,1.28,MT,42470.97,54391.03,0.08,4351.28,4351.28,paid,0,none
+2020-07-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,58608925.47,54317.35,0.06,3259.04,3259.04,paid,0,none
+2020-07-01,Gemfields Zambia,Large Scale Mining License,Cobalt,0.75,MT,35919.4,27075.77,0.08,2166.06,2166.06,paid,0,none
+2020-08-01,Konkola Copper Mines,Large Scale Mining License,Manganese,2.76,MT,271.85,749.38,0.05,37.47,37.47,paid,0,none
+2020-08-01,First Quantum Minerals,Gemstone Mining License,Copper,263.74,MT,7000.0,1846166.17,0.055,101539.14,86205.45,partial,0,none
+2020-08-01,First Quantum Minerals,Gemstone Mining License,Cobalt,0.95,MT,55000.0,52318.78,0.08,4185.5,4185.5,paid,0,none
+2020-08-01,Mopani Copper Mines,Exploration License,Cobalt,1.5,MT,32099.81,48130.22,0.08,3850.42,3850.42,paid,0,none
+2020-08-01,Mopani Copper Mines,Gemstone Mining License,Emerald,0.03,MT,124154.78,3436.44,0.06,206.19,206.19,paid,0,none
+2020-08-01,Mopani Copper Mines,Large Scale Mining License,Manganese,4.01,MT,257.57,1033.51,0.05,51.68,51.68,paid,0,none
+2020-08-01,Kansanshi Mining,Large Scale Mining License,Copper,437.41,MT,9726.43,4254405.86,0.055,233992.32,233992.32,paid,0,none
+2020-08-01,Kansanshi Mining,Large Scale Mining License,Gold,0.0,MT,57300806.45,0.0,0.06,0.0,2811.56,paid,1,quantity_underreport
+2020-08-01,Kansanshi Mining,Gemstone Mining License,Manganese,2.82,MT,351.37,991.15,0.05,49.56,49.56,paid,0,none
+2020-08-01,Barrick Lumwana,Small Scale Mining License,Manganese,3.97,MT,294.02,1166.39,0.05,58.32,58.32,paid,0,none
+2020-08-01,ZCCM Investments Holdings,Gemstone Mining License,Emerald,0.01,MT,64146.79,845.74,0.06,50.74,50.74,paid,0,none
+2020-08-01,ZCCM Investments Holdings,Exploration License,Gold,0.0,MT,58742078.31,79872.67,0.06,4792.36,4792.36,paid,0,none
+2020-08-01,Chibuluma Mines,Gemstone Mining License,Cobalt,0.5,MT,41435.29,20681.51,0.08,1654.52,1654.52,paid,0,none
+2020-08-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,60064997.55,106081.25,0.06,6364.88,6364.88,paid,0,none
+2020-08-01,Chambishi Copper Smelter,Small Scale Mining License,Gold,0.0,MT,55000000.0,63242.46,0.06,3794.55,3794.55,paid,0,none
+2020-08-01,Kagem Mining,Exploration License,Gold,0.0,MT,55000000.0,0.0,0.06,0.0,3810.29,paid,1,quantity_underreport
+2020-08-01,Gemfields Zambia,Exploration License,Manganese,2.15,MT,292.78,628.54,0.05,31.43,31.43,paid,0,none
+2020-08-01,Gemfields Zambia,Small Scale Mining License,Copper,297.35,MT,8799.48,2616507.56,0.055,143907.92,143907.92,paid,0,none
+2020-09-01,Konkola Copper Mines,Large Scale Mining License,Emerald,0.01,MT,50000.0,420.29,0.06,25.22,18.24,partial,0,none
+2020-09-01,Konkola Copper Mines,Exploration License,Cobalt,0.6,MT,55000.0,32820.15,0.08,2625.61,2625.61,paid,0,none
+2020-09-01,First Quantum Minerals,Gemstone Mining License,Cobalt,1.19,MT,37775.09,44832.33,0.08,3586.59,1797.07,partial,0,none
+2020-09-01,Mopani Copper Mines,Small Scale Mining License,Manganese,2.78,MT,285.2,791.76,0.05,39.59,39.59,paid,0,none
+2020-09-01,Mopani Copper Mines,Large Scale Mining License,Copper,557.73,MT,9655.07,5384891.73,0.055,296169.05,296169.05,paid,0,none
+2020-09-01,Kansanshi Mining,Large Scale Mining License,Emerald,0.01,MT,92152.23,1335.73,0.06,80.14,65.22,partial,0,none
+2020-09-01,Kansanshi Mining,Gemstone Mining License,Gold,0.0,MT,55000000.0,32366.1,0.06,1941.97,1941.97,paid,0,none
+2020-09-01,Barrick Lumwana,Exploration License,Copper,388.38,MT,9669.43,3755401.8,0.055,206547.1,206547.1,paid,0,none
+2020-09-01,Barrick Lumwana,Gemstone Mining License,Cobalt,0.61,MT,33493.45,20379.64,0.08,1630.37,1630.37,paid,0,none
+2020-09-01,ZCCM Investments Holdings,Exploration License,Copper,297.97,MT,9345.76,2784785.82,0.055,153163.22,153163.22,paid,0,none
+2020-09-01,ZCCM Investments Holdings,Small Scale Mining License,Cobalt,1.04,MT,49161.14,51142.57,0.08,4091.41,4091.41,paid,0,none
+2020-09-01,ZCCM Investments Holdings,Gemstone Mining License,Manganese,2.26,MT,307.22,693.43,0.05,34.67,34.67,paid,0,none
+2020-09-01,Chibuluma Mines,Gemstone Mining License,Emerald,0.02,MT,77251.65,1855.6,0.06,111.34,111.34,paid,0,none
+2020-09-01,Chibuluma Mines,Large Scale Mining License,Manganese,5.12,MT,221.58,1133.51,0.05,56.68,56.68,paid,0,none
+2020-09-01,Chibuluma Mines,Exploration License,Cobalt,0.74,MT,30029.3,22272.55,0.08,1781.8,1781.8,paid,0,none
+2020-09-01,Chambishi Copper Smelter,Exploration License,Cobalt,1.4,MT,30000.0,41889.61,0.08,3351.17,3351.17,paid,0,none
+2020-09-01,Chambishi Copper Smelter,Gemstone Mining License,Emerald,0.03,MT,112192.52,3347.49,0.06,200.85,200.85,paid,0,none
+2020-09-01,Kagem Mining,Large Scale Mining License,Manganese,3.51,MT,278.85,979.68,0.05,48.98,48.98,paid,0,none
+2020-09-01,Kagem Mining,Exploration License,Gold,0.0,MT,55000000.0,27365.63,0.06,1641.94,1528.27,partial,0,none
+2020-09-01,Kagem Mining,Exploration License,Copper,193.28297554593797,MT,5106.208808761784,986943.232316357,0.055,54281.87777739963,122038.84,paid,1,combined_underreport
+2020-09-01,Gemfields Zambia,Gemstone Mining License,Manganese,8.04,MT,310.2,2493.36,0.05,124.67,124.67,paid,0,none
+2020-09-01,Gemfields Zambia,Large Scale Mining License,Gold,0.0,MT,60570244.06,32839.73,0.06,1970.38,1970.38,paid,0,none
+2020-09-01,Gemfields Zambia,Exploration License,Copper,352.37,MT,7000.0,2466601.87,0.055,135663.1,110303.79,partial,0,none
+2020-10-01,Konkola Copper Mines,Exploration License,Emerald,0.01,MT,87581.68,979.96,0.06,58.8,58.8,paid,0,none
+2020-10-01,Konkola Copper Mines,Gemstone Mining License,Gold,0.0,MT,61231865.99,58699.4,0.06,3521.96,3521.96,paid,0,none
+2020-10-01,First Quantum Minerals,Small Scale Mining License,Cobalt,2.0,MT,50463.03,101111.78,0.08,8088.94,8088.94,paid,0,none
+2020-10-01,Mopani Copper Mines,Small Scale Mining License,Gold,0.0,MT,62501531.94,56278.19,0.06,3376.69,3376.69,paid,0,none
+2020-10-01,Mopani Copper Mines,Small Scale Mining License,Cobalt,1.7,MT,51622.81,87983.89,0.08,7038.71,4428.53,partial,0,none
+2020-10-01,Mopani Copper Mines,Exploration License,Copper,205.24,MT,8144.64,1671631.98,0.055,91939.76,91939.76,paid,0,none
+2020-10-01,Kansanshi Mining,Exploration License,Manganese,8.98,MT,254.01,2281.11,0.05,114.06,114.06,paid,0,none
+2020-10-01,Barrick Lumwana,Small Scale Mining License,Gold,0.0,MT,55000000.0,34275.25,0.06,2056.51,2056.51,paid,0,none
+2020-10-01,Barrick Lumwana,Exploration License,Emerald,0.02,MT,90338.92,1368.62,0.06,82.12,82.12,paid,0,none
+2020-10-01,Barrick Lumwana,Exploration License,Cobalt,1.92,MT,30178.1,57866.47,0.08,4629.32,4629.32,paid,0,none
+2020-10-01,ZCCM Investments Holdings,Small Scale Mining License,Gold,0.0,MT,63166267.96,49224.94,0.06,2953.5,1687.99,partial,0,none
+2020-10-01,ZCCM Investments Holdings,Gemstone Mining License,Cobalt,1.55,MT,30000.0,46538.87,0.08,3723.11,3723.11,paid,0,none
+2020-10-01,ZCCM Investments Holdings,Exploration License,Copper,506.29,MT,7317.03,3704554.9,0.055,203750.52,203750.52,paid,0,none
+2020-10-01,Chibuluma Mines,Small Scale Mining License,Cobalt,1.39,MT,32018.4,44628.17,0.08,3570.25,3570.25,paid,0,none
+2020-10-01,Chibuluma Mines,Exploration License,Copper,163.05,MT,9788.57,1596042.68,0.055,87782.35,87782.35,paid,0,none
+2020-10-01,Chambishi Copper Smelter,Gemstone Mining License,Manganese,2.74,MT,192.9,528.03,0.05,26.4,26.4,paid,0,none
+2020-10-01,Chambishi Copper Smelter,Large Scale Mining License,Emerald,0.02,MT,107774.96,2663.52,0.06,159.81,159.81,paid,0,none
+2020-10-01,Chambishi Copper Smelter,Large Scale Mining License,Copper,130.89,MT,9861.6,1290821.94,0.055,70995.21,70995.21,paid,0,none
+2020-10-01,Kagem Mining,Large Scale Mining License,Manganese,7.7,MT,219.33,1688.93,0.05,84.45,84.45,paid,0,none
+2020-10-01,Kagem Mining,Gemstone Mining License,Cobalt,0.82,MT,33948.0,27901.66,0.08,2232.13,2232.13,paid,0,none
+2020-10-01,Gemfields Zambia,Large Scale Mining License,Cobalt,1.99,MT,43023.63,85402.56,0.08,6832.2,6832.2,paid,0,none
+2020-10-01,Gemfields Zambia,Small Scale Mining License,Manganese,5.5,MT,250.52,1378.18,0.05,68.91,68.91,paid,0,none
+2020-10-01,Gemfields Zambia,Small Scale Mining License,Gold,0.0,MT,58560933.73,94919.75,0.06,5695.18,4960.68,partial,0,none
+2020-11-01,Konkola Copper Mines,Large Scale Mining License,Copper,359.26,MT,8794.22,3159386.37,0.055,173766.25,173766.25,paid,0,none
+2020-11-01,Konkola Copper Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,134296.32,0.06,8057.78,8057.78,paid,0,none
+2020-11-01,First Quantum Minerals,Exploration License,Copper,509.12,MT,7381.75,3758234.52,0.055,206702.9,186583.99,partial,0,none
+2020-11-01,First Quantum Minerals,Small Scale Mining License,Emerald,0.02,MT,133880.92,3061.5,0.06,183.69,105.4,partial,0,none
+2020-11-01,Mopani Copper Mines,Exploration License,Copper,163.06,MT,8604.99,1403104.04,0.055,77170.72,77170.72,paid,0,none
+2020-11-01,Mopani Copper Mines,Small Scale Mining License,Gold,0.0,MT,65000000.0,86060.91,0.06,5163.65,2957.5,partial,0,none
+2020-11-01,Mopani Copper Mines,Gemstone Mining License,Emerald,0.03,MT,92524.92,2470.86,0.06,148.25,148.25,paid,0,none
+2020-11-01,Kansanshi Mining,Large Scale Mining License,Gold,0.0,MT,57656007.76,46659.4,0.06,2799.56,2799.56,paid,0,none
+2020-11-01,Barrick Lumwana,Small Scale Mining License,Copper,360.8,MT,10000.0,3608026.11,0.055,198441.44,198441.44,paid,0,none
+2020-11-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.02,MT,71740.92,1707.72,0.06,102.46,102.46,paid,0,none
+2020-11-01,Chibuluma Mines,Exploration License,Manganese,6.57,MT,275.82,1812.1374,0.05,90.60687000000001,90.55,paid,0,none
+2020-11-01,Chambishi Copper Smelter,Small Scale Mining License,Copper,285.29,MT,7883.08,2248952.16,0.055,123692.37,123692.37,paid,0,none
+2020-11-01,Chambishi Copper Smelter,Small Scale Mining License,Emerald,0.03,MT,50000.0,1712.99,0.06,102.78,102.78,paid,0,none
+2020-11-01,Kagem Mining,Gemstone Mining License,Cobalt,1.3,MT,55000.0,71332.32,0.08,5706.59,5706.59,paid,0,none
+2020-11-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,55000000.0,53636.26,0.06,3218.18,3218.18,paid,0,none
+2020-11-01,Kagem Mining,Large Scale Mining License,Manganese,4.32,MT,193.86,837.71,0.05,41.89,41.89,paid,0,none
+2020-11-01,Gemfields Zambia,Exploration License,Cobalt,1.49,MT,55000.0,82049.67,0.08,6563.97,6563.97,paid,0,none
+2020-11-01,Gemfields Zambia,Exploration License,Emerald,0.02,MT,121607.08,2380.61,0.06,142.84,142.84,paid,0,none
+2020-12-01,Konkola Copper Mines,Large Scale Mining License,Manganese,10.82,MT,262.89,2845.68,0.05,142.28,142.28,paid,0,none
+2020-12-01,Konkola Copper Mines,Gemstone Mining License,Gold,0.0,MT,65000000.0,64497.41,0.06,3869.84,3869.84,paid,0,none
+2020-12-01,First Quantum Minerals,Exploration License,Emerald,0.04,MT,50000.0,1760.65,0.06,105.64,105.64,paid,0,none
+2020-12-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,63304243.8,60379.61,0.06,3622.78,3622.78,paid,0,none
+2020-12-01,First Quantum Minerals,Small Scale Mining License,Manganese,8.8,MT,258.77,2278.08,0.05,113.9,113.9,paid,0,none
+2020-12-01,Mopani Copper Mines,Exploration License,Copper,357.64,MT,8722.7,3119559.19,0.055,171575.76,171575.76,paid,0,none
+2020-12-01,Kansanshi Mining,Small Scale Mining License,Gold,0.0,MT,65000000.0,0.0,0.06,0.0,2081.24,paid,0,none
+2020-12-01,Kansanshi Mining,Large Scale Mining License,Emerald,0.02,MT,61305.85,1057.01,0.06,63.42,63.42,paid,0,none
+2020-12-01,Kansanshi Mining,Large Scale Mining License,Manganese,5.66,MT,287.77,1628.62,0.05,81.43,81.43,paid,0,none
+2020-12-01,Barrick Lumwana,Large Scale Mining License,Emerald,0.02,MT,111753.12,2044.16,0.06,122.65,122.65,paid,0,none
+2020-12-01,Barrick Lumwana,Gemstone Mining License,Manganese,4.44,MT,313.82,1392.85,0.05,69.64,69.64,paid,0,none
+2020-12-01,Barrick Lumwana,Large Scale Mining License,Copper,89.38,MT,7000.0,625648.45,0.055,34410.66,34410.66,paid,0,none
+2020-12-01,ZCCM Investments Holdings,Small Scale Mining License,Cobalt,0.62,MT,34453.25,21514.41,0.08,1721.15,1327.96,partial,0,none
+2020-12-01,ZCCM Investments Holdings,Exploration License,Emerald,0.02,MT,143267.5,3504.95,0.06,210.3,210.3,paid,0,none
+2020-12-01,ZCCM Investments Holdings,Exploration License,Manganese,5.89,MT,265.9,1566.26,0.05,78.31,78.31,paid,0,none
+2020-12-01,Chibuluma Mines,Small Scale Mining License,Manganese,7.78,MT,294.8,2292.89,0.05,114.64,114.64,paid,0,none
+2020-12-01,Chambishi Copper Smelter,Exploration License,Cobalt,1.1,MT,44876.6,49494.53,0.08,3959.56,3959.56,paid,0,none
+2020-12-01,Chambishi Copper Smelter,Exploration License,Manganese,8.63,MT,252.99,2184.34,0.05,109.22,109.22,paid,0,none
+2020-12-01,Chambishi Copper Smelter,Exploration License,Gold,0.0,MT,61154444.08,69838.86,0.06,4190.33,4190.33,paid,0,none
+2020-12-01,Kagem Mining,Gemstone Mining License,Copper,186.37,MT,8044.08,1499166.31,0.055,82454.15,82454.15,paid,0,none
+2020-12-01,Kagem Mining,Large Scale Mining License,Emerald,0.03,MT,110060.83,3074.16,0.06,184.45,184.45,paid,0,none
+2020-12-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.03,MT,50000.0,1564.39,0.06,93.86,93.86,paid,0,none
+2020-12-01,Gemfields Zambia,Large Scale Mining License,Copper,358.79,MT,8382.24,3007448.89,0.055,165409.69,165409.69,paid,0,none
+2021-01-01,Konkola Copper Mines,Large Scale Mining License,Emerald,0.03,MT,124804.96,3572.68,0.06,214.36,214.36,paid,0,none
+2021-01-01,Konkola Copper Mines,Large Scale Mining License,Copper,254.88,MT,9265.54,2361641.44,0.055,129890.28,129890.28,paid,0,none
+2021-01-01,Konkola Copper Mines,Gemstone Mining License,Manganese,2.48,MT,387.17,961.8,0.05,48.09,48.09,paid,0,none
+2021-01-01,First Quantum Minerals,Small Scale Mining License,Manganese,4.54,MT,361.35,1640.83,0.05,82.04,82.04,paid,0,none
+2021-01-01,Mopani Copper Mines,Small Scale Mining License,Emerald,0.01,MT,55777.74,658.59,0.06,39.52,39.52,paid,0,none
+2021-01-01,Kansanshi Mining,Small Scale Mining License,Cobalt,0.49,MT,37916.67,18520.8,0.08,1481.66,1481.66,paid,0,none
+2021-01-01,Kansanshi Mining,Gemstone Mining License,Gold,0.0,MT,59789149.15,63988.91,0.06,3839.33,3464.56,partial,0,none
+2021-01-01,Barrick Lumwana,Exploration License,Gold,0.0,MT,59707413.7,84102.24,0.06,5046.13,5046.13,paid,0,none
+2021-01-01,ZCCM Investments Holdings,Small Scale Mining License,Copper,264.1,MT,9159.09,2418932.62,0.055,133041.29,133041.29,paid,0,none
+2021-01-01,ZCCM Investments Holdings,Gemstone Mining License,Emerald,0.01,MT,62374.38,400.45,0.06,24.03,24.03,paid,0,none
+2021-01-01,ZCCM Investments Holdings,Large Scale Mining License,Cobalt,1.15,MT,22174.24614383583,25500.383065411203,0.08,2040.0306452328962,3339.41,paid,1,price_underreport
+2021-01-01,Chibuluma Mines,Gemstone Mining License,Manganese,3.59,MT,256.27,920.52,0.05,46.03,46.03,paid,0,none
+2021-01-01,Chambishi Copper Smelter,Exploration License,Cobalt,1.41,MT,39228.43,55407.31,0.08,4432.58,4432.58,paid,0,none
+2021-01-01,Chambishi Copper Smelter,Small Scale Mining License,Emerald,0.01,MT,119735.56,1332.69,0.06,79.96,79.96,paid,0,none
+2021-01-01,Kagem Mining,Exploration License,Emerald,0.005075045455672562,MT,123506.35,626.800340314205,0.06,37.6080204188523,69.45,paid,1,quantity_underreport
+2021-01-01,Gemfields Zambia,Exploration License,Emerald,0.01,MT,144325.84,1717.39,0.06,103.04,103.04,paid,0,none
+2021-01-01,Gemfields Zambia,Small Scale Mining License,Copper,179.15,MT,10000.0,1791511.91,0.055,98533.16,98533.16,paid,0,none
+2021-02-01,Konkola Copper Mines,Small Scale Mining License,Copper,417.88,MT,8347.51,3488264.07,0.055,191854.52,191854.52,paid,0,none
+2021-02-01,Konkola Copper Mines,Exploration License,Cobalt,1.37,MT,48193.22,65927.22,0.08,5274.18,5274.18,paid,0,none
+2021-02-01,First Quantum Minerals,Large Scale Mining License,Manganese,2.17,MT,298.54,647.51,0.05,32.38,32.38,paid,0,none
+2021-02-01,First Quantum Minerals,Large Scale Mining License,Emerald,0.01,MT,50000.0,500.0,0.06,30.0,34.91,paid,0,none
+2021-02-01,First Quantum Minerals,Small Scale Mining License,Gold,0.0,MT,65000000.0,70438.15,0.06,4226.29,4226.29,paid,0,none
+2021-02-01,Mopani Copper Mines,Gemstone Mining License,Copper,105.47,MT,8746.68,922506.66,0.055,50737.87,50737.87,paid,0,none
+2021-02-01,Mopani Copper Mines,Large Scale Mining License,Cobalt,0.48,MT,55000.0,26339.9,0.08,2107.19,1996.96,partial,0,none
+2021-02-01,Kansanshi Mining,Exploration License,Cobalt,0.59,MT,38584.65,22725.07,0.08,1818.01,1818.01,paid,0,none
+2021-02-01,Kansanshi Mining,Large Scale Mining License,Manganese,9.51,MT,362.12,3442.0,0.05,172.1,172.1,paid,0,none
+2021-02-01,Kansanshi Mining,Gemstone Mining License,Gold,0.0,MT,55000000.0,74472.66,0.06,4468.36,4468.36,paid,0,none
+2021-02-01,Barrick Lumwana,Gemstone Mining License,Copper,399.69,MT,7000.0,2797853.45,0.055,153881.94,153881.94,paid,0,none
+2021-02-01,Barrick Lumwana,Small Scale Mining License,Cobalt,1.43,MT,30000.0,42835.21,0.08,3426.82,2114.06,partial,0,none
+2021-02-01,ZCCM Investments Holdings,Exploration License,Manganese,3.81,MT,324.05,1236.19,0.05,61.81,61.81,paid,0,none
+2021-02-01,ZCCM Investments Holdings,Small Scale Mining License,Copper,276.8,MT,9034.5,2500784.2,0.055,137543.13,137543.13,paid,0,none
+2021-02-01,ZCCM Investments Holdings,Large Scale Mining License,Emerald,0.01,MT,84139.42,1083.79,0.06,65.03,65.03,paid,0,none
+2021-02-01,Chibuluma Mines,Exploration License,Manganese,7.65,MT,346.85,2654.53,0.05,132.73,132.73,paid,0,none
+2021-02-01,Chambishi Copper Smelter,Exploration License,Manganese,4.5,MT,320.56,1442.35,0.05,72.12,72.12,paid,0,none
+2021-02-01,Kagem Mining,Gemstone Mining License,Gold,0.0,MT,64741822.03,61855.47,0.06,3711.33,1919.16,partial,0,none
+2021-02-01,Kagem Mining,Gemstone Mining License,Cobalt,1.35,MT,55000.0,74287.96,0.08,5943.04,5943.04,paid,0,none
+2021-02-01,Kagem Mining,Small Scale Mining License,Manganese,8.41,MT,207.33,1744.33,0.05,87.22,87.22,paid,0,none
+2021-02-01,Gemfields Zambia,Large Scale Mining License,Manganese,6.59,MT,369.69,2436.48,0.05,121.82,121.82,paid,0,none
+2021-02-01,Gemfields Zambia,Gemstone Mining License,Cobalt,0.78,MT,44846.56,34875.53,0.08,2790.04,2790.04,paid,0,none
+2021-03-01,Konkola Copper Mines,Gemstone Mining License,Emerald,0.01,MT,123267.99,1848.9,0.06,110.93,110.93,paid,0,none
+2021-03-01,Konkola Copper Mines,Small Scale Mining License,Gold,0.0,MT,65000000.0,57577.56,0.06,3454.65,1899.59,partial,0,none
+2021-03-01,First Quantum Minerals,Large Scale Mining License,Gold,0.0,MT,65000000.0,66720.77,0.06,4003.25,4003.25,paid,0,none
+2021-03-01,First Quantum Minerals,Small Scale Mining License,Cobalt,1.4,MT,47841.78,67008.37,0.08,5360.67,5360.67,paid,0,none
+2021-03-01,First Quantum Minerals,Large Scale Mining License,Emerald,0.03,MT,123687.63,3521.63,0.06,211.3,211.3,paid,0,none
+2021-03-01,Mopani Copper Mines,Gemstone Mining License,Copper,352.45,MT,8451.42,2978677.21,0.055,163827.25,163827.25,paid,0,none
+2021-03-01,Mopani Copper Mines,Large Scale Mining License,Cobalt,1.1,MT,37880.34,41618.34,0.08,3329.47,3329.47,paid,0,none
+2021-03-01,Kansanshi Mining,Exploration License,Cobalt,0.65,MT,50047.83,32560.74,0.08,2604.86,2604.86,paid,0,none
+2021-03-01,Barrick Lumwana,Small Scale Mining License,Emerald,0.03,MT,102525.87,3272.71,0.06,196.36,196.36,paid,0,none
+2021-03-01,Barrick Lumwana,Exploration License,Manganese,8.69,MT,363.78,3159.85,0.05,157.99,157.99,paid,0,none
+2021-03-01,ZCCM Investments Holdings,Gemstone Mining License,Manganese,6.5,MT,250.26,1627.27,0.05,81.36,81.36,paid,0,none
+2021-03-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,65000000.0,66849.12,0.06,4010.95,4010.95,paid,0,none
+2021-03-01,Chibuluma Mines,Exploration License,Manganese,6.6,MT,267.85,1768.46,0.05,88.42,68.87,partial,0,none
+2021-03-01,Chambishi Copper Smelter,Small Scale Mining License,Cobalt,2.27,MT,48731.11,110461.35,0.08,8836.91,8836.91,paid,0,none
+2021-03-01,Kagem Mining,Large Scale Mining License,Copper,351.17,MT,10000.0,3511709.14,0.055,193144.0,193144.0,paid,0,none
+2021-03-01,Kagem Mining,Small Scale Mining License,Emerald,0.03,MT,90687.47,2352.92,0.06,141.18,141.18,paid,0,none
+2021-03-01,Kagem Mining,Exploration License,Cobalt,1.54,MT,55000.0,84808.62,0.08,6784.69,6784.69,paid,0,none
+2021-03-01,Gemfields Zambia,Large Scale Mining License,Gold,0.0,MT,65000000.0,61748.68,0.06,3704.92,3704.92,paid,0,none
+2021-03-01,Gemfields Zambia,Small Scale Mining License,Cobalt,1.26,MT,54054.21,68216.49,0.08,5457.32,5457.32,paid,0,none
+2021-04-01,Konkola Copper Mines,Gemstone Mining License,Cobalt,1.99,MT,34034.52,67873.63,0.08,5429.89,5429.89,paid,0,none
+2021-04-01,Konkola Copper Mines,Large Scale Mining License,Copper,117.96,MT,7137.62,841935.89,0.055,46306.47,46306.47,paid,0,none
+2021-04-01,Konkola Copper Mines,Exploration License,Manganese,2.36,MT,335.54,792.19,0.05,39.61,39.61,paid,0,none
+2021-04-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.04,MT,91798.78344673035,3671.951337869214,0.06,220.31708027215282,301.68,partial,1,price_underreport
+2021-04-01,Mopani Copper Mines,Exploration License,Emerald,0.01,MT,126552.25,1205.44,0.06,72.33,72.33,paid,0,none
+2021-04-01,Kansanshi Mining,Exploration License,Manganese,2.15,MT,265.19,571.26,0.05,28.56,28.56,paid,0,none
+2021-04-01,Barrick Lumwana,Large Scale Mining License,Emerald,0.02,MT,117077.91,2067.38,0.06,124.04,112.62,partial,0,none
+2021-04-01,Barrick Lumwana,Exploration License,Copper,289.28,MT,8463.98,2448477.1,0.055,134666.24,81682.2,partial,0,none
+2021-04-01,ZCCM Investments Holdings,Large Scale Mining License,Copper,488.22,MT,8622.26,4209554.79,0.055,231525.51,231525.51,paid,0,none
+2021-04-01,ZCCM Investments Holdings,Gemstone Mining License,Cobalt,1.03,MT,55000.0,56889.32,0.08,4551.15,4551.15,paid,0,none
+2021-04-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.03,MT,150000.0,3805.28,0.06,228.32,228.32,paid,0,none
+2021-04-01,Chibuluma Mines,Small Scale Mining License,Manganese,10.43,MT,400.0,4170.73,0.05,208.54,208.54,paid,0,none
+2021-04-01,Chambishi Copper Smelter,Small Scale Mining License,Gold,0.0,MT,65000000.0,0.0,0.06,0.0,3411.31,paid,0,none
+2021-04-01,Chambishi Copper Smelter,Large Scale Mining License,Cobalt,0.62,MT,55000.0,33893.6,0.08,2711.49,2711.49,paid,0,none
+2021-04-01,Kagem Mining,Large Scale Mining License,Copper,153.02,MT,9364.58,1432960.94,0.055,78812.85,78812.85,paid,0,none
+2021-04-01,Kagem Mining,Small Scale Mining License,Cobalt,0.64,MT,43238.49,27713.88,0.08,2217.11,2217.11,paid,0,none
+2021-04-01,Kagem Mining,Large Scale Mining License,Emerald,0.02,MT,131283.41,3083.91,0.06,185.03,185.03,paid,0,none
+2021-04-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.01,MT,95422.74,717.97,0.06,43.08,43.08,paid,0,none
+2021-05-01,Konkola Copper Mines,Gemstone Mining License,Manganese,6.98,MT,363.14,2533.41,0.05,126.67,126.67,paid,0,none
+2021-05-01,Konkola Copper Mines,Exploration License,Copper,221.89,MT,8417.3,1867738.47,0.055,102725.62,102725.62,paid,0,none
+2021-05-01,First Quantum Minerals,Small Scale Mining License,Manganese,5.52,MT,358.93,1983.04,0.05,99.15,99.15,paid,0,none
+2021-05-01,First Quantum Minerals,Large Scale Mining License,Cobalt,0.86,MT,43788.72,37456.1,0.08,2996.49,2996.49,paid,0,none
+2021-05-01,First Quantum Minerals,Small Scale Mining License,Gold,0.0,MT,65000000.0,80267.51,0.06,4816.05,4816.05,paid,0,none
+2021-05-01,Mopani Copper Mines,Small Scale Mining License,Manganese,6.84,MT,304.26,2082.43,0.05,104.12,104.12,paid,0,none
+2021-05-01,Mopani Copper Mines,Gemstone Mining License,Cobalt,0.64,MT,55000.0,35332.82,0.08,2826.63,2826.63,paid,0,none
+2021-05-01,Kansanshi Mining,Exploration License,Gold,0.0,MT,65000000.0,75885.28,0.06,4553.12,4553.12,paid,0,none
+2021-05-01,Barrick Lumwana,Large Scale Mining License,Copper,282.67,MT,9168.58,2591645.31,0.055,142540.49,142540.49,paid,0,none
+2021-05-01,Barrick Lumwana,Exploration License,Gold,0.0,MT,65000000.0,45809.23,0.06,2748.55,2748.55,paid,0,none
+2021-05-01,ZCCM Investments Holdings,Small Scale Mining License,Copper,457.41,MT,9103.77,4164192.32,0.055,229030.58,229030.58,paid,0,none
+2021-05-01,Chibuluma Mines,Gemstone Mining License,Gold,0.0,MT,65000000.0,82450.85,0.06,4947.05,4947.05,paid,0,none
+2021-05-01,Chibuluma Mines,Exploration License,Cobalt,1.48,MT,39683.03,58866.81,0.08,4709.34,4709.34,paid,0,none
+2021-05-01,Chambishi Copper Smelter,Gemstone Mining License,Emerald,0.01,MT,97913.31,836.47,0.06,50.19,50.19,paid,0,none
+2021-05-01,Chambishi Copper Smelter,Exploration License,Cobalt,1.02,MT,34087.03,34720.01,0.08,2777.6,2777.6,paid,0,none
+2021-05-01,Chambishi Copper Smelter,Gemstone Mining License,Manganese,4.14,MT,343.25,1419.64,0.05,70.98,70.98,paid,0,none
+2021-05-01,Kagem Mining,Gemstone Mining License,Copper,240.68,MT,7634.83,1837563.41,0.055,101065.99,101065.99,paid,0,none
+2021-05-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,57426456.36,93793.16,0.06,5627.59,4687.54,partial,0,none
+2021-05-01,Kagem Mining,Gemstone Mining License,Cobalt,2.05,MT,40678.02,83195.18,0.08,6655.61,6655.61,paid,0,none
+2021-05-01,Gemfields Zambia,Gemstone Mining License,Cobalt,1.81,MT,55000.0,99475.92,0.08,7958.07,7958.07,paid,0,none
+2021-05-01,Gemfields Zambia,Exploration License,Manganese,9.7,MT,274.33,2660.47,0.05,133.02,133.02,paid,0,none
+2021-06-01,Konkola Copper Mines,Gemstone Mining License,Emerald,0.02,MT,83774.02,1362.23,0.06,81.73,81.73,paid,0,none
+2021-06-01,First Quantum Minerals,Exploration License,Gold,0.0,MT,58528266.02,101672.59,0.06,6100.36,4650.08,partial,0,none
+2021-06-01,First Quantum Minerals,Large Scale Mining License,Emerald,0.04,MT,136130.81,4957.37,0.06,297.44,297.44,paid,0,none
+2021-06-01,Mopani Copper Mines,Exploration License,Cobalt,1.02,MT,45092.22,46212.88,0.08,3697.03,3697.03,paid,0,none
+2021-06-01,Mopani Copper Mines,Large Scale Mining License,Emerald,0.02,MT,149798.94,3533.89,0.06,212.03,212.03,paid,0,none
+2021-06-01,Mopani Copper Mines,Exploration License,Manganese,6.42,MT,315.82,2028.11,0.05,101.41,101.41,paid,0,none
+2021-06-01,Kansanshi Mining,Small Scale Mining License,Copper,358.1,MT,10000.0,3581027.4,0.055,196956.51,196956.51,paid,0,none
+2021-06-01,Barrick Lumwana,Gemstone Mining License,Gold,0.0,MT,55000000.0,52636.51,0.06,3158.19,3158.19,paid,0,none
+2021-06-01,Barrick Lumwana,Large Scale Mining License,Emerald,0.03,MT,89261.58,2341.33,0.06,140.48,140.48,paid,0,none
+2021-06-01,ZCCM Investments Holdings,Small Scale Mining License,Manganese,3.42,MT,267.99,916.88,0.05,45.84,45.84,paid,0,none
+2021-06-01,ZCCM Investments Holdings,Large Scale Mining License,Gold,0.0,MT,65000000.0,52574.32,0.06,3154.46,3154.46,paid,0,none
+2021-06-01,Chibuluma Mines,Gemstone Mining License,Cobalt,0.42,MT,47462.36,20163.76,0.08,1613.1,1613.1,paid,0,none
+2021-06-01,Chibuluma Mines,Exploration License,Copper,174.11,MT,7000.0,1218771.3,0.055,67032.42,67032.42,paid,0,none
+2021-06-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,55000000.0,78144.3,0.06,4688.66,4688.66,paid,0,none
+2021-06-01,Chambishi Copper Smelter,Large Scale Mining License,Emerald,0.03,MT,127624.9,3671.22,0.06,220.27,220.27,paid,0,none
+2021-06-01,Chambishi Copper Smelter,Exploration License,Manganese,5.03,MT,281.38,1415.75,0.05,70.79,70.79,paid,0,none
+2021-06-01,Chambishi Copper Smelter,Small Scale Mining License,Copper,360.27,MT,7939.0,2860190.69,0.055,157310.49,157310.49,paid,0,none
+2021-06-01,Kagem Mining,Large Scale Mining License,Gold,0.0,MT,65000000.0,102176.98,0.06,6130.62,6130.62,paid,0,none
+2021-06-01,Kagem Mining,Small Scale Mining License,Emerald,0.02,MT,129449.39,3234.25,0.06,194.05,194.05,paid,0,none
+2021-06-01,Kagem Mining,Gemstone Mining License,Cobalt,1.34,MT,55000.0,73882.75,0.08,5910.62,5910.62,paid,0,none
+2021-06-01,Gemfields Zambia,Large Scale Mining License,Gold,0.0,MT,65000000.0,23451.15,0.06,1407.07,1407.07,paid,0,none
+2021-07-01,Konkola Copper Mines,Small Scale Mining License,Emerald,0.02,MT,130700.99,1998.8,0.06,119.93,119.93,paid,0,none
+2021-07-01,Konkola Copper Mines,Exploration License,Manganese,6.32,MT,217.71,1376.9,0.05,68.84,68.84,paid,0,none
+2021-07-01,First Quantum Minerals,Small Scale Mining License,Manganese,9.26,MT,266.37,2465.81,0.05,123.29,123.29,paid,0,none
+2021-07-01,First Quantum Minerals,Large Scale Mining License,Cobalt,0.55,MT,41534.2,22949.46,0.08,1835.96,1835.96,paid,0,none
+2021-07-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,55000000.0,93236.86,0.06,5594.21,5594.21,paid,0,none
+2021-07-01,Mopani Copper Mines,Exploration License,Gold,0.0,MT,65000000.0,31779.31,0.06,1906.76,1906.76,paid,0,none
+2021-07-01,Mopani Copper Mines,Large Scale Mining License,Copper,664.7,MT,8171.45,5431547.21,0.055,298735.1,298735.1,paid,0,none
+2021-07-01,Mopani Copper Mines,Small Scale Mining License,Manganese,3.95,MT,304.18,1201.28,0.05,60.06,60.06,paid,0,none
+2021-07-01,Kansanshi Mining,Small Scale Mining License,Copper,236.01,MT,8195.01,1934069.93,0.055,106373.85,106373.85,paid,0,none
+2021-07-01,Kansanshi Mining,Exploration License,Cobalt,2.02,MT,40270.9,81290.24,0.08,6503.22,6503.22,paid,0,none
+2021-07-01,Kansanshi Mining,Large Scale Mining License,Manganese,6.74,MT,244.97,1649.98,0.05,82.5,82.5,paid,0,none
+2021-07-01,Barrick Lumwana,Gemstone Mining License,Cobalt,1.58,MT,46478.79,73363.7,0.08,5869.1,5869.1,paid,0,none
+2021-07-01,ZCCM Investments Holdings,Gemstone Mining License,Gold,0.0,MT,62438723.21,47680.56,0.06,2860.83,2860.83,paid,0,none
+2021-07-01,ZCCM Investments Holdings,Gemstone Mining License,Emerald,0.03,MT,50000.0,1266.02,0.06,75.96,75.96,paid,0,none
+2021-07-01,ZCCM Investments Holdings,Gemstone Mining License,Copper,154.4,MT,9480.76,1463829.2,0.055,80510.61,80510.61,paid,0,none
+2021-07-01,Chibuluma Mines,Exploration License,Emerald,0.01,MT,99947.91,1149.57,0.06,68.97,68.97,paid,0,none
+2021-07-01,Chibuluma Mines,Small Scale Mining License,Manganese,9.88,MT,233.01,2301.46,0.05,115.07,115.07,paid,0,none
+2021-07-01,Chambishi Copper Smelter,Small Scale Mining License,Emerald,0.03,MT,92830.6,2753.16,0.06,165.19,165.19,paid,0,none
+2021-07-01,Kagem Mining,Gemstone Mining License,Manganese,5.85,MT,302.81,1770.16,0.05,88.51,88.51,paid,0,none
+2021-07-01,Kagem Mining,Gemstone Mining License,Emerald,0.02,MT,65792.61,1481.96,0.06,88.92,88.92,paid,0,none
+2021-07-01,Gemfields Zambia,Exploration License,Cobalt,1.55,MT,40238.19,62369.72,0.08,4989.58,4989.58,paid,0,none
+2021-07-01,Gemfields Zambia,Large Scale Mining License,Gold,0.0,MT,61768526.75,91589.41,0.06,5495.36,2755.52,partial,0,none
+2021-07-01,Gemfields Zambia,Small Scale Mining License,Copper,449.49,MT,10000.0,4494875.38,0.055,247218.15,247218.15,paid,0,none
+2021-08-01,Konkola Copper Mines,Large Scale Mining License,Emerald,0.01,MT,128034.8,995.77,0.06,59.75,59.75,paid,0,none
+2021-08-01,First Quantum Minerals,Gemstone Mining License,Manganese,6.28,MT,252.28,1584.45,0.05,79.22,79.22,paid,0,none
+2021-08-01,First Quantum Minerals,Gemstone Mining License,Cobalt,0.7,MT,49304.04,34473.59,0.08,2757.89,2757.89,paid,0,none
+2021-08-01,Mopani Copper Mines,Small Scale Mining License,Manganese,2.44,MT,268.74,655.89,0.05,32.79,32.79,paid,0,none
+2021-08-01,Kansanshi Mining,Exploration License,Copper,444.6,MT,9204.34,4092248.14,0.055,225073.65,225073.65,paid,0,none
+2021-08-01,Kansanshi Mining,Small Scale Mining License,Cobalt,0.54,MT,47965.46,25697.77,0.08,2055.82,2055.82,paid,0,none
+2021-08-01,Kansanshi Mining,Gemstone Mining License,Gold,0.0,MT,55000000.0,18461.86,0.06,1107.71,1107.71,paid,0,none
+2021-08-01,Barrick Lumwana,Large Scale Mining License,Gold,0.0,MT,55000000.0,59948.17,0.06,3596.89,3596.89,paid,0,none
+2021-08-01,Barrick Lumwana,Gemstone Mining License,Manganese,4.67,MT,246.24,1149.27,0.05,57.46,57.46,paid,0,none
+2021-08-01,Barrick Lumwana,Exploration License,Copper,418.32,MT,7000.0,2928227.62,0.055,161052.52,161052.52,paid,0,none
+2021-08-01,ZCCM Investments Holdings,Gemstone Mining License,Copper,249.55,MT,7000.0,1746815.9,0.055,96074.87,96074.87,paid,0,none
+2021-08-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.03,MT,50000.0,1399.2,0.06,83.95,83.95,paid,0,none
+2021-08-01,Chibuluma Mines,Small Scale Mining License,Cobalt,0.61,MT,34748.64,21114.73,0.08,1689.18,1689.18,paid,0,none
+2021-08-01,Chibuluma Mines,Large Scale Mining License,Manganese,6.85,MT,325.64,2231.54,0.05,111.58,111.58,paid,0,none
+2021-08-01,Chambishi Copper Smelter,Large Scale Mining License,Gold,0.0,MT,61790395.89,49562.24,0.06,2973.73,2973.73,paid,0,none
+2021-08-01,Chambishi Copper Smelter,Gemstone Mining License,Cobalt,1.02,MT,46181.65,47311.31,0.08,3784.91,3784.91,paid,0,none
+2021-08-01,Chambishi Copper Smelter,Small Scale Mining License,Manganese,7.55,MT,204.18,1542.04,0.05,77.1,77.1,paid,0,none
+2021-08-01,Kagem Mining,Large Scale Mining License,Cobalt,0.62,MT,37106.02,22999.78,0.08,1839.98,1839.98,paid,0,none
+2021-08-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,58346830.68,45140.09,0.06,2708.41,2708.41,paid,0,none
+2021-08-01,Kagem Mining,Gemstone Mining License,Emerald,0.01,MT,94743.35,585.94,0.06,35.16,35.16,paid,0,none
+2021-08-01,Gemfields Zambia,Exploration License,Emerald,0.02,MT,86045.74,1731.86,0.06,103.91,103.91,paid,0,none
+2021-08-01,Gemfields Zambia,Exploration License,Copper,275.09,MT,9231.09,2539366.06,0.055,139665.13,139665.13,paid,0,none
+2021-08-01,Gemfields Zambia,Gemstone Mining License,Manganese,5.85,MT,310.41,1815.45,0.05,90.77,90.77,paid,0,none
+2021-09-01,Konkola Copper Mines,Large Scale Mining License,Copper,119.88,MT,10000.0,1198807.58,0.055,65934.42,65934.42,paid,0,none
+2021-09-01,Konkola Copper Mines,Small Scale Mining License,Manganese,4.06,MT,252.15,1022.85,0.05,51.14,51.14,paid,0,none
+2021-09-01,First Quantum Minerals,Small Scale Mining License,Manganese,1.68,MT,204.08,342.41,0.05,17.12,9.52,partial,0,none
+2021-09-01,Mopani Copper Mines,Exploration License,Manganese,6.34,MT,260.95,1655.5,0.05,82.78,82.78,paid,0,none
+2021-09-01,Mopani Copper Mines,Exploration License,Cobalt,0.56,MT,33619.09,18880.67,0.08,1510.45,1510.45,paid,0,none
+2021-09-01,Mopani Copper Mines,Large Scale Mining License,Gold,0.0,MT,59528312.76,88901.08,0.06,5334.07,5334.07,paid,0,none
+2021-09-01,Kansanshi Mining,Exploration License,Gold,0.0,MT,55000000.0,31996.07,0.06,1919.76,1919.76,paid,0,none
+2021-09-01,Kansanshi Mining,Large Scale Mining License,Copper,472.11,MT,10000.0,4721067.64,0.055,259658.72,259658.72,paid,0,none
+2021-09-01,Barrick Lumwana,Large Scale Mining License,Cobalt,1.34,MT,51725.68,69153.27,0.08,5532.26,5532.26,paid,0,none
+2021-09-01,Barrick Lumwana,Small Scale Mining License,Copper,254.93,MT,7961.86,2029715.09,0.055,111634.33,111634.33,paid,0,none
+2021-09-01,Barrick Lumwana,Exploration License,Manganese,6.27,MT,258.09,1618.16,0.05,80.91,80.91,paid,0,none
+2021-09-01,ZCCM Investments Holdings,Gemstone Mining License,Gold,0.0,MT,59758782.74,109803.39,0.06,6588.2,4378.23,partial,0,none
+2021-09-01,ZCCM Investments Holdings,Gemstone Mining License,Cobalt,1.74,MT,42147.76,73505.69,0.08,5880.45,5880.45,paid,0,none
+2021-09-01,Chibuluma Mines,Small Scale Mining License,Cobalt,1.44,MT,44971.42,64899.82,0.08,5191.99,5191.99,paid,0,none
+2021-09-01,Chambishi Copper Smelter,Gemstone Mining License,Cobalt,1.27,MT,37816.91,48150.18,0.08,3852.01,3852.01,paid,0,none
+2021-09-01,Chambishi Copper Smelter,Small Scale Mining License,Manganese,8.88,MT,252.89,2245.19,0.05,112.26,112.26,paid,0,none
+2021-09-01,Kagem Mining,Exploration License,Copper,224.58,MT,7850.9,1763174.47,0.055,96974.6,85302.96,partial,0,none
+2021-09-01,Kagem Mining,Large Scale Mining License,Emerald,0.02,MT,108208.87,2375.65,0.06,142.54,142.54,paid,0,none
+2021-09-01,Gemfields Zambia,Gemstone Mining License,Copper,312.56,MT,7000.0,2187942.82,0.055,120336.86,120336.86,paid,0,none
+2021-09-01,Gemfields Zambia,Gemstone Mining License,Cobalt,0.53,MT,39912.17,20990.71,0.08,1679.26,1679.26,paid,0,none
+2021-09-01,Gemfields Zambia,Exploration License,Emerald,0.03,MT,60411.39,1957.42,0.06,117.45,117.45,paid,0,none
+2021-10-01,Konkola Copper Mines,Gemstone Mining License,Gold,0.0,MT,65000000.0,55389.28,0.06,3323.36,3323.36,paid,0,none
+2021-10-01,Konkola Copper Mines,Exploration License,Manganese,8.87,MT,309.34,2742.55,0.05,137.13,137.13,paid,0,none
+2021-10-01,First Quantum Minerals,Exploration License,Emerald,0.02,MT,55975.77,1214.72,0.06,72.88,72.88,paid,0,none
+2021-10-01,Mopani Copper Mines,Exploration License,Cobalt,1.02,MT,42489.94,43454.96,0.08,3476.4,3476.4,paid,0,none
+2021-10-01,Mopani Copper Mines,Gemstone Mining License,Gold,0.0,MT,63529067.09,107803.35,0.06,6468.2,6468.2,paid,0,none
+2021-10-01,Mopani Copper Mines,Large Scale Mining License,Copper,315.4,MT,7352.08,2318849.37,0.055,127536.72,127536.72,paid,0,none
+2021-10-01,Kansanshi Mining,Exploration License,Manganese,9.05,MT,178.94,1618.99,0.05,80.95,80.95,paid,0,none
+2021-10-01,Kansanshi Mining,Large Scale Mining License,Copper,492.46,MT,8955.97,4410436.34,0.055,242574.0,242574.0,paid,0,none
+2021-10-01,Kansanshi Mining,Large Scale Mining License,Gold,0.0,MT,64042342.59,35026.75,0.06,2101.6,2101.6,paid,0,none
+2021-10-01,Barrick Lumwana,Gemstone Mining License,Gold,0.0,MT,55000000.0,65757.05,0.06,3945.42,3945.42,paid,0,none
+2021-10-01,Barrick Lumwana,Exploration License,Cobalt,2.11,MT,33206.78,70143.49,0.08,5611.48,5611.48,paid,0,none
+2021-10-01,Barrick Lumwana,Gemstone Mining License,Manganese,6.52,MT,191.52,1248.9,0.05,62.45,62.45,paid,0,none
+2021-10-01,ZCCM Investments Holdings,Exploration License,Manganese,2.63,MT,292.26,767.57,0.05,38.38,38.38,paid,0,none
+2021-10-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.03,MT,124902.95,3323.74,0.06,199.42,199.42,paid,0,none
+2021-10-01,ZCCM Investments Holdings,Large Scale Mining License,Copper,345.26,MT,8525.18,2943413.45,0.055,161887.74,161887.74,paid,0,none
+2021-10-01,Chibuluma Mines,Exploration License,Gold,0.0,MT,55124133.65,61811.13,0.06,3708.67,3708.67,paid,0,none
+2021-10-01,Chibuluma Mines,Gemstone Mining License,Emerald,0.01,MT,55926.75,610.56,0.06,36.63,36.63,paid,0,none
+2021-10-01,Chibuluma Mines,Exploration License,Copper,115.02,MT,7000.0,805142.68,0.055,44282.85,44282.85,paid,0,none
+2021-10-01,Chambishi Copper Smelter,Exploration License,Cobalt,1.19,MT,30000.0,35730.55,0.08,2858.44,2858.44,paid,0,none
+2021-10-01,Chambishi Copper Smelter,Large Scale Mining License,Emerald,0.03,MT,131172.6,3768.77,0.06,226.13,226.13,paid,0,none
+2021-10-01,Chambishi Copper Smelter,Small Scale Mining License,Gold,0.0,MT,55468072.15,58685.67,0.06,3521.14,2186.84,partial,0,none
+2021-10-01,Kagem Mining,Large Scale Mining License,Manganese,3.23,MT,296.38,956.22,0.05,47.81,47.81,paid,0,none
+2021-10-01,Gemfields Zambia,Gemstone Mining License,Cobalt,0.67,MT,43654.64,29066.44,0.08,2325.31,2325.31,paid,0,none
+2021-11-01,Konkola Copper Mines,Gemstone Mining License,Gold,0.0,MT,62661871.45,89181.56,0.06,5350.89,5350.89,paid,0,none
+2021-11-01,Konkola Copper Mines,Large Scale Mining License,Manganese,2.34,MT,238.72,559.63,0.05,27.98,27.98,paid,0,none
+2021-11-01,Konkola Copper Mines,Gemstone Mining License,Copper,536.26,MT,9423.48,5053417.63,0.055,277937.97,277937.97,paid,0,none
+2021-11-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,58040614.72,67327.77,0.06,4039.67,3441.7,partial,0,none
+2021-11-01,Mopani Copper Mines,Large Scale Mining License,Gold,0.0,MT,55000000.0,57826.27,0.06,3469.58,3469.58,paid,0,none
+2021-11-01,Mopani Copper Mines,Exploration License,Emerald,0.01,MT,131281.96,1833.8,0.06,110.03,110.03,paid,0,none
+2021-11-01,Kansanshi Mining,Gemstone Mining License,Emerald,0.04,MT,81701.11,2861.38,0.06,171.68,171.68,paid,0,none
+2021-11-01,Kansanshi Mining,Large Scale Mining License,Copper,258.48,MT,7728.28,1997601.88,0.055,109868.1,109868.1,paid,0,none
+2021-11-01,Barrick Lumwana,Exploration License,Gold,0.0,MT,56053053.79,60714.31,0.06,3642.86,3642.86,paid,0,none
+2021-11-01,Barrick Lumwana,Large Scale Mining License,Copper,190.14,MT,7000.0,1330977.67,0.055,73203.77,73203.77,paid,0,none
+2021-11-01,Barrick Lumwana,Large Scale Mining License,Manganese,5.82,MT,308.41,1793.58,0.05,89.68,89.68,paid,0,none
+2021-11-01,ZCCM Investments Holdings,Gemstone Mining License,Manganese,7.81,MT,259.47,2027.02,0.05,101.35,101.35,paid,0,none
+2021-11-01,ZCCM Investments Holdings,Exploration License,Emerald,0.02,MT,51008.34,1166.44,0.06,69.99,69.99,paid,0,none
+2021-11-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,55000000.0,93155.05,0.06,5589.3,5589.3,paid,0,none
+2021-11-01,Chambishi Copper Smelter,Exploration License,Emerald,0.02,MT,141835.41,3468.71,0.06,208.12,208.12,paid,0,none
+2021-11-01,Chambishi Copper Smelter,Small Scale Mining License,Copper,143.47,MT,10000.0,1434676.57,0.055,78907.21,78907.21,paid,0,none
+2021-11-01,Kagem Mining,Gemstone Mining License,Manganese,4.39,MT,230.4,1011.06,0.05,50.55,50.55,paid,0,none
+2021-11-01,Kagem Mining,Large Scale Mining License,Copper,442.86,MT,9520.53,4216298.1,0.055,231896.4,231896.4,paid,0,none
+2021-11-01,Gemfields Zambia,Gemstone Mining License,Manganese,3.42,MT,211.63,722.86,0.05,36.14,36.14,paid,0,none
+2021-11-01,Gemfields Zambia,Small Scale Mining License,Copper,399.31,MT,8581.01,3426455.24,0.055,188455.04,188455.04,paid,0,none
+2021-11-01,Gemfields Zambia,Gemstone Mining License,Cobalt,1.01,MT,34358.71,34769.91,0.08,2781.59,2781.59,paid,0,none
+2021-12-01,Konkola Copper Mines,Small Scale Mining License,Cobalt,0.83,MT,55000.0,45793.63,0.08,3663.49,3663.49,paid,0,none
+2021-12-01,First Quantum Minerals,Exploration License,Emerald,0.02,MT,85343.18,1652.35,0.06,99.14,99.14,paid,0,none
+2021-12-01,First Quantum Minerals,Gemstone Mining License,Manganese,9.21,MT,338.63,3118.15,0.05,155.91,155.91,paid,0,none
+2021-12-01,Mopani Copper Mines,Gemstone Mining License,Manganese,8.5,MT,216.11,1837.72,0.05,91.89,91.89,paid,0,none
+2021-12-01,Kansanshi Mining,Small Scale Mining License,Emerald,0.01,MT,117362.29,1013.04,0.06,60.78,60.78,paid,0,none
+2021-12-01,Kansanshi Mining,Small Scale Mining License,Gold,0.0,MT,62543755.62,67015.14,0.06,4020.91,4020.91,paid,0,none
+2021-12-01,Kansanshi Mining,Exploration License,Cobalt,1.77,MT,30000.0,53017.26,0.08,4241.38,4241.38,paid,0,none
+2021-12-01,Barrick Lumwana,Gemstone Mining License,Manganese,3.89,MT,344.72,1341.98,0.05,67.1,67.1,paid,0,none
+2021-12-01,Barrick Lumwana,Large Scale Mining License,Copper,290.84,MT,7000.0,2035874.56,0.055,111973.1,111973.1,paid,0,none
+2021-12-01,ZCCM Investments Holdings,Small Scale Mining License,Manganese,10.7,MT,293.56,3140.23,0.05,157.01,157.01,paid,0,none
+2021-12-01,ZCCM Investments Holdings,Large Scale Mining License,Gold,0.0,MT,65000000.0,73475.64,0.06,4408.54,4408.54,paid,0,none
+2021-12-01,Chibuluma Mines,Small Scale Mining License,Manganese,6.78,MT,222.15,1506.67,0.05,75.33,51.52,partial,0,none
+2021-12-01,Chambishi Copper Smelter,Exploration License,Cobalt,1.85,MT,47418.06,87577.5,0.08,7006.2,7006.2,paid,0,none
+2021-12-01,Chambishi Copper Smelter,Gemstone Mining License,Emerald,0.01,MT,71666.67,886.35,0.06,53.18,53.18,paid,0,none
+2021-12-01,Kagem Mining,Exploration License,Gold,0.0,MT,65000000.0,86411.97,0.06,5184.72,5184.72,paid,0,none
+2021-12-01,Gemfields Zambia,Gemstone Mining License,Emerald,0.02,MT,70886.79,1416.93,0.06,85.02,85.02,paid,0,none
+2022-01-01,Konkola Copper Mines,Gemstone Mining License,Emerald,0.03,MT,50000.0,1435.1,0.06,86.11,86.11,paid,0,none
+2022-01-01,Konkola Copper Mines,Small Scale Mining License,Gold,0.0,MT,55784983.6,70433.06,0.06,4225.98,4225.98,paid,0,none
+2022-01-01,Konkola Copper Mines,Large Scale Mining License,Manganese,3.06,MT,265.86,812.65,0.05,40.63,40.63,paid,0,none
+2022-01-01,First Quantum Minerals,Exploration License,Copper,153.74,MT,7247.58,1114212.55,0.055,61281.69,61281.69,paid,0,none
+2022-01-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.01,MT,73651.54,668.76,0.06,40.13,40.13,paid,0,none
+2022-01-01,Mopani Copper Mines,Small Scale Mining License,Copper,583.54,MT,10000.0,5835372.41,0.055,320945.48,320945.48,paid,0,none
+2022-01-01,Mopani Copper Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,87171.29,0.06,5230.28,5230.28,paid,0,none
+2022-01-01,Kansanshi Mining,Gemstone Mining License,Gold,0.0,MT,65000000.0,73030.12,0.06,4381.81,4381.81,paid,0,none
+2022-01-01,Kansanshi Mining,Large Scale Mining License,Manganese,2.75,MT,318.72,875.38,0.05,43.77,43.77,paid,0,none
+2022-01-01,Barrick Lumwana,Gemstone Mining License,Manganese,9.74,MT,302.34,2944.03,0.05,147.2,147.2,paid,0,none
+2022-01-01,Barrick Lumwana,Large Scale Mining License,Gold,0.0,MT,65000000.0,88037.14,0.06,5282.23,5282.23,paid,0,none
+2022-01-01,Barrick Lumwana,Small Scale Mining License,Emerald,0.03,MT,128886.46,4011.49,0.06,240.69,240.69,paid,0,none
+2022-01-01,ZCCM Investments Holdings,Large Scale Mining License,Copper,349.42,MT,8593.37,3002669.9,0.055,165146.84,165146.84,paid,0,none
+2022-01-01,Chibuluma Mines,Exploration License,Gold,0.0,MT,65000000.0,54444.05,0.06,3266.64,3266.64,paid,0,none
+2022-01-01,Chibuluma Mines,Large Scale Mining License,Cobalt,1.84,MT,44652.77,82118.3,0.08,6569.46,6569.46,paid,0,none
+2022-01-01,Chibuluma Mines,Small Scale Mining License,Copper,316.68,MT,9642.3,3053564.25,0.055,167946.03,167946.03,paid,0,none
+2022-01-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,338.92,MT,10000.0,3389188.36,0.055,186405.36,186405.36,paid,0,none
+2022-01-01,Chambishi Copper Smelter,Gemstone Mining License,Gold,0.0,MT,64655458.2,58369.44,0.06,3502.17,3502.17,paid,0,none
+2022-01-01,Kagem Mining,Large Scale Mining License,Copper,141.44,MT,10000.0,1414361.18,0.055,77789.86,77789.86,paid,0,none
+2022-01-01,Kagem Mining,Exploration License,Cobalt,1.11,MT,52505.94,58537.7,0.08,4683.02,2778.24,partial,0,none
+2022-01-01,Gemfields Zambia,Gemstone Mining License,Cobalt,1.91,MT,46606.34,88968.12,0.08,7117.45,7117.45,paid,0,none
+2022-02-01,Konkola Copper Mines,Gemstone Mining License,Emerald,0.02,MT,143850.99,2748.8,0.06,164.93,164.93,paid,0,none
+2022-02-01,First Quantum Minerals,Exploration License,Cobalt,1.87,MT,53909.73,100916.11,0.08,8073.29,8073.29,paid,0,none
+2022-02-01,First Quantum Minerals,Small Scale Mining License,Manganese,2.32,MT,376.08,873.07,0.05,43.65,43.65,paid,0,none
+2022-02-01,Mopani Copper Mines,Small Scale Mining License,Manganese,7.71,MT,336.87,2598.02,0.05,129.9,129.9,paid,0,none
+2022-02-01,Mopani Copper Mines,Exploration License,Emerald,0.02,MT,83576.14,1296.12,0.06,77.77,77.77,paid,0,none
+2022-02-01,Kansanshi Mining,Small Scale Mining License,Manganese,9.27,MT,199.75488842684865,1851.7278157168869,0.05,92.58639078584434,138.82,paid,1,price_underreport
+2022-02-01,Kansanshi Mining,Small Scale Mining License,Gold,0.0,MT,55000000.0,60679.98,0.06,3640.8,2245.68,partial,0,none
+2022-02-01,Kansanshi Mining,Large Scale Mining License,Copper,319.13,MT,9664.59,3084295.34,0.055,169636.24,169636.24,paid,0,none
+2022-02-01,Barrick Lumwana,Large Scale Mining License,Cobalt,0.98,MT,49868.17,48931.37,0.08,3914.51,3914.51,paid,0,none
+2022-02-01,Barrick Lumwana,Large Scale Mining License,Copper,385.01,MT,9991.72,3846909.79,0.055,211580.04,211580.04,paid,0,none
+2022-02-01,ZCCM Investments Holdings,Gemstone Mining License,Copper,326.93,MT,8448.93,2762179.85,0.055,151919.89,151919.89,paid,0,none
+2022-02-01,ZCCM Investments Holdings,Exploration License,Cobalt,0.44,MT,55000.0,24200.0,0.08,1936.0,1951.52,paid,0,none
+2022-02-01,ZCCM Investments Holdings,Small Scale Mining License,Gold,0.0,MT,65000000.0,0.0,0.06,0.0,6047.59,paid,0,none
+2022-02-01,Chibuluma Mines,Exploration License,Cobalt,2.02,MT,41714.92,84438.11,0.08,6755.05,6755.05,paid,0,none
+2022-02-01,Chibuluma Mines,Exploration License,Emerald,0.02,MT,140775.23,2815.5046,0.06,168.93027600000002,180.69,paid,0,none
+2022-02-01,Chibuluma Mines,Gemstone Mining License,Manganese,6.99,MT,344.7,2409.97,0.05,120.5,120.5,paid,0,none
+2022-02-01,Chambishi Copper Smelter,Large Scale Mining License,Gold,0.0,MT,65000000.0,91434.41,0.06,5486.06,5486.06,paid,0,none
+2022-02-01,Chambishi Copper Smelter,Exploration License,Copper,333.99,MT,8592.06,2869639.31,0.055,157830.16,157830.16,paid,0,none
+2022-02-01,Chambishi Copper Smelter,Small Scale Mining License,Emerald,0.01,MT,150000.0,2187.57,0.06,131.25,131.25,paid,0,none
+2022-02-01,Kagem Mining,Exploration License,Cobalt,1.44,MT,42022.78,60413.92,0.08,4833.11,4833.11,paid,0,none
+2022-02-01,Kagem Mining,Small Scale Mining License,Manganese,5.07,MT,285.41,1445.69,0.05,72.28,72.28,paid,0,none
+2022-02-01,Gemfields Zambia,Small Scale Mining License,Emerald,0.02,MT,107501.45,2308.93,0.06,138.54,95.66,partial,0,none
+2022-02-01,Gemfields Zambia,Gemstone Mining License,Copper,386.01,MT,10000.0,3860100.0,0.055,212305.5,212307.06,paid,0,none
+2022-03-01,Konkola Copper Mines,Gemstone Mining License,Copper,161.71,MT,10000.0,1617135.74,0.055,88942.47,88942.47,paid,0,none
+2022-03-01,Konkola Copper Mines,Large Scale Mining License,Cobalt,0.79,MT,37866.62,29909.39,0.08,2392.75,2392.75,paid,0,none
+2022-03-01,Konkola Copper Mines,Large Scale Mining License,Gold,0.0,MT,63758992.75,57612.08,0.06,3456.72,3456.72,paid,0,none
+2022-03-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,65000000.0,67160.83,0.06,4029.65,4029.65,paid,0,none
+2022-03-01,Mopani Copper Mines,Large Scale Mining License,Manganese,6.01,MT,286.56,1723.49,0.05,86.17,86.17,paid,0,none
+2022-03-01,Mopani Copper Mines,Large Scale Mining License,Copper,100.48491124273104,MT,8712.22,875446.6534271461,0.055,48149.56593849304,91164.49,paid,1,quantity_underreport
+2022-03-01,Kansanshi Mining,Exploration License,Manganese,10.64,MT,384.8,4095.17,0.05,204.76,204.76,paid,0,none
+2022-03-01,Barrick Lumwana,Gemstone Mining License,Copper,360.31,MT,7187.19,2589589.62,0.055,142427.43,100669.53,partial,0,none
+2022-03-01,Barrick Lumwana,Small Scale Mining License,Emerald,0.02,MT,146703.76,2207.41,0.06,132.44,132.44,paid,0,none
+2022-03-01,ZCCM Investments Holdings,Large Scale Mining License,Emerald,0.03,MT,87089.85995744966,2612.6957987234896,0.06,156.76174792340936,128.51,partial,1,price_underreport
+2022-03-01,Chibuluma Mines,Small Scale Mining License,Emerald,0.03,MT,105416.59,2936.81,0.06,176.21,176.21,paid,0,none
+2022-03-01,Chambishi Copper Smelter,Exploration License,Cobalt,1.76,MT,41188.58,72553.37,0.08,5804.27,5804.27,paid,0,none
+2022-03-01,Chambishi Copper Smelter,Small Scale Mining License,Manganese,3.21,MT,248.39,797.8,0.05,39.89,39.89,paid,0,none
+2022-03-01,Chambishi Copper Smelter,Large Scale Mining License,Copper,495.93,MT,9348.07,4635987.62,0.055,254979.32,254979.32,paid,0,none
+2022-03-01,Kagem Mining,Large Scale Mining License,Emerald,0.01,MT,104298.66,1428.13,0.06,85.69,85.69,paid,0,none
+2022-03-01,Kagem Mining,Exploration License,Manganese,4.71,MT,356.67,1680.34,0.05,84.02,84.02,paid,0,none
+2022-03-01,Kagem Mining,Gemstone Mining License,Cobalt,1.49,MT,46270.1,68738.92,0.08,5499.11,5499.11,paid,0,none
+2022-03-01,Gemfields Zambia,Small Scale Mining License,Gold,0.0,MT,62957331.16,43064.71,0.06,2583.88,2583.88,paid,0,none
+2022-04-01,Konkola Copper Mines,Large Scale Mining License,Copper,101.82,MT,8787.24,894718.6,0.055,49209.52,49209.52,paid,0,none
+2022-04-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,60422321.52,0.0,0.06,0.0,5241.87,paid,1,quantity_underreport
+2022-04-01,First Quantum Minerals,Small Scale Mining License,Emerald,0.01,MT,99940.22902605523,999.4022902605523,0.06,59.96413741563313,70.02,paid,1,price_underreport
+2022-04-01,First Quantum Minerals,Large Scale Mining License,Cobalt,1.0,MT,55000.0,55000.0,0.08,4400.0,4379.02,paid,0,none
+2022-04-01,Mopani Copper Mines,Small Scale Mining License,Emerald,0.02,MT,126143.24,2778.09,0.06,166.69,166.69,paid,0,none
+2022-04-01,Mopani Copper Mines,Large Scale Mining License,Gold,0.0,MT,59150022.55,86731.49,0.06,5203.89,5203.89,paid,0,none
+2022-04-01,Mopani Copper Mines,Large Scale Mining License,Copper,275.41,MT,9928.72,2734502.24,0.055,150397.62,105589.28,partial,0,none
+2022-04-01,Kansanshi Mining,Gemstone Mining License,Emerald,0.04,MT,150000.0,5420.25,0.06,325.22,325.22,paid,0,none
+2022-04-01,Kansanshi Mining,Large Scale Mining License,Cobalt,1.67,MT,44770.54,74667.99,0.08,5973.44,5973.44,paid,0,none
+2022-04-01,Kansanshi Mining,Gemstone Mining License,Manganese,7.14,MT,193.94525328990375,1384.7691084899127,0.05,69.23845542449564,93.69,paid,1,price_underreport
+2022-04-01,Barrick Lumwana,Large Scale Mining License,Cobalt,1.02,MT,51592.73,52485.28,0.08,4198.82,4198.82,paid,0,none
+2022-04-01,Barrick Lumwana,Large Scale Mining License,Gold,0.0,MT,59098061.84,66454.97,0.06,3987.3,3987.3,paid,0,none
+2022-04-01,ZCCM Investments Holdings,Large Scale Mining License,Copper,445.51,MT,7000.0,3118596.55,0.055,171522.81,171522.81,paid,0,none
+2022-04-01,ZCCM Investments Holdings,Large Scale Mining License,Emerald,0.02,MT,81117.38,1778.23,0.06,106.69,74.61,partial,0,none
+2022-04-01,ZCCM Investments Holdings,Exploration License,Cobalt,0.54,MT,51952.44,28054.317600000002,0.08,2244.345408,2245.24,paid,0,none
+2022-04-01,Chibuluma Mines,Large Scale Mining License,Manganese,3.41,MT,361.46,1233.65,0.05,61.68,61.68,paid,0,none
+2022-04-01,Chibuluma Mines,Small Scale Mining License,Copper,219.32,MT,9574.98,2099943.87,0.055,115496.91,115496.91,paid,0,none
+2022-04-01,Chambishi Copper Smelter,Exploration License,Emerald,0.019447612390542737,MT,123127.79168570496,2394.541567207081,0.06,143.67249403242485,145.49,partial,1,combined_underreport
+2022-04-01,Kagem Mining,Large Scale Mining License,Emerald,0.02,MT,137316.29,2354.95,0.06,141.3,141.3,paid,0,none
+2022-04-01,Gemfields Zambia,Small Scale Mining License,Emerald,0.02,MT,111732.86,2145.08,0.06,128.7,128.7,paid,0,none
+2022-04-01,Gemfields Zambia,Small Scale Mining License,Manganese,6.36,MT,278.61,1773.03,0.05,88.65,88.65,paid,0,none
+2022-05-01,Konkola Copper Mines,Exploration License,Emerald,0.02,MT,139193.48,2911.83,0.06,174.71,174.71,paid,0,none
+2022-05-01,Konkola Copper Mines,Small Scale Mining License,Cobalt,1.7,MT,51262.69,86991.48,0.08,6959.32,6959.32,paid,0,none
+2022-05-01,Konkola Copper Mines,Gemstone Mining License,Gold,0.0,MT,65000000.0,50413.11,0.06,3024.79,3024.79,paid,0,none
+2022-05-01,First Quantum Minerals,Gemstone Mining License,Manganese,4.03,MT,324.97,1308.52,0.05,65.43,65.43,paid,0,none
+2022-05-01,Mopani Copper Mines,Exploration License,Copper,460.36,MT,10000.0,4603593.58,0.055,253197.65,253197.65,paid,0,none
+2022-05-01,Mopani Copper Mines,Exploration License,Cobalt,1.4,MT,39785.89,55669.99,0.08,4453.6,2332.55,partial,0,none
+2022-05-01,Kansanshi Mining,Small Scale Mining License,Cobalt,0.68,MT,52177.37,35269.47,0.08,2821.56,2821.56,paid,0,none
+2022-05-01,Barrick Lumwana,Exploration License,Manganese,2.04,MT,321.56,655.92,0.05,32.8,32.8,paid,0,none
+2022-05-01,Barrick Lumwana,Large Scale Mining License,Gold,0.0,MT,65000000.0,60778.2,0.06,3646.69,3646.69,paid,0,none
+2022-05-01,ZCCM Investments Holdings,Small Scale Mining License,Cobalt,0.77,MT,51325.53,39449.71,0.08,3155.98,3155.98,paid,0,none
+2022-05-01,ZCCM Investments Holdings,Exploration License,Gold,0.0,MT,60673538.61,14724.29,0.06,883.46,883.46,paid,0,none
+2022-05-01,ZCCM Investments Holdings,Gemstone Mining License,Copper,392.93,MT,9219.74,3622696.96,0.055,199248.33,199248.33,paid,0,none
+2022-05-01,Chibuluma Mines,Exploration License,Cobalt,1.4,MT,42230.69,59199.45,0.08,4735.96,4735.96,paid,0,none
+2022-05-01,Chibuluma Mines,Gemstone Mining License,Copper,489.1,MT,9116.41,4458799.55,0.055,245233.98,245233.98,paid,0,none
+2022-05-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,59769901.82,39584.4,0.06,2375.06,2375.06,paid,0,none
+2022-05-01,Chambishi Copper Smelter,Exploration License,Cobalt,0.8,MT,49508.45,39423.59,0.08,3153.89,3153.89,paid,0,none
+2022-05-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,216.3,MT,9899.15,2141170.69,0.055,117764.39,117764.39,paid,0,none
+2022-05-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,65000000.0,121962.88,0.06,7317.77,7317.77,paid,0,none
+2022-05-01,Kagem Mining,Gemstone Mining License,Cobalt,0.74,MT,30000.0,22215.64,0.08,1777.25,1777.25,paid,0,none
+2022-05-01,Kagem Mining,Exploration License,Manganese,10.5,MT,257.584021473521,2704.6322254719703,0.05,135.23161127359853,167.4,paid,1,price_underreport
+2022-05-01,Gemfields Zambia,Exploration License,Copper,358.52,MT,9131.38,3273779.39,0.055,180057.87,180057.87,paid,0,none
+2022-06-01,Konkola Copper Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,107824.36,0.06,6469.46,6469.46,paid,0,none
+2022-06-01,Konkola Copper Mines,Small Scale Mining License,Copper,446.5,MT,10000.0,4464974.42,0.055,245573.59,245573.59,paid,0,none
+2022-06-01,Konkola Copper Mines,Large Scale Mining License,Manganese,8.59,MT,285.42,2450.77,0.05,122.54,122.54,paid,0,none
+2022-06-01,First Quantum Minerals,Exploration License,Cobalt,0.55,MT,53191.95,29376.06,0.08,2350.08,2350.08,paid,0,none
+2022-06-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,65000000.0,96827.19,0.06,5809.63,5809.63,paid,0,none
+2022-06-01,Mopani Copper Mines,Exploration License,Emerald,0.03,MT,95359.3,2856.11,0.06,171.37,97.99,partial,0,none
+2022-06-01,Kansanshi Mining,Small Scale Mining License,Manganese,8.72,MT,315.62,2751.91,0.05,137.6,137.6,paid,0,none
+2022-06-01,Kansanshi Mining,Large Scale Mining License,Copper,457.98,MT,10000.0,4579822.59,0.055,251890.24,130410.21,partial,0,none
+2022-06-01,Barrick Lumwana,Large Scale Mining License,Manganese,6.76,MT,300.21,2028.55,0.05,101.43,101.43,paid,0,none
+2022-06-01,Barrick Lumwana,Gemstone Mining License,Gold,0.0,MT,54728640.6339589,0.0,0.06,0.0,5949.48,paid,1,combined_underreport
+2022-06-01,Barrick Lumwana,Small Scale Mining License,Copper,236.58,MT,9340.8,2209879.15,0.055,121543.35,121543.35,paid,0,none
+2022-06-01,ZCCM Investments Holdings,Exploration License,Cobalt,0.74,MT,37583.48,27960.28,0.08,2236.82,2236.82,paid,0,none
+2022-06-01,ZCCM Investments Holdings,Exploration License,Gold,0.0,MT,40892305.20033426,0.0,0.06,0.0,2112.37,paid,1,combined_underreport
+2022-06-01,ZCCM Investments Holdings,Small Scale Mining License,Manganese,4.33,MT,268.64,1164.34,0.05,58.22,58.22,paid,0,none
+2022-06-01,Chibuluma Mines,Gemstone Mining License,Emerald,0.02,MT,138324.09,2101.7,0.06,126.1,126.1,paid,0,none
+2022-06-01,Chibuluma Mines,Large Scale Mining License,Gold,0.0,MT,58174937.19,61101.53,0.06,3666.09,1890.25,partial,0,none
+2022-06-01,Chibuluma Mines,Exploration License,Copper,222.75,MT,10000.0,2227487.42,0.055,122511.81,122511.81,paid,0,none
+2022-06-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,162.75,MT,8230.41,1339525.77,0.055,73673.92,73673.92,paid,0,none
+2022-06-01,Chambishi Copper Smelter,Exploration License,Cobalt,1.96,MT,52658.07,103255.27,0.08,8260.42,8260.42,paid,0,none
+2022-06-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,55000000.0,22259.86,0.06,1335.59,1335.59,paid,0,none
+2022-06-01,Kagem Mining,Gemstone Mining License,Manganese,9.73,MT,392.64,3819.79,0.05,190.99,190.99,paid,0,none
+2022-06-01,Kagem Mining,Small Scale Mining License,Cobalt,1.85,MT,55000.0,102010.97,0.08,8160.88,8160.88,paid,0,none
+2022-06-01,Gemfields Zambia,Gemstone Mining License,Copper,547.84,MT,9628.31,5274736.83,0.055,290110.53,251894.61,partial,0,none
+2022-07-01,Konkola Copper Mines,Exploration License,Cobalt,0.65,MT,53488.52,34590.44,0.08,2767.24,2767.24,paid,0,none
+2022-07-01,First Quantum Minerals,Exploration License,Gold,0.0,MT,62624956.15,114809.71,0.06,6888.58,6888.58,paid,0,none
+2022-07-01,First Quantum Minerals,Gemstone Mining License,Copper,434.77,MT,7671.08,3335155.4516,0.055,183433.54983799998,183432.25,paid,0,none
+2022-07-01,First Quantum Minerals,Small Scale Mining License,Manganese,2.27,MT,372.81,847.32,0.05,42.37,42.37,paid,0,none
+2022-07-01,Mopani Copper Mines,Exploration License,Emerald,0.04,MT,102267.8,3761.58,0.06,225.69,225.69,paid,0,none
+2022-07-01,Kansanshi Mining,Small Scale Mining License,Gold,0.0,MT,65000000.0,134542.97,0.06,8072.58,8072.58,paid,0,none
+2022-07-01,Kansanshi Mining,Small Scale Mining License,Copper,352.02,MT,9327.42,3283428.68,0.055,180588.58,180588.58,paid,0,none
+2022-07-01,Barrick Lumwana,Exploration License,Emerald,0.03,MT,109699.41,2896.23,0.06,173.77,173.77,paid,0,none
+2022-07-01,ZCCM Investments Holdings,Gemstone Mining License,Cobalt,0.51,MT,50443.57,25695.5,0.08,2055.64,2055.64,paid,0,none
+2022-07-01,ZCCM Investments Holdings,Small Scale Mining License,Gold,0.0,MT,65000000.0,20489.81,0.06,1229.39,1229.39,paid,0,none
+2022-07-01,Chibuluma Mines,Exploration License,Emerald,0.03,MT,113740.37,3225.76,0.06,193.55,193.55,paid,0,none
+2022-07-01,Chambishi Copper Smelter,Large Scale Mining License,Cobalt,0.75,MT,46559.31,35049.85,0.08,2803.99,2430.71,partial,0,none
+2022-07-01,Chambishi Copper Smelter,Small Scale Mining License,Manganese,10.83,MT,400.0,4332.63,0.05,216.63,161.82,partial,0,none
+2022-07-01,Chambishi Copper Smelter,Exploration License,Gold,0.0,MT,55000000.0,64515.34,0.06,3870.92,3870.92,paid,0,none
+2022-07-01,Kagem Mining,Large Scale Mining License,Gold,0.0,MT,65000000.0,27739.02,0.06,1664.34,1664.34,paid,0,none
+2022-07-01,Kagem Mining,Large Scale Mining License,Manganese,5.72,MT,242.18,1384.37,0.05,69.22,69.22,paid,0,none
+2022-07-01,Kagem Mining,Exploration License,Cobalt,1.8,MT,36540.19,65942.18,0.08,5275.37,5275.37,paid,0,none
+2022-07-01,Gemfields Zambia,Exploration License,Manganese,6.12,MT,343.27,2101.45,0.05,105.07,105.07,paid,0,none
+2022-08-01,Konkola Copper Mines,Exploration License,Emerald,0.01,MT,68179.39,826.82,0.06,49.61,49.61,paid,0,none
+2022-08-01,Konkola Copper Mines,Gemstone Mining License,Gold,0.0,MT,64947040.98,104765.04,0.06,6285.9,6285.9,paid,0,none
+2022-08-01,Konkola Copper Mines,Small Scale Mining License,Cobalt,1.39,MT,30000.0,41601.31,0.08,3328.1,3328.1,paid,0,none
+2022-08-01,First Quantum Minerals,Exploration License,Copper,303.5,MT,9142.57,2774769.31,0.055,152612.31,152612.31,paid,0,none
+2022-08-01,First Quantum Minerals,Large Scale Mining License,Gold,0.0,MT,65000000.0,65256.91,0.06,3915.41,3915.41,paid,0,none
+2022-08-01,Mopani Copper Mines,Exploration License,Copper,247.36,MT,9487.02,2346720.69,0.055,129069.64,129069.64,paid,0,none
+2022-08-01,Kansanshi Mining,Gemstone Mining License,Emerald,0.02,MT,108142.43,1662.09,0.06,99.73,99.73,paid,0,none
+2022-08-01,Barrick Lumwana,Small Scale Mining License,Gold,0.0,MT,55000000.0,38971.62,0.06,2338.3,2338.3,paid,0,none
+2022-08-01,Barrick Lumwana,Gemstone Mining License,Copper,391.84,MT,8517.56,3337533.04,0.055,183564.32,183564.32,paid,0,none
+2022-08-01,ZCCM Investments Holdings,Large Scale Mining License,Manganese,3.13,MT,273.92,857.71,0.05,42.89,33.29,partial,0,none
+2022-08-01,ZCCM Investments Holdings,Small Scale Mining License,Cobalt,1.01,MT,44028.29,44597.38,0.08,3567.79,3567.79,paid,0,none
+2022-08-01,Chibuluma Mines,Gemstone Mining License,Gold,0.0,MT,55000000.0,33320.67,0.06,1999.24,1999.24,paid,0,none
+2022-08-01,Chibuluma Mines,Large Scale Mining License,Emerald,0.02,MT,68712.36,1374.2472,0.06,82.454832,63.64,paid,0,none
+2022-08-01,Chibuluma Mines,Large Scale Mining License,Manganese,6.09,MT,309.55,1884.19,0.05,94.21,62.52,partial,0,none
+2022-08-01,Chambishi Copper Smelter,Small Scale Mining License,Copper,336.67,MT,7588.93,2554961.8,0.055,140522.9,140522.9,paid,0,none
+2022-08-01,Chambishi Copper Smelter,Gemstone Mining License,Cobalt,0.69,MT,52970.67,36364.99,0.08,2909.2,2909.2,paid,0,none
+2022-08-01,Chambishi Copper Smelter,Small Scale Mining License,Emerald,0.02,MT,142321.89,3547.58,0.06,212.85,212.85,paid,0,none
+2022-08-01,Kagem Mining,Small Scale Mining License,Copper,444.91,MT,8472.33,3769442.21,0.055,207319.32,207319.32,paid,0,none
+2022-08-01,Kagem Mining,Exploration License,Manganese,8.67,MT,195.29,1693.8,0.05,84.69,84.69,paid,0,none
+2022-08-01,Gemfields Zambia,Gemstone Mining License,Manganese,10.85,MT,251.21,2725.71,0.05,136.29,136.29,paid,0,none
+2022-08-01,Gemfields Zambia,Exploration License,Gold,0.0,MT,58694401.41,89066.0,0.06,5343.96,5343.96,paid,0,none
+2022-09-01,Konkola Copper Mines,Large Scale Mining License,Copper,342.79,MT,9390.38,3218927.31,0.055,177041.0,177041.0,paid,0,none
+2022-09-01,Konkola Copper Mines,Exploration License,Emerald,0.03,MT,51369.04,1466.88,0.06,88.01,88.01,paid,0,none
+2022-09-01,Konkola Copper Mines,Small Scale Mining License,Cobalt,0.99,MT,55000.0,54450.0,0.08,4356.0,4376.52,paid,0,none
+2022-09-01,First Quantum Minerals,Exploration License,Cobalt,1.06,MT,46450.95,49402.67,0.08,3952.21,3952.21,paid,0,none
+2022-09-01,First Quantum Minerals,Large Scale Mining License,Gold,0.0,MT,60453839.68,20546.82,0.06,1232.81,1232.81,paid,0,none
+2022-09-01,Mopani Copper Mines,Gemstone Mining License,Emerald,0.02,MT,114510.58,2297.33,0.06,137.84,137.84,paid,0,none
+2022-09-01,Mopani Copper Mines,Small Scale Mining License,Gold,0.0,MT,56640275.06,29584.75,0.06,1775.09,1775.09,paid,0,none
+2022-09-01,Mopani Copper Mines,Gemstone Mining License,Copper,251.92,MT,9094.05,2291004.25,0.055,126005.23,126005.23,paid,0,none
+2022-09-01,Kansanshi Mining,Large Scale Mining License,Gold,0.0,MT,61861374.27,80428.99,0.06,4825.74,4825.74,paid,0,none
+2022-09-01,Kansanshi Mining,Exploration License,Cobalt,0.35,MT,54682.24,19036.57,0.08,1522.93,1522.93,paid,0,none
+2022-09-01,Kansanshi Mining,Large Scale Mining License,Copper,425.64,MT,8082.1,3440081.06,0.055,189204.46,189204.46,paid,0,none
+2022-09-01,Barrick Lumwana,Large Scale Mining License,Cobalt,2.06,MT,41714.61,86095.57,0.08,6887.65,6887.65,paid,0,none
+2022-09-01,Barrick Lumwana,Exploration License,Emerald,0.01,MT,56113.32,600.78,0.06,36.05,36.05,paid,0,none
+2022-09-01,ZCCM Investments Holdings,Exploration License,Cobalt,1.07,MT,45713.86,49139.0,0.08,3931.12,3931.12,paid,0,none
+2022-09-01,ZCCM Investments Holdings,Small Scale Mining License,Copper,123.13,MT,8313.31,1023650.14,0.055,56300.76,43795.69,partial,0,none
+2022-09-01,ZCCM Investments Holdings,Gemstone Mining License,Manganese,6.02,MT,396.63,2386.99,0.05,119.35,119.35,paid,0,none
+2022-09-01,Chibuluma Mines,Large Scale Mining License,Manganese,8.54,MT,268.24,2291.63,0.05,114.58,114.58,paid,0,none
+2022-09-01,Chambishi Copper Smelter,Exploration License,Copper,164.07,MT,9735.21,1597218.68,0.055,87847.03,87847.03,paid,0,none
+2022-09-01,Kagem Mining,Gemstone Mining License,Manganese,9.4,MT,247.58,2326.2,0.05,116.31,116.31,paid,0,none
+2022-09-01,Kagem Mining,Small Scale Mining License,Cobalt,1.3,MT,55000.0,71660.84,0.08,5732.87,5732.87,paid,0,none
+2022-09-01,Kagem Mining,Exploration License,Gold,0.0,MT,65000000.0,29331.8,0.06,1759.91,1759.91,paid,0,none
+2022-09-01,Gemfields Zambia,Gemstone Mining License,Gold,0.0,MT,55000000.0,39539.49,0.06,2372.37,2372.37,paid,0,none
+2022-09-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.02,MT,50000.0,1072.54,0.06,64.35,64.35,paid,0,none
+2022-09-01,Gemfields Zambia,Exploration License,Copper,343.85,MT,7081.22,2434875.02,0.055,133918.13,133918.13,paid,0,none
+2022-10-01,Konkola Copper Mines,Large Scale Mining License,Copper,103.49,MT,9851.31,1019544.32,0.055,56074.94,56074.94,paid,0,none
+2022-10-01,Konkola Copper Mines,Gemstone Mining License,Gold,0.0,MT,65000000.0,102759.6,0.06,6165.58,6165.58,paid,0,none
+2022-10-01,Konkola Copper Mines,Large Scale Mining License,Manganese,4.01,MT,290.73,1166.85,0.05,58.34,58.34,paid,0,none
+2022-10-01,First Quantum Minerals,Large Scale Mining License,Manganese,2.52,MT,247.22,622.89,0.05,31.14,31.14,paid,0,none
+2022-10-01,First Quantum Minerals,Large Scale Mining License,Cobalt,1.19,MT,31697.51,37617.73,0.08,3009.42,3009.42,paid,0,none
+2022-10-01,Mopani Copper Mines,Exploration License,Manganese,3.64,MT,261.87,951.99,0.05,47.6,47.6,paid,0,none
+2022-10-01,Kansanshi Mining,Large Scale Mining License,Cobalt,1.16,MT,30580.6,35397.35,0.08,2831.79,2831.79,paid,0,none
+2022-10-01,Kansanshi Mining,Large Scale Mining License,Copper,196.5,MT,7332.37,1440796.25,0.055,79243.79,79243.79,paid,0,none
+2022-10-01,Barrick Lumwana,Large Scale Mining License,Copper,490.36,MT,7254.38,3557229.93,0.055,195647.65,195647.65,paid,0,none
+2022-10-01,ZCCM Investments Holdings,Small Scale Mining License,Cobalt,1.56,MT,36453.37,56933.23,0.08,4554.66,4554.66,paid,0,none
+2022-10-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.03,MT,120484.08,3841.32,0.06,230.48,230.48,paid,0,none
+2022-10-01,Chibuluma Mines,Exploration License,Emerald,0.03,MT,120715.51,3521.87,0.06,211.31,211.31,paid,0,none
+2022-10-01,Chibuluma Mines,Large Scale Mining License,Manganese,3.41,MT,210.23,716.7,0.05,35.84,35.84,paid,0,none
+2022-10-01,Chibuluma Mines,Exploration License,Gold,0.0,MT,55000000.0,66887.75,0.06,4013.26,4013.26,paid,0,none
+2022-10-01,Chambishi Copper Smelter,Large Scale Mining License,Gold,0.0,MT,55000000.0,43872.56,0.06,2632.35,1532.31,partial,0,none
+2022-10-01,Chambishi Copper Smelter,Small Scale Mining License,Cobalt,1.24,MT,43472.6,53719.29,0.08,4297.54,4297.54,paid,0,none
+2022-10-01,Chambishi Copper Smelter,Small Scale Mining License,Copper,150.01,MT,7000.0,1050097.29,0.055,57755.35,57755.35,paid,0,none
+2022-10-01,Kagem Mining,Exploration License,Manganese,5.443150502166306,MT,284.71,1549.719379471769,0.05,77.48596897358846,146.63,paid,1,quantity_underreport
+2022-10-01,Kagem Mining,Gemstone Mining License,Copper,455.32,MT,8759.45,3988319.68,0.055,219357.58,219357.58,paid,0,none
+2022-10-01,Kagem Mining,Gemstone Mining License,Cobalt,0.45,MT,40910.29,18409.6305,0.08,1472.77044,1466.35,paid,0,none
+2022-10-01,Gemfields Zambia,Small Scale Mining License,Copper,297.9,MT,9413.0,2804141.24,0.055,154227.77,154227.77,paid,0,none
+2022-10-01,Gemfields Zambia,Exploration License,Cobalt,1.58,MT,52804.48,83210.32,0.08,6656.83,6656.83,paid,0,none
+2022-11-01,Konkola Copper Mines,Small Scale Mining License,Copper,248.24,MT,8796.38,2183632.35,0.055,120099.78,120099.78,paid,0,none
+2022-11-01,Konkola Copper Mines,Gemstone Mining License,Manganese,2.3,MT,304.4,699.02,0.05,34.95,34.95,paid,0,none
+2022-11-01,Konkola Copper Mines,Large Scale Mining License,Gold,0.0,MT,57757314.24,106199.49,0.06,6371.97,6371.97,paid,0,none
+2022-11-01,First Quantum Minerals,Small Scale Mining License,Cobalt,0.67,MT,38934.25,26198.51,0.08,2095.88,2095.88,paid,0,none
+2022-11-01,Mopani Copper Mines,Large Scale Mining License,Cobalt,1.38,MT,42778.83,58957.39,0.08,4716.59,4716.59,paid,0,none
+2022-11-01,Mopani Copper Mines,Gemstone Mining License,Manganese,5.58,MT,261.38,1459.78,0.05,72.99,72.99,paid,0,none
+2022-11-01,Mopani Copper Mines,Large Scale Mining License,Copper,474.58,MT,9746.24,4625323.03,0.055,254392.77,254392.77,paid,0,none
+2022-11-01,Kansanshi Mining,Gemstone Mining License,Copper,233.58,MT,7655.65,1788235.64,0.055,98352.96,98352.96,paid,0,none
+2022-11-01,Kansanshi Mining,Exploration License,Emerald,0.02,MT,70899.83,1162.31,0.06,69.74,69.74,paid,0,none
+2022-11-01,Kansanshi Mining,Small Scale Mining License,Gold,0.0,MT,61768880.96,103985.43,0.06,6239.13,3837.3,partial,0,none
+2022-11-01,Barrick Lumwana,Small Scale Mining License,Copper,268.03,MT,8233.31,2206807.74,0.055,121374.43,121374.43,paid,0,none
+2022-11-01,ZCCM Investments Holdings,Large Scale Mining License,Emerald,0.01,MT,66678.02,906.19,0.06,54.37,54.37,paid,0,none
+2022-11-01,Chibuluma Mines,Small Scale Mining License,Manganese,6.57,MT,225.98,1484.35,0.05,74.22,74.22,paid,0,none
+2022-11-01,Chibuluma Mines,Exploration License,Emerald,0.03,MT,78747.85,2426.49,0.06,145.59,145.59,paid,0,none
+2022-11-01,Chambishi Copper Smelter,Small Scale Mining License,Cobalt,1.8,MT,30487.27,54917.06,0.08,4393.36,4393.36,paid,0,none
+2022-11-01,Chambishi Copper Smelter,Large Scale Mining License,Emerald,0.03,MT,84138.01,2338.65,0.06,140.32,140.32,paid,0,none
+2022-11-01,Chambishi Copper Smelter,Large Scale Mining License,Gold,0.0,MT,55108085.46,60613.75,0.06,3636.83,3036.07,partial,0,none
+2022-11-01,Kagem Mining,Large Scale Mining License,Manganese,3.9,MT,244.52,954.66,0.05,47.73,47.73,paid,0,none
+2022-11-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,64921152.77,100638.88,0.06,6038.33,6038.33,paid,0,none
+2022-11-01,Gemfields Zambia,Exploration License,Copper,296.8,MT,8775.96,2604736.13,0.055,143260.49,143260.49,paid,0,none
+2022-11-01,Gemfields Zambia,Small Scale Mining License,Manganese,4.57,MT,279.16,1276.12,0.05,63.81,63.81,paid,0,none
+2022-11-01,Gemfields Zambia,Gemstone Mining License,Gold,0.0,MT,65000000.0,26404.73,0.06,1584.28,1079.79,partial,0,none
+2022-12-01,Konkola Copper Mines,Large Scale Mining License,Copper,415.07,MT,8863.93,3679166.32,0.055,202354.15,202354.15,paid,0,none
+2022-12-01,Konkola Copper Mines,Exploration License,Cobalt,0.62,MT,30000.0,18718.8,0.08,1497.5,1497.5,paid,0,none
+2022-12-01,Konkola Copper Mines,Small Scale Mining License,Emerald,0.03,MT,149177.05,4494.71,0.06,269.68,269.68,paid,0,none
+2022-12-01,First Quantum Minerals,Small Scale Mining License,Gold,0.0,MT,65000000.0,0.0,0.06,0.0,4208.05,paid,0,none
+2022-12-01,First Quantum Minerals,Large Scale Mining License,Emerald,0.03,MT,84394.32,2875.83,0.06,172.55,172.55,paid,0,none
+2022-12-01,Mopani Copper Mines,Large Scale Mining License,Cobalt,1.83,MT,39904.81,73077.64,0.08,5846.21,4269.5,partial,0,none
+2022-12-01,Kansanshi Mining,Small Scale Mining License,Cobalt,1.64,MT,32996.18,53955.78,0.08,4316.46,4316.46,paid,0,none
+2022-12-01,Kansanshi Mining,Small Scale Mining License,Manganese,9.38,MT,355.68,3336.86,0.05,166.84,166.84,paid,0,none
+2022-12-01,Barrick Lumwana,Gemstone Mining License,Manganese,7.53,MT,364.64,2745.66,0.05,137.28,137.28,paid,0,none
+2022-12-01,Barrick Lumwana,Gemstone Mining License,Emerald,0.02,MT,76161.54,1608.09,0.06,96.49,96.49,paid,0,none
+2022-12-01,ZCCM Investments Holdings,Exploration License,Manganese,9.32,MT,271.34,2530.23,0.05,126.51,126.51,paid,0,none
+2022-12-01,ZCCM Investments Holdings,Exploration License,Gold,0.0,MT,65000000.0,32738.07,0.06,1964.28,1964.28,paid,0,none
+2022-12-01,ZCCM Investments Holdings,Gemstone Mining License,Emerald,0.04,MT,81463.64,3289.98,0.06,197.4,197.4,paid,0,none
+2022-12-01,Chibuluma Mines,Gemstone Mining License,Gold,0.0,MT,65000000.0,77055.57,0.06,4623.33,4623.33,paid,0,none
+2022-12-01,Chibuluma Mines,Gemstone Mining License,Emerald,0.01,MT,65189.49,463.02,0.06,27.78,27.78,paid,0,none
+2022-12-01,Chibuluma Mines,Exploration License,Copper,392.82,MT,9838.88,3864925.55,0.055,212570.91,212570.91,paid,0,none
+2022-12-01,Chambishi Copper Smelter,Exploration License,Gold,0.0,MT,62792717.8,86534.58,0.06,5192.07,5192.07,paid,0,none
+2022-12-01,Kagem Mining,Gemstone Mining License,Manganese,5.44,MT,301.91,1643.82,0.05,82.19,82.19,paid,0,none
+2022-12-01,Kagem Mining,Gemstone Mining License,Cobalt,0.99,MT,30000.0,29795.95,0.08,2383.68,1809.46,partial,0,none
+2022-12-01,Kagem Mining,Large Scale Mining License,Copper,101.1,MT,9414.23,951781.96,0.055,52348.01,52348.01,paid,0,none
+2022-12-01,Gemfields Zambia,Large Scale Mining License,Cobalt,0.34,MT,41978.82,14360.87,0.08,1148.87,1148.87,paid,0,none
+2022-12-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.01,MT,147001.04,1865.45,0.06,111.93,111.93,paid,0,none
+2023-01-01,Konkola Copper Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,31099.71,0.06,1865.98,1865.98,paid,0,none
+2023-01-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.01,MT,101000.21,1009.85,0.06,60.59,60.59,paid,0,none
+2023-01-01,First Quantum Minerals,Exploration License,Gold,0.0,MT,62241707.05,74254.92,0.06,4455.3,4455.3,paid,0,none
+2023-01-01,Mopani Copper Mines,Small Scale Mining License,Manganese,9.1,MT,150.0,1364.66,0.05,68.23,68.23,paid,0,none
+2023-01-01,Mopani Copper Mines,Gemstone Mining License,Emerald,0.02,MT,53764.02,1076.63,0.06,64.6,64.6,paid,0,none
+2023-01-01,Kansanshi Mining,Exploration License,Gold,0.0,MT,65000000.0,117576.46,0.06,7054.59,7054.59,paid,0,none
+2023-01-01,Kansanshi Mining,Exploration License,Manganese,8.24,MT,346.13,2851.84,0.05,142.59,97.08,partial,0,none
+2023-01-01,Kansanshi Mining,Exploration License,Cobalt,0.86,MT,55000.0,47103.89,0.08,3768.31,3768.31,paid,0,none
+2023-01-01,Barrick Lumwana,Gemstone Mining License,Manganese,4.3,MT,250.16,1074.99,0.05,53.75,53.75,paid,0,none
+2023-01-01,Barrick Lumwana,Exploration License,Gold,0.0,MT,65000000.0,20461.22,0.06,1227.67,1227.67,paid,0,none
+2023-01-01,Barrick Lumwana,Exploration License,Emerald,0.02,MT,134749.37,2700.9,0.06,162.05,162.05,paid,0,none
+2023-01-01,ZCCM Investments Holdings,Exploration License,Emerald,0.01,MT,120138.19,1717.03,0.06,103.02,103.02,paid,0,none
+2023-01-01,ZCCM Investments Holdings,Exploration License,Copper,462.1,MT,9943.59,4594958.41,0.055,252722.71,252722.71,paid,0,none
+2023-01-01,Chibuluma Mines,Gemstone Mining License,Manganese,3.01,MT,264.78,797.81,0.05,39.89,39.89,paid,0,none
+2023-01-01,Chibuluma Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,51795.31,0.06,3107.72,3107.72,paid,0,none
+2023-01-01,Chambishi Copper Smelter,Large Scale Mining License,Cobalt,1.65,MT,39378.84,65087.66,0.08,5207.01,5207.01,paid,0,none
+2023-01-01,Chambishi Copper Smelter,Large Scale Mining License,Copper,270.94,MT,9685.88,2624287.15,0.055,144335.79,144335.79,paid,0,none
+2023-01-01,Chambishi Copper Smelter,Large Scale Mining License,Emerald,0.03,MT,131336.3,3864.47,0.06,231.87,231.87,paid,0,none
+2023-01-01,Kagem Mining,Gemstone Mining License,Copper,171.59,MT,9190.05,1576965.52,0.055,86733.1,86733.1,paid,0,none
+2023-01-01,Kagem Mining,Large Scale Mining License,Emerald,0.02,MT,143842.15,2990.42,0.06,179.43,179.43,paid,0,none
+2023-01-01,Kagem Mining,Gemstone Mining License,Manganese,8.54,MT,306.89,2620.1,0.05,131.01,131.01,paid,0,none
+2023-01-01,Gemfields Zambia,Small Scale Mining License,Manganese,3.48,MT,190.03,661.92,0.05,33.1,20.25,partial,0,none
+2023-01-01,Gemfields Zambia,Exploration License,Emerald,0.02,MT,50000.0,1105.51,0.06,66.33,66.33,paid,0,none
+2023-02-01,Konkola Copper Mines,Small Scale Mining License,Emerald,0.03,MT,132543.79,4470.18,0.06,268.21,268.21,paid,0,none
+2023-02-01,First Quantum Minerals,Small Scale Mining License,Cobalt,0.95,MT,53226.01,50716.34,0.08,4057.31,4057.31,paid,0,none
+2023-02-01,First Quantum Minerals,Small Scale Mining License,Copper,305.67,MT,9840.65,3008020.24,0.055,165441.11,165441.11,paid,0,none
+2023-02-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.02,MT,98411.43,2105.49,0.06,126.33,126.33,paid,0,none
+2023-02-01,Mopani Copper Mines,Exploration License,Manganese,7.98,MT,276.19,2203.81,0.05,110.19,110.19,paid,0,none
+2023-02-01,Kansanshi Mining,Gemstone Mining License,Gold,0.0,MT,55000000.0,61521.32,0.06,3691.28,3691.28,paid,0,none
+2023-02-01,Kansanshi Mining,Large Scale Mining License,Emerald,0.01,MT,107649.22,1024.24,0.06,61.45,61.45,paid,0,none
+2023-02-01,Barrick Lumwana,Large Scale Mining License,Manganese,4.91,MT,345.16,1695.71,0.05,84.79,84.79,paid,0,none
+2023-02-01,ZCCM Investments Holdings,Exploration License,Emerald,0.03,MT,144509.38,4194.23,0.06,251.65,251.65,paid,0,none
+2023-02-01,ZCCM Investments Holdings,Gemstone Mining License,Manganese,7.48,MT,356.25,2664.56,0.05,133.23,133.23,paid,0,none
+2023-02-01,Chibuluma Mines,Small Scale Mining License,Emerald,0.01,MT,75953.57,776.76,0.06,46.61,46.61,paid,0,none
+2023-02-01,Chibuluma Mines,Small Scale Mining License,Manganese,4.68,MT,285.83,1338.24,0.05,66.91,66.91,paid,0,none
+2023-02-01,Chambishi Copper Smelter,Small Scale Mining License,Copper,611.93,MT,7298.91,4466408.91,0.055,245652.49,198340.17,partial,0,none
+2023-02-01,Chambishi Copper Smelter,Large Scale Mining License,Manganese,8.68,MT,301.88,2619.3,0.05,130.97,130.97,paid,0,none
+2023-02-01,Chambishi Copper Smelter,Large Scale Mining License,Emerald,0.02,MT,139236.15,2627.57,0.06,157.65,157.65,paid,0,none
+2023-02-01,Kagem Mining,Gemstone Mining License,Emerald,0.01,MT,122943.9,1565.01,0.06,93.9,93.9,paid,0,none
+2023-02-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.01,MT,118185.95,1556.48,0.06,93.39,93.39,paid,0,none
+2023-02-01,Gemfields Zambia,Large Scale Mining License,Manganese,5.56,MT,291.25,1619.9,0.05,80.99,80.99,paid,0,none
+2023-02-01,Gemfields Zambia,Exploration License,Cobalt,2.08,MT,52439.52,109132.36,0.08,8730.59,8730.59,paid,0,none
+2023-03-01,Konkola Copper Mines,Gemstone Mining License,Emerald,0.03,MT,82360.55,2140.22,0.06,128.41,128.41,paid,0,none
+2023-03-01,Konkola Copper Mines,Small Scale Mining License,Cobalt,0.62,MT,54004.25,33751.83,0.08,2700.15,2700.15,paid,0,none
+2023-03-01,First Quantum Minerals,Large Scale Mining License,Cobalt,1.65,MT,43301.79,71267.4,0.08,5701.39,5701.39,paid,0,none
+2023-03-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.02,MT,99881.77,1578.84,0.06,94.73,94.73,paid,0,none
+2023-03-01,Mopani Copper Mines,Gemstone Mining License,Manganese,4.89,MT,381.78,1867.53,0.05,93.38,93.38,paid,0,none
+2023-03-01,Mopani Copper Mines,Exploration License,Cobalt,1.71,MT,27089.64782482641,46323.29778045316,0.08,3705.863822436253,5190.81,paid,1,price_underreport
+2023-03-01,Kansanshi Mining,Small Scale Mining License,Gold,0.0,MT,55000000.0,0.0,0.06,0.0,4322.74,paid,1,quantity_underreport
+2023-03-01,Barrick Lumwana,Small Scale Mining License,Copper,496.32,MT,8225.12,4082312.5,0.055,224527.19,224527.19,paid,0,none
+2023-03-01,ZCCM Investments Holdings,Exploration License,Cobalt,0.47,MT,41335.16113958193,19427.525735603504,0.08,1554.2020588482803,1390.18,partial,1,price_underreport
+2023-03-01,Chibuluma Mines,Gemstone Mining License,Copper,324.81,MT,7000.0,2273692.15,0.055,125053.07,125053.07,paid,0,none
+2023-03-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,62665922.73,39224.78,0.06,2353.49,2353.49,paid,0,none
+2023-03-01,Chibuluma Mines,Exploration License,Manganese,6.62,MT,307.17,2032.79,0.05,101.64,84.07,partial,0,none
+2023-03-01,Chambishi Copper Smelter,Large Scale Mining License,Gold,0.0,MT,65000000.0,25529.16,0.06,1531.75,1531.75,paid,0,none
+2023-03-01,Chambishi Copper Smelter,Small Scale Mining License,Copper,281.35,MT,10000.0,2813520.92,0.055,154743.65,154743.65,paid,0,none
+2023-03-01,Chambishi Copper Smelter,Gemstone Mining License,Manganese,6.09,MT,282.8,1721.73,0.05,86.09,86.09,paid,0,none
+2023-03-01,Kagem Mining,Gemstone Mining License,Manganese,11.93,MT,299.05,3567.78,0.05,178.39,178.39,paid,0,none
+2023-03-01,Kagem Mining,Small Scale Mining License,Emerald,0.03,MT,138819.03,3497.21,0.06,209.83,109.36,partial,0,none
+2023-03-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.01,MT,127116.75,1022.36,0.06,61.34,61.34,paid,0,none
+2023-04-01,Konkola Copper Mines,Exploration License,Copper,479.88,MT,10000.0,4798808.7,0.055,263934.48,263934.48,paid,0,none
+2023-04-01,Konkola Copper Mines,Exploration License,Manganese,5.47,MT,348.64,1907.0607999999997,0.05,95.35304,95.32,paid,0,none
+2023-04-01,First Quantum Minerals,Small Scale Mining License,Copper,544.56,MT,10000.0,5445620.5,0.055,299509.13,299509.13,paid,0,none
+2023-04-01,Mopani Copper Mines,Large Scale Mining License,Cobalt,0.82,MT,51147.41,41712.19,0.08,3336.98,3336.98,paid,0,none
+2023-04-01,Kansanshi Mining,Large Scale Mining License,Copper,559.47,MT,5971.139556264202,3340673.447543133,0.055,183737.0396148723,226527.69,paid,1,price_underreport
+2023-04-01,Kansanshi Mining,Small Scale Mining License,Cobalt,1.43,MT,54984.64,78519.4,0.08,6281.55,6281.55,paid,0,none
+2023-04-01,Barrick Lumwana,Large Scale Mining License,Cobalt,0.56,MT,54075.86,30359.43,0.08,2428.75,2428.75,paid,0,none
+2023-04-01,Barrick Lumwana,Exploration License,Manganese,10.73,MT,231.08,2480.53,0.05,124.03,124.03,paid,0,none
+2023-04-01,ZCCM Investments Holdings,Small Scale Mining License,Manganese,2.33,MT,305.61,712.98,0.05,35.65,35.65,paid,0,none
+2023-04-01,Chibuluma Mines,Large Scale Mining License,Manganese,5.917382459994732,MT,172.80109638238198,1022.5301768009663,0.05,51.12650884004832,100.61,paid,1,combined_underreport
+2023-04-01,Chambishi Copper Smelter,Small Scale Mining License,Cobalt,0.74,MT,46785.0,34520.38,0.08,2761.63,2761.63,paid,0,none
+2023-04-01,Kagem Mining,Small Scale Mining License,Manganese,3.71,MT,330.21,1224.58,0.05,61.23,61.23,paid,0,none
+2023-04-01,Kagem Mining,Large Scale Mining License,Copper,324.71,MT,9355.75,3037937.57,0.055,167086.57,167086.57,paid,0,none
+2023-04-01,Gemfields Zambia,Exploration License,Gold,0.0,MT,57926049.4,85076.48,0.06,5104.59,5104.59,paid,0,none
+2023-04-01,Gemfields Zambia,Large Scale Mining License,Manganese,4.33,MT,282.65,1222.59,0.05,61.13,61.13,paid,0,none
+2023-04-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.01,MT,105786.55,856.95,0.06,51.42,51.42,paid,0,none
+2023-05-01,Konkola Copper Mines,Small Scale Mining License,Emerald,0.01,MT,56028.12,544.36,0.06,32.66,32.66,paid,0,none
+2023-05-01,Konkola Copper Mines,Small Scale Mining License,Manganese,8.07,MT,368.8,2974.49,0.05,148.72,148.72,paid,0,none
+2023-05-01,Konkola Copper Mines,Exploration License,Copper,161.1,MT,10000.0,1611042.57,0.055,88607.34,88607.34,paid,0,none
+2023-05-01,First Quantum Minerals,Exploration License,Gold,0.0,MT,55617318.61,42072.39,0.06,2524.34,2524.34,paid,0,none
+2023-05-01,First Quantum Minerals,Exploration License,Emerald,0.01,MT,147759.62,1169.97,0.06,70.2,70.2,paid,0,none
+2023-05-01,First Quantum Minerals,Exploration License,Manganese,7.15,MT,255.9,1830.43,0.05,91.52,91.52,paid,0,none
+2023-05-01,Mopani Copper Mines,Exploration License,Cobalt,0.42,MT,40291.17,16888.82,0.08,1351.11,1351.11,paid,0,none
+2023-05-01,Mopani Copper Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,25419.07,0.06,1525.14,1525.14,paid,0,none
+2023-05-01,Mopani Copper Mines,Gemstone Mining License,Copper,396.8,MT,9522.35,3778429.38,0.055,207813.62,207813.62,paid,0,none
+2023-05-01,Kansanshi Mining,Exploration License,Gold,0.0,MT,55000000.0,74398.26,0.06,4463.9,4463.9,paid,0,none
+2023-05-01,Kansanshi Mining,Large Scale Mining License,Copper,539.63,MT,10000.0,5396327.35,0.055,296798.0,296798.0,paid,0,none
+2023-05-01,Kansanshi Mining,Large Scale Mining License,Emerald,0.02,MT,86481.92368817524,1729.6384737635049,0.06,103.7783084258103,166.72,paid,1,price_underreport
+2023-05-01,Barrick Lumwana,Gemstone Mining License,Gold,0.0,MT,65000000.0,76500.1,0.06,4590.01,2775.97,partial,0,none
+2023-05-01,Barrick Lumwana,Exploration License,Copper,213.13,MT,9854.61,2100269.02,0.055,115514.8,115514.8,paid,0,none
+2023-05-01,ZCCM Investments Holdings,Small Scale Mining License,Gold,0.0,MT,64279636.31,87194.23,0.06,5231.65,5231.65,paid,0,none
+2023-05-01,ZCCM Investments Holdings,Large Scale Mining License,Cobalt,1.28,MT,49026.12,62974.56,0.08,5037.97,5037.97,paid,0,none
+2023-05-01,ZCCM Investments Holdings,Large Scale Mining License,Emerald,0.03,MT,50000.0,1544.47,0.06,92.67,72.98,partial,0,none
+2023-05-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,65000000.0,39232.35,0.06,2353.94,2353.94,paid,0,none
+2023-05-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,407.48,MT,9357.67,3813106.38,0.055,209720.85,209720.85,paid,0,none
+2023-05-01,Chambishi Copper Smelter,Gemstone Mining License,Manganese,7.98,MT,327.09,2608.68,0.05,130.43,130.43,paid,0,none
+2023-05-01,Kagem Mining,Small Scale Mining License,Manganese,5.33,MT,346.27,1846.93,0.05,92.35,92.35,paid,0,none
+2023-05-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,65000000.0,74640.51,0.06,4478.43,4478.43,paid,0,none
+2023-05-01,Gemfields Zambia,Gemstone Mining License,Copper,257.16,MT,10000.0,2571562.24,0.055,141435.92,141435.92,paid,0,none
+2023-05-01,Gemfields Zambia,Gemstone Mining License,Manganese,5.47,MT,335.06,1832.02,0.05,91.6,91.6,paid,0,none
+2023-05-01,Gemfields Zambia,Small Scale Mining License,Emerald,0.02,MT,117589.2,2664.5,0.06,159.87,159.87,paid,0,none
+2023-06-01,Konkola Copper Mines,Small Scale Mining License,Emerald,0.04,MT,108669.73,4032.32,0.06,241.94,241.94,paid,0,none
+2023-06-01,Konkola Copper Mines,Large Scale Mining License,Manganese,4.1,MT,309.73,1269.6,0.05,63.48,63.48,paid,0,none
+2023-06-01,First Quantum Minerals,Exploration License,Gold,0.0,MT,65000000.0,98667.64,0.06,5920.06,5920.06,paid,0,none
+2023-06-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.01,MT,123297.51,1789.98,0.06,107.4,60.45,partial,0,none
+2023-06-01,First Quantum Minerals,Small Scale Mining License,Manganese,6.87,MT,197.17,1354.83,0.05,67.74,54.32,partial,0,none
+2023-06-01,Mopani Copper Mines,Exploration License,Copper,432.13,MT,10000.0,4321294.96,0.055,237671.22,237671.22,paid,0,none
+2023-06-01,Mopani Copper Mines,Exploration License,Gold,0.0,MT,55883551.93,49526.4,0.06,2971.58,2449.55,partial,0,none
+2023-06-01,Kansanshi Mining,Exploration License,Emerald,0.03,MT,138494.62,3684.13,0.06,221.05,221.05,paid,0,none
+2023-06-01,Kansanshi Mining,Small Scale Mining License,Manganese,4.22,MT,322.26,1360.9,0.05,68.05,35.52,partial,0,none
+2023-06-01,Barrick Lumwana,Exploration License,Cobalt,0.64,MT,43673.4,27994.03,0.08,2239.52,2239.52,paid,0,none
+2023-06-01,Barrick Lumwana,Gemstone Mining License,Emerald,0.02,MT,133250.93,3046.13,0.06,182.77,182.77,paid,0,none
+2023-06-01,Barrick Lumwana,Gemstone Mining License,Gold,0.0,MT,59915013.19,89724.08,0.06,5383.45,5383.45,paid,0,none
+2023-06-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.01,MT,142611.59,1705.56,0.06,102.33,102.33,paid,0,none
+2023-06-01,ZCCM Investments Holdings,Large Scale Mining License,Manganese,6.4917649695199495,MT,266.3840312843156,1729.3025227310263,0.05,86.46512613655132,141.58,paid,1,combined_underreport
+2023-06-01,Chibuluma Mines,Gemstone Mining License,Cobalt,0.37,MT,50996.97,18852.29,0.08,1508.18,1508.18,paid,0,none
+2023-06-01,Chambishi Copper Smelter,Exploration License,Emerald,0.01,MT,97013.88,1304.64,0.06,78.28,78.28,paid,0,none
+2023-06-01,Chambishi Copper Smelter,Gemstone Mining License,Manganese,3.3,MT,349.32,1153.55,0.05,57.68,57.68,paid,0,none
+2023-06-01,Kagem Mining,Large Scale Mining License,Manganese,4.58,MT,293.14,1343.74,0.05,67.19,67.19,paid,0,none
+2023-06-01,Gemfields Zambia,Large Scale Mining License,Manganese,5.0,MT,331.06,1656.44,0.05,82.82,82.82,paid,0,none
+2023-07-01,Konkola Copper Mines,Gemstone Mining License,Copper,502.74,MT,7000.0,3519160.68,0.055,193553.84,193553.84,paid,0,none
+2023-07-01,First Quantum Minerals,Exploration License,Copper,325.6,MT,9733.8,3169357.83,0.055,174314.68,174314.68,paid,0,none
+2023-07-01,Mopani Copper Mines,Gemstone Mining License,Emerald,0.03,MT,141455.16,3591.17,0.06,215.47,215.47,paid,0,none
+2023-07-01,Kansanshi Mining,Small Scale Mining License,Emerald,0.02,MT,74495.91,1499.21,0.06,89.95,89.95,paid,0,none
+2023-07-01,Barrick Lumwana,Gemstone Mining License,Gold,0.0,MT,59633546.85,85038.7,0.06,5102.32,5102.32,paid,0,none
+2023-07-01,Barrick Lumwana,Small Scale Mining License,Cobalt,1.7,MT,55000.0,93653.69,0.08,7492.3,7492.3,paid,0,none
+2023-07-01,ZCCM Investments Holdings,Small Scale Mining License,Cobalt,0.61,MT,44675.2,27283.58,0.08,2182.69,2182.69,paid,0,none
+2023-07-01,ZCCM Investments Holdings,Large Scale Mining License,Manganese,7.99,MT,291.64,2331.23,0.05,116.56,116.56,paid,0,none
+2023-07-01,ZCCM Investments Holdings,Small Scale Mining License,Copper,98.98,MT,7819.63,773966.25,0.055,42568.14,42568.14,paid,0,none
+2023-07-01,Chibuluma Mines,Gemstone Mining License,Copper,152.3,MT,9936.26,1513322.09,0.055,83232.72,83232.72,paid,0,none
+2023-07-01,Chambishi Copper Smelter,Exploration License,Emerald,0.02,MT,84633.06,1879.48,0.06,112.77,112.77,paid,0,none
+2023-07-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,593.8,MT,9118.66,5414616.36,0.055,297803.9,297803.9,paid,0,none
+2023-07-01,Kagem Mining,Large Scale Mining License,Emerald,0.02,MT,87137.09,2023.26,0.06,121.4,121.4,paid,0,none
+2023-07-01,Gemfields Zambia,Gemstone Mining License,Manganese,3.927146235220278,MT,300.9,1181.6783021777815,0.05,59.08391510888907,105.81,paid,1,quantity_underreport
+2023-07-01,Gemfields Zambia,Exploration License,Emerald,0.03,MT,101962.04,2839.42,0.06,170.37,94.41,partial,0,none
+2023-08-01,Konkola Copper Mines,Gemstone Mining License,Emerald,0.04,MT,85825.25,3254.59,0.06,195.28,195.28,paid,0,none
+2023-08-01,Konkola Copper Mines,Small Scale Mining License,Copper,255.47,MT,10000.0,2554717.85,0.055,140509.48,140509.48,paid,0,none
+2023-08-01,Konkola Copper Mines,Large Scale Mining License,Manganese,6.44,MT,288.75,1860.29,0.05,93.01,93.01,paid,0,none
+2023-08-01,First Quantum Minerals,Small Scale Mining License,Manganese,11.77,MT,207.81,2445.12,0.05,122.26,122.26,paid,0,none
+2023-08-01,First Quantum Minerals,Large Scale Mining License,Copper,161.49,MT,8871.82,1432714.8,0.055,78799.31,78799.31,paid,0,none
+2023-08-01,Mopani Copper Mines,Exploration License,Manganese,3.8,MT,282.04,1072.92,0.05,53.65,53.65,paid,0,none
+2023-08-01,Mopani Copper Mines,Gemstone Mining License,Copper,239.6254695495508,MT,10000.0,2396254.6954955077,0.055,131794.0082522529,147170.91,partial,1,quantity_underreport
+2023-08-01,Mopani Copper Mines,Small Scale Mining License,Gold,0.0,MT,65000000.0,19815.51,0.06,1188.93,1188.93,paid,0,none
+2023-08-01,Kansanshi Mining,Small Scale Mining License,Cobalt,1.48,MT,38528.22,57092.9,0.08,4567.43,4567.43,paid,0,none
+2023-08-01,Barrick Lumwana,Gemstone Mining License,Emerald,0.01,MT,124781.42,1838.42,0.06,110.31,110.31,paid,0,none
+2023-08-01,ZCCM Investments Holdings,Small Scale Mining License,Gold,0.0,MT,64079401.94,53378.32,0.06,3202.7,3202.7,paid,0,none
+2023-08-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.02,MT,143653.23,2382.89,0.06,142.97,85.49,partial,0,none
+2023-08-01,Chibuluma Mines,Large Scale Mining License,Copper,315.95,MT,7568.56,2391317.99,0.055,131522.49,102630.85,partial,0,none
+2023-08-01,Chibuluma Mines,Large Scale Mining License,Manganese,3.41,MT,275.48,940.6,0.05,47.03,47.03,paid,0,none
+2023-08-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,149.32,MT,8665.24,1293897.6,0.055,71164.37,71164.37,paid,0,none
+2023-08-01,Kagem Mining,Exploration License,Gold,0.0,MT,55000000.0,40800.27,0.06,2448.02,2448.02,paid,0,none
+2023-08-01,Gemfields Zambia,Small Scale Mining License,Gold,0.0,MT,57760182.95,56106.23,0.06,3366.37,3366.37,paid,0,none
+2023-08-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.03,MT,103252.06,2910.11,0.06,174.61,174.61,paid,0,none
+2023-08-01,Gemfields Zambia,Gemstone Mining License,Copper,91.27,MT,7178.06,655146.38,0.055,36033.05,29046.7,partial,0,none
+2023-09-01,Konkola Copper Mines,Large Scale Mining License,Copper,463.99,MT,8866.31,4113909.22,0.055,226265.01,226265.01,paid,0,none
+2023-09-01,Konkola Copper Mines,Exploration License,Gold,0.0,MT,60860724.81,96111.34,0.06,5766.68,5766.68,paid,0,none
+2023-09-01,First Quantum Minerals,Small Scale Mining License,Manganese,5.3,MT,244.1,1294.18,0.05,64.71,64.71,paid,0,none
+2023-09-01,Mopani Copper Mines,Gemstone Mining License,Cobalt,0.48,MT,52691.43,25496.61,0.08,2039.73,2039.73,paid,0,none
+2023-09-01,Mopani Copper Mines,Gemstone Mining License,Emerald,0.02,MT,86056.36,2122.41,0.06,127.34,127.34,paid,0,none
+2023-09-01,Kansanshi Mining,Small Scale Mining License,Emerald,0.02,MT,50000.0,1071.78,0.06,64.31,51.96,partial,0,none
+2023-09-01,Barrick Lumwana,Exploration License,Gold,0.0,MT,62614010.1,107280.94,0.06,6436.86,6436.86,paid,0,none
+2023-09-01,ZCCM Investments Holdings,Exploration License,Manganese,6.36,MT,299.45,1904.92,0.05,95.25,52.74,partial,0,none
+2023-09-01,Chibuluma Mines,Exploration License,Manganese,8.17,MT,326.16,2665.67,0.05,133.28,133.28,paid,0,none
+2023-09-01,Chambishi Copper Smelter,Exploration License,Cobalt,0.39,MT,42025.18,16416.3,0.08,1313.3,1313.3,paid,0,none
+2023-09-01,Chambishi Copper Smelter,Small Scale Mining License,Emerald,0.03,MT,69902.17,1927.52,0.06,115.65,115.65,paid,0,none
+2023-09-01,Kagem Mining,Gemstone Mining License,Cobalt,0.85,MT,45254.66,38446.44,0.08,3075.71,3075.71,paid,0,none
+2023-09-01,Kagem Mining,Large Scale Mining License,Manganese,4.66,MT,264.85,1233.91,0.05,61.7,61.7,paid,0,none
+2023-09-01,Kagem Mining,Large Scale Mining License,Emerald,0.01,MT,95057.99,1115.73,0.06,66.94,66.94,paid,0,none
+2023-09-01,Gemfields Zambia,Gemstone Mining License,Emerald,0.02,MT,130334.93,2291.93,0.06,137.52,137.52,paid,0,none
+2023-09-01,Gemfields Zambia,Exploration License,Manganese,4.9,MT,238.59,1168.19,0.05,58.41,58.41,paid,0,none
+2023-09-01,Gemfields Zambia,Large Scale Mining License,Gold,0.0,MT,64801338.57,50989.26,0.06,3059.36,3059.36,paid,0,none
+2023-10-01,Konkola Copper Mines,Small Scale Mining License,Manganese,8.69,MT,252.75,2195.59,0.05,109.78,109.78,paid,0,none
+2023-10-01,Konkola Copper Mines,Exploration License,Emerald,0.02,MT,88411.58,1338.9,0.06,80.33,80.33,paid,0,none
+2023-10-01,First Quantum Minerals,Exploration License,Cobalt,1.53,MT,33066.58,50499.6,0.08,4039.97,4039.97,paid,0,none
+2023-10-01,First Quantum Minerals,Small Scale Mining License,Manganese,4.11,MT,277.13,1138.11,0.05,56.91,56.91,paid,0,none
+2023-10-01,Mopani Copper Mines,Small Scale Mining License,Manganese,6.72,MT,385.89,2591.88,0.05,129.59,129.59,paid,0,none
+2023-10-01,Mopani Copper Mines,Gemstone Mining License,Copper,563.41,MT,7342.72,4136958.94,0.055,227532.74,227532.74,paid,0,none
+2023-10-01,Mopani Copper Mines,Small Scale Mining License,Emerald,0.01,MT,50000.0,744.2,0.06,44.65,44.65,paid,0,none
+2023-10-01,Kansanshi Mining,Small Scale Mining License,Gold,0.0,MT,58449234.66,12371.85,0.06,742.31,614.55,partial,0,none
+2023-10-01,Barrick Lumwana,Gemstone Mining License,Cobalt,2.16,MT,47172.85,101917.78,0.08,8153.42,8153.42,paid,0,none
+2023-10-01,Barrick Lumwana,Large Scale Mining License,Copper,192.71,MT,9632.3,1856244.06,0.055,102093.42,102093.42,paid,0,none
+2023-10-01,Barrick Lumwana,Gemstone Mining License,Emerald,0.02,MT,66044.61,1386.31,0.06,83.18,83.18,paid,0,none
+2023-10-01,ZCCM Investments Holdings,Small Scale Mining License,Copper,234.26,MT,9068.81,2124486.86,0.055,116846.78,116846.78,paid,0,none
+2023-10-01,ZCCM Investments Holdings,Exploration License,Manganese,2.591086078003466,MT,293.58,760.6910507802576,0.05,38.03455253901288,67.35,paid,1,quantity_underreport
+2023-10-01,ZCCM Investments Holdings,Exploration License,Gold,0.0,MT,64492815.04,34713.19,0.06,2082.79,2082.79,paid,0,none
+2023-10-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,62587408.64,0.0,0.06,0.0,3110.81,paid,1,quantity_underreport
+2023-10-01,Chibuluma Mines,Large Scale Mining License,Emerald,0.02,MT,116069.24,2611.69,0.06,156.7,156.7,paid,0,none
+2023-10-01,Chambishi Copper Smelter,Exploration License,Emerald,0.01,MT,85177.31,553.46,0.06,33.21,33.21,paid,0,none
+2023-10-01,Kagem Mining,Large Scale Mining License,Manganese,7.2,MT,237.13,1707.24,0.05,85.36,85.36,paid,0,none
+2023-10-01,Gemfields Zambia,Small Scale Mining License,Cobalt,1.35,MT,42254.6,57059.56,0.08,4564.76,4564.76,paid,0,none
+2023-10-01,Gemfields Zambia,Large Scale Mining License,Copper,180.38,MT,7000.0,1262647.4,0.055,69445.61,50239.17,partial,0,none
+2023-10-01,Gemfields Zambia,Gemstone Mining License,Emerald,0.02,MT,77226.48,1904.73,0.06,114.28,114.28,paid,0,none
+2023-11-01,Konkola Copper Mines,Gemstone Mining License,Emerald,0.02,MT,83315.07,1660.85,0.06,99.65,99.65,paid,0,none
+2023-11-01,Konkola Copper Mines,Exploration License,Manganese,6.66,MT,338.08,2250.61,0.05,112.53,112.53,paid,0,none
+2023-11-01,Konkola Copper Mines,Gemstone Mining License,Gold,0.0,MT,62200444.15,13798.06,0.06,827.88,827.88,paid,0,none
+2023-11-01,First Quantum Minerals,Exploration License,Cobalt,1.89,MT,31828.57,60033.44,0.08,4802.68,4802.68,paid,0,none
+2023-11-01,First Quantum Minerals,Large Scale Mining License,Copper,260.6,MT,7999.11,2084598.2,0.055,114652.9,62043.48,partial,0,none
+2023-11-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,55000000.0,49729.61,0.06,2983.78,2029.41,partial,0,none
+2023-11-01,Mopani Copper Mines,Large Scale Mining License,Cobalt,1.95,MT,52283.34,101962.44,0.08,8157.0,8157.0,paid,0,none
+2023-11-01,Mopani Copper Mines,Gemstone Mining License,Manganese,10.07,MT,333.36,3357.4,0.05,167.87,167.87,paid,0,none
+2023-11-01,Mopani Copper Mines,Small Scale Mining License,Emerald,0.02,MT,132131.21,2523.61,0.06,151.42,151.42,paid,0,none
+2023-11-01,Kansanshi Mining,Gemstone Mining License,Manganese,4.76,MT,293.99,1399.09,0.05,69.95,69.95,paid,0,none
+2023-11-01,Kansanshi Mining,Exploration License,Cobalt,1.18,MT,34904.42,41070.55,0.08,3285.64,3285.64,paid,0,none
+2023-11-01,Barrick Lumwana,Large Scale Mining License,Emerald,0.02,MT,63895.42,1170.5,0.06,70.23,70.23,paid,0,none
+2023-11-01,ZCCM Investments Holdings,Gemstone Mining License,Manganese,5.1,MT,252.1,1285.0,0.05,64.25,64.25,paid,0,none
+2023-11-01,ZCCM Investments Holdings,Exploration License,Emerald,0.03,MT,89581.12,2356.13,0.06,141.37,141.37,paid,0,none
+2023-11-01,Chibuluma Mines,Large Scale Mining License,Copper,450.09,MT,8409.17,3784908.16,0.055,208169.95,208169.95,paid,0,none
+2023-11-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,65000000.0,114300.22,0.06,6858.01,6858.01,paid,0,none
+2023-11-01,Chambishi Copper Smelter,Large Scale Mining License,Cobalt,0.39,MT,30000.0,11848.02,0.08,947.84,947.84,paid,0,none
+2023-11-01,Chambishi Copper Smelter,Small Scale Mining License,Manganese,4.88,MT,270.06,1317.91,0.05,65.9,54.21,partial,0,none
+2023-11-01,Kagem Mining,Exploration License,Emerald,0.01,MT,80454.92,1010.2,0.06,60.61,60.61,paid,0,none
+2023-11-01,Kagem Mining,Exploration License,Copper,250.01,MT,10000.0,2500131.98,0.055,137507.26,137507.26,paid,0,none
+2023-11-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,65000000.0,92292.64,0.06,5537.56,5537.56,paid,0,none
+2023-11-01,Gemfields Zambia,Large Scale Mining License,Copper,159.6,MT,10000.0,1596017.74,0.055,87780.98,87780.98,paid,0,none
+2023-12-01,Konkola Copper Mines,Exploration License,Manganese,5.0,MT,317.54,1588.61,0.05,79.43,79.43,paid,0,none
+2023-12-01,First Quantum Minerals,Large Scale Mining License,Manganese,7.57,MT,221.61,1677.85,0.05,83.89,83.89,paid,0,none
+2023-12-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.01,MT,116582.03,1025.77,0.06,61.55,61.55,paid,0,none
+2023-12-01,First Quantum Minerals,Gemstone Mining License,Cobalt,0.61,MT,33587.81,20534.82,0.08,1642.79,1642.79,paid,0,none
+2023-12-01,Mopani Copper Mines,Gemstone Mining License,Gold,0.0,MT,64176115.48,40690.99,0.06,2441.46,2441.46,paid,0,none
+2023-12-01,Mopani Copper Mines,Gemstone Mining License,Manganese,7.07,MT,227.88,1611.38,0.05,80.57,80.57,paid,0,none
+2023-12-01,Mopani Copper Mines,Gemstone Mining License,Copper,283.17,MT,8592.24,2433069.43,0.055,133818.82,133818.82,paid,0,none
+2023-12-01,Kansanshi Mining,Large Scale Mining License,Emerald,0.03,MT,66783.08,2003.4924,0.06,120.209544,102.19,paid,0,none
+2023-12-01,Kansanshi Mining,Gemstone Mining License,Gold,0.0,MT,58839957.1,0.0,0.06,0.0,4381.91,paid,0,none
+2023-12-01,Barrick Lumwana,Gemstone Mining License,Manganese,8.7,MT,283.13,2463.09,0.05,123.15,123.15,paid,0,none
+2023-12-01,ZCCM Investments Holdings,Gemstone Mining License,Emerald,0.02,MT,145470.69,2525.46,0.06,151.53,151.53,paid,0,none
+2023-12-01,ZCCM Investments Holdings,Gemstone Mining License,Gold,0.0,MT,65000000.0,106729.7,0.06,6403.78,6403.78,paid,0,none
+2023-12-01,Chibuluma Mines,Exploration License,Gold,0.0,MT,65000000.0,79367.07,0.06,4762.02,4762.02,paid,0,none
+2023-12-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,379.06,MT,6194.850187208198,2348219.9119631397,0.055,129152.09515797268,165334.3,paid,1,price_underreport
+2023-12-01,Kagem Mining,Large Scale Mining License,Cobalt,0.37,MT,34490.83,12899.16,0.08,1031.93,1031.93,paid,0,none
+2023-12-01,Kagem Mining,Gemstone Mining License,Gold,0.0,MT,62326096.92,131394.76,0.06,7883.69,7883.69,paid,0,none
+2023-12-01,Gemfields Zambia,Gemstone Mining License,Cobalt,0.7086943977068336,MT,29633.71578609679,21001.24836084335,0.08,1680.099868867468,2945.74,paid,1,combined_underreport
+2023-12-01,Gemfields Zambia,Large Scale Mining License,Gold,0.0,MT,63551813.61,86463.44,0.06,5187.81,5187.81,paid,0,none
+2023-12-01,Gemfields Zambia,Gemstone Mining License,Manganese,6.3,MT,348.94,2198.54,0.05,109.93,109.93,paid,0,none
+2024-01-01,Konkola Copper Mines,Gemstone Mining License,Manganese,3.26,MT,290.48,946.82,0.05,47.34,47.34,paid,0,none
+2024-01-01,Konkola Copper Mines,Large Scale Mining License,Copper,188.05,MT,9103.39,1711905.95,0.055,94154.83,94154.83,paid,0,none
+2024-01-01,First Quantum Minerals,Small Scale Mining License,Manganese,2.18,MT,302.33,660.5,0.05,33.02,33.02,paid,0,none
+2024-01-01,Mopani Copper Mines,Gemstone Mining License,Emerald,0.01,MT,138051.36,1359.96,0.06,81.6,81.6,paid,0,none
+2024-01-01,Kansanshi Mining,Large Scale Mining License,Gold,0.0,MT,64601650.34,84293.76,0.06,5057.63,5057.63,paid,0,none
+2024-01-01,Kansanshi Mining,Small Scale Mining License,Manganese,11.85,MT,277.32,3287.24,0.05,164.36,164.36,paid,0,none
+2024-01-01,Kansanshi Mining,Gemstone Mining License,Cobalt,0.49,MT,38734.95,18792.85,0.08,1503.43,1503.43,paid,0,none
+2024-01-01,Barrick Lumwana,Large Scale Mining License,Cobalt,1.61,MT,46883.03,75312.88,0.08,6025.03,6025.03,paid,0,none
+2024-01-01,Barrick Lumwana,Gemstone Mining License,Gold,0.0,MT,64776684.35,40017.55,0.06,2401.05,2401.05,paid,0,none
+2024-01-01,ZCCM Investments Holdings,Large Scale Mining License,Gold,0.0,MT,63783225.63,35609.36,0.06,2136.56,2136.56,paid,0,none
+2024-01-01,ZCCM Investments Holdings,Large Scale Mining License,Copper,372.35,MT,9000.14,3351175.42,0.055,184314.65,184314.65,paid,0,none
+2024-01-01,Chibuluma Mines,Exploration License,Emerald,0.01,MT,115946.08,1140.58,0.06,68.43,68.43,paid,0,none
+2024-01-01,Chibuluma Mines,Gemstone Mining License,Gold,0.0,MT,65000000.0,26364.41,0.06,1581.86,1581.86,paid,0,none
+2024-01-01,Chambishi Copper Smelter,Exploration License,Emerald,0.03,MT,119288.99,3032.91,0.06,181.97,181.97,paid,0,none
+2024-01-01,Kagem Mining,Gemstone Mining License,Gold,0.0,MT,60378188.4,84970.22,0.06,5098.21,5098.21,paid,0,none
+2024-01-01,Kagem Mining,Small Scale Mining License,Cobalt,1.31,MT,37060.98,48620.26,0.08,3889.62,3889.62,paid,0,none
+2024-01-01,Kagem Mining,Exploration License,Manganese,5.23,MT,280.81,1469.87,0.05,73.49,73.49,paid,0,none
+2024-01-01,Gemfields Zambia,Gemstone Mining License,Cobalt,1.79,MT,54779.5,98248.05,0.08,7859.84,7859.84,paid,0,none
+2024-01-01,Gemfields Zambia,Exploration License,Emerald,0.02,MT,102959.01,1621.69,0.06,97.3,97.3,paid,0,none
+2024-01-01,Gemfields Zambia,Large Scale Mining License,Copper,552.85,MT,8689.62,4804031.75,0.055,264221.75,264221.75,paid,0,none
+2024-02-01,Konkola Copper Mines,Exploration License,Manganese,5.75,MT,400.0,2298.45,0.05,114.92,114.92,paid,0,none
+2024-02-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.02,MT,128501.68,2605.08,0.06,156.3,156.3,paid,0,none
+2024-02-01,First Quantum Minerals,Gemstone Mining License,Copper,233.83,MT,10000.0,2338336.54,0.055,128608.51,128608.51,paid,0,none
+2024-02-01,Mopani Copper Mines,Small Scale Mining License,Emerald,0.01,MT,89404.8,1044.11,0.06,62.65,62.65,paid,0,none
+2024-02-01,Kansanshi Mining,Small Scale Mining License,Copper,435.7,MT,7563.37,3295371.62,0.055,181245.44,181245.44,paid,0,none
+2024-02-01,Kansanshi Mining,Small Scale Mining License,Cobalt,0.68,MT,55000.0,37462.84,0.08,2997.03,2997.03,paid,0,none
+2024-02-01,Barrick Lumwana,Small Scale Mining License,Emerald,0.01,MT,104000.36,1253.37,0.06,75.2,75.2,paid,0,none
+2024-02-01,ZCCM Investments Holdings,Exploration License,Manganese,8.01,MT,301.55,2414.05,0.05,120.7,120.7,paid,0,none
+2024-02-01,Chibuluma Mines,Large Scale Mining License,Emerald,0.03,MT,150000.0,3829.39,0.06,229.76,229.76,paid,0,none
+2024-02-01,Chibuluma Mines,Large Scale Mining License,Manganese,4.94,MT,400.0,1974.67,0.05,98.73,98.73,paid,0,none
+2024-02-01,Chambishi Copper Smelter,Small Scale Mining License,Cobalt,1.64,MT,30000.0,49124.99,0.08,3930.0,3362.35,partial,0,none
+2024-02-01,Chambishi Copper Smelter,Small Scale Mining License,Copper,236.89,MT,8285.84,1962862.67,0.055,107957.45,107957.45,paid,0,none
+2024-02-01,Chambishi Copper Smelter,Small Scale Mining License,Gold,0.0,MT,62700616.55,91488.69,0.06,5489.32,5489.32,paid,0,none
+2024-02-01,Kagem Mining,Exploration License,Manganese,7.59,MT,339.71,2578.82,0.05,128.94,128.94,paid,0,none
+2024-02-01,Kagem Mining,Gemstone Mining License,Cobalt,0.93,MT,45290.04,42134.82,0.08,3370.79,3370.79,paid,0,none
+2024-02-01,Kagem Mining,Large Scale Mining License,Copper,272.79,MT,8464.96,2309155.49,0.055,127003.55,127003.55,paid,0,none
+2024-02-01,Gemfields Zambia,Exploration License,Cobalt,1.6,MT,43503.85,69641.17,0.08,5571.29,5571.29,paid,0,none
+2024-03-01,Konkola Copper Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,53468.2,0.06,3208.09,3208.09,paid,0,none
+2024-03-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,63623996.06,64002.59,0.06,3840.16,3840.16,paid,0,none
+2024-03-01,Mopani Copper Mines,Large Scale Mining License,Emerald,0.02,MT,100426.82,1939.32,0.06,116.36,116.36,paid,0,none
+2024-03-01,Kansanshi Mining,Exploration License,Cobalt,0.67,MT,55000.0,36967.51,0.08,2957.4,2274.79,partial,0,none
+2024-03-01,Kansanshi Mining,Small Scale Mining License,Manganese,3.87,MT,288.66,1116.77,0.05,55.84,55.84,paid,0,none
+2024-03-01,Kansanshi Mining,Large Scale Mining License,Emerald,0.02,MT,141951.96,2338.22,0.06,140.29,140.29,paid,0,none
+2024-03-01,Barrick Lumwana,Large Scale Mining License,Copper,143.25,MT,10000.0,1432507.65,0.055,78787.92,78787.92,paid,0,none
+2024-03-01,Barrick Lumwana,Large Scale Mining License,Cobalt,1.4,MT,40770.69,57110.46,0.08,4568.84,4568.84,paid,0,none
+2024-03-01,ZCCM Investments Holdings,Large Scale Mining License,Emerald,0.02,MT,110508.7,1755.91,0.06,105.35,105.35,paid,0,none
+2024-03-01,ZCCM Investments Holdings,Large Scale Mining License,Manganese,5.34,MT,307.29,1641.07,0.05,82.05,82.05,paid,0,none
+2024-03-01,Chibuluma Mines,Small Scale Mining License,Copper,359.86,MT,9411.16,3386728.83,0.055,186270.09,186270.09,paid,0,none
+2024-03-01,Chibuluma Mines,Gemstone Mining License,Manganese,7.14,MT,334.58,2387.83,0.05,119.39,62.62,partial,0,none
+2024-03-01,Chambishi Copper Smelter,Exploration License,Emerald,0.02,MT,141032.79,3101.91,0.06,186.11,186.11,paid,0,none
+2024-03-01,Kagem Mining,Exploration License,Copper,280.2801440538811,MT,8592.90382389307,2408420.321601895,0.055,132463.11768810425,190121.62,paid,1,combined_underreport
+2024-03-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,61236036.19,99482.51,0.06,5968.95,5968.95,paid,0,none
+2024-03-01,Gemfields Zambia,Small Scale Mining License,Copper,290.94,MT,7021.37,2042826.1,0.055,112355.44,112355.44,paid,0,none
+2024-04-01,Konkola Copper Mines,Exploration License,Cobalt,0.5,MT,35526.4,17699.87,0.08,1415.99,1415.99,paid,0,none
+2024-04-01,Konkola Copper Mines,Gemstone Mining License,Gold,0.0,MT,63739962.92,62033.93,0.06,3722.04,3722.04,paid,0,none
+2024-04-01,First Quantum Minerals,Gemstone Mining License,Manganese,5.53,MT,263.82,1457.82,0.05,72.89,72.89,paid,0,none
+2024-04-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,65000000.0,52513.05,0.06,3150.78,3150.78,paid,0,none
+2024-04-01,Mopani Copper Mines,Gemstone Mining License,Copper,403.07,MT,8888.6,3582729.76,0.055,197050.14,197050.14,paid,0,none
+2024-04-01,Kansanshi Mining,Exploration License,Emerald,0.02,MT,150000.0,3076.29,0.06,184.58,184.58,paid,0,none
+2024-04-01,Kansanshi Mining,Small Scale Mining License,Cobalt,1.15,MT,51000.27,58769.08,0.08,4701.53,4701.53,paid,0,none
+2024-04-01,Kansanshi Mining,Exploration License,Manganese,6.39,MT,400.0,2557.73,0.05,127.89,127.89,paid,0,none
+2024-04-01,Barrick Lumwana,Large Scale Mining License,Copper,213.79,MT,10000.0,2137948.26,0.055,117587.15,117587.15,paid,0,none
+2024-04-01,Barrick Lumwana,Exploration License,Cobalt,0.41,MT,55000.0,22762.62,0.08,1821.01,1821.01,paid,0,none
+2024-04-01,Barrick Lumwana,Exploration License,Gold,0.0,MT,65000000.0,82434.67,0.06,4946.08,4946.08,paid,0,none
+2024-04-01,ZCCM Investments Holdings,Small Scale Mining License,Cobalt,1.12,MT,42761.87,47961.11,0.08,3836.89,3836.89,paid,0,none
+2024-04-01,ZCCM Investments Holdings,Gemstone Mining License,Copper,233.11,MT,8805.13,2052531.2,0.055,112889.22,112889.22,paid,0,none
+2024-04-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.02,MT,105494.26,2038.58,0.06,122.31,122.31,paid,0,none
+2024-04-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,65000000.0,76966.86,0.06,4618.01,4618.01,paid,0,none
+2024-04-01,Chibuluma Mines,Exploration License,Emerald,0.02,MT,84787.18,1597.18,0.06,95.83,83.25,partial,0,none
+2024-04-01,Chambishi Copper Smelter,Exploration License,Cobalt,0.69,MT,52270.5,36246.22,0.08,2899.7,2899.7,paid,0,none
+2024-04-01,Chambishi Copper Smelter,Large Scale Mining License,Manganese,6.55,MT,306.85,2009.86,0.05,100.49,100.49,paid,0,none
+2024-04-01,Kagem Mining,Gemstone Mining License,Copper,153.48,MT,7039.56,1080466.69,0.055,59425.67,59425.67,paid,0,none
+2024-04-01,Gemfields Zambia,Small Scale Mining License,Manganese,2.43,MT,257.47,626.36,0.05,31.32,31.32,paid,0,none
+2024-04-01,Gemfields Zambia,Small Scale Mining License,Emerald,0.014230207133579998,MT,121207.45,1724.8071196330409,0.06,103.48842717798244,114.52,partial,1,quantity_underreport
+2024-05-01,Konkola Copper Mines,Large Scale Mining License,Cobalt,0.99,MT,55000.0,54376.83,0.08,4350.15,4350.15,paid,0,none
+2024-05-01,First Quantum Minerals,Gemstone Mining License,Cobalt,1.24,MT,39970.49,49620.87,0.08,3969.67,3969.67,paid,0,none
+2024-05-01,First Quantum Minerals,Gemstone Mining License,Gold,0.0,MT,62165360.28,60038.65,0.06,3602.32,3602.32,paid,0,none
+2024-05-01,First Quantum Minerals,Gemstone Mining License,Manganese,7.83,MT,280.51,2197.39,0.05,109.87,109.87,paid,0,none
+2024-05-01,Mopani Copper Mines,Large Scale Mining License,Cobalt,0.57,MT,55000.0,31619.58,0.08,2529.57,1275.51,partial,0,none
+2024-05-01,Kansanshi Mining,Gemstone Mining License,Emerald,0.02,MT,140920.78,2549.68,0.06,152.98,152.98,paid,0,none
+2024-05-01,Kansanshi Mining,Large Scale Mining License,Copper,456.34,MT,8881.01,4052788.87,0.055,222903.39,132033.3,partial,0,none
+2024-05-01,Barrick Lumwana,Small Scale Mining License,Cobalt,1.09,MT,32102.6,35081.35,0.08,2806.51,2806.51,paid,0,none
+2024-05-01,Barrick Lumwana,Small Scale Mining License,Emerald,0.01,MT,142317.84,1946.88,0.06,116.81,116.81,paid,0,none
+2024-05-01,Barrick Lumwana,Small Scale Mining License,Gold,0.0,MT,63384703.21,53867.6,0.06,3232.06,3232.06,paid,0,none
+2024-05-01,ZCCM Investments Holdings,Large Scale Mining License,Manganese,2.37,MT,293.51,696.86,0.05,34.84,31.86,partial,0,none
+2024-05-01,ZCCM Investments Holdings,Gemstone Mining License,Copper,294.91,MT,10000.0,2949088.54,0.055,162199.87,162199.87,paid,0,none
+2024-05-01,ZCCM Investments Holdings,Small Scale Mining License,Gold,0.0,MT,65000000.0,69586.66,0.06,4175.2,4175.2,paid,0,none
+2024-05-01,Chibuluma Mines,Large Scale Mining License,Manganese,7.55,MT,319.58,2412.75,0.05,120.64,120.64,paid,0,none
+2024-05-01,Chambishi Copper Smelter,Large Scale Mining License,Copper,200.26,MT,8580.05,1718207.19,0.055,94501.4,94501.4,paid,0,none
+2024-05-01,Chambishi Copper Smelter,Gemstone Mining License,Gold,0.0,MT,65000000.0,42639.38,0.06,2558.36,2558.36,paid,0,none
+2024-05-01,Kagem Mining,Gemstone Mining License,Manganese,6.48,MT,302.06,1957.04,0.05,97.85,97.85,paid,0,none
+2024-05-01,Kagem Mining,Small Scale Mining License,Copper,524.18,MT,9768.99,5120662.55,0.055,281636.44,281636.44,paid,0,none
+2024-05-01,Kagem Mining,Gemstone Mining License,Gold,0.0,MT,65000000.0,63531.39,0.06,3811.88,3811.88,paid,0,none
+2024-05-01,Gemfields Zambia,Large Scale Mining License,Copper,216.76,MT,9699.41,2102469.09,0.055,115635.8,115635.8,paid,0,none
+2024-05-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.04,MT,143872.26,5492.94,0.06,329.58,329.58,paid,0,none
+2024-06-01,Konkola Copper Mines,Gemstone Mining License,Manganese,7.22,MT,361.7,2610.15,0.05,130.51,83.24,partial,0,none
+2024-06-01,Konkola Copper Mines,Gemstone Mining License,Emerald,0.01,MT,99346.06,1077.05,0.06,64.62,64.62,paid,0,none
+2024-06-01,Konkola Copper Mines,Large Scale Mining License,Copper,471.9,MT,8438.43,3982079.89,0.055,219014.39,194713.35,partial,0,none
+2024-06-01,First Quantum Minerals,Large Scale Mining License,Cobalt,1.32,MT,45596.58,60123.29,0.08,4809.86,4809.86,paid,0,none
+2024-06-01,First Quantum Minerals,Exploration License,Gold,0.0,MT,62826482.37,106986.08,0.06,6419.16,6419.16,paid,0,none
+2024-06-01,First Quantum Minerals,Exploration License,Manganese,5.97,MT,239.49,1430.76,0.05,71.54,71.54,paid,0,none
+2024-06-01,Mopani Copper Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,43614.19,0.06,2616.85,2616.85,paid,0,none
+2024-06-01,Kansanshi Mining,Gemstone Mining License,Manganese,4.86,MT,313.67,1522.93,0.05,76.15,76.15,paid,0,none
+2024-06-01,Kansanshi Mining,Gemstone Mining License,Copper,208.44,MT,7640.96,1592650.25,0.055,87595.76,87595.76,paid,0,none
+2024-06-01,Barrick Lumwana,Small Scale Mining License,Copper,138.82,MT,7677.03,1065746.45,0.055,58616.05,58616.05,paid,0,none
+2024-06-01,Barrick Lumwana,Large Scale Mining License,Gold,0.0,MT,65000000.0,101948.25,0.06,6116.9,6116.9,paid,0,none
+2024-06-01,Barrick Lumwana,Small Scale Mining License,Manganese,8.97,MT,294.04,2636.39,0.05,131.82,131.82,paid,0,none
+2024-06-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.01,MT,119426.92,1719.25,0.06,103.16,103.16,paid,0,none
+2024-06-01,Chibuluma Mines,Small Scale Mining License,Cobalt,1.62,MT,41685.87,67372.38,0.08,5389.79,5389.79,paid,0,none
+2024-06-01,Chambishi Copper Smelter,Exploration License,Manganese,2.76,MT,332.38,915.83,0.05,45.79,45.79,paid,0,none
+2024-06-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,283.57,MT,9300.72,2637421.2,0.055,145058.17,145058.17,paid,0,none
+2024-06-01,Chambishi Copper Smelter,Large Scale Mining License,Emerald,0.01,MT,118324.19,1675.84,0.06,100.55,82.87,partial,0,none
+2024-06-01,Kagem Mining,Large Scale Mining License,Gold,0.0,MT,55000000.0,65983.56,0.06,3959.01,3959.01,paid,0,none
+2024-06-01,Gemfields Zambia,Exploration License,Copper,131.91,MT,9339.11,1231887.41,0.055,67753.81,67753.81,paid,0,none
+2024-06-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.03,MT,147182.43,4133.04,0.06,247.98,247.98,paid,0,none
+2024-07-01,Konkola Copper Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,70415.19,0.06,4224.91,4224.91,paid,0,none
+2024-07-01,First Quantum Minerals,Large Scale Mining License,Manganese,7.1,MT,247.93,1759.14,0.05,87.96,87.96,paid,0,none
+2024-07-01,First Quantum Minerals,Small Scale Mining License,Cobalt,1.43,MT,43987.82,63120.35,0.08,5049.63,5049.63,paid,0,none
+2024-07-01,First Quantum Minerals,Small Scale Mining License,Copper,310.47,MT,9587.73,2976693.66,0.055,163718.15,163718.15,paid,0,none
+2024-07-01,Mopani Copper Mines,Gemstone Mining License,Emerald,0.01,MT,150000.0,1539.53,0.06,92.37,92.37,paid,0,none
+2024-07-01,Kansanshi Mining,Large Scale Mining License,Emerald,0.01,MT,119796.89,1136.29,0.06,68.18,68.18,paid,0,none
+2024-07-01,Kansanshi Mining,Gemstone Mining License,Gold,0.0,MT,57036679.55,24033.45,0.06,1442.01,1442.01,paid,0,none
+2024-07-01,Kansanshi Mining,Small Scale Mining License,Manganese,4.48,MT,304.2,1364.07,0.05,68.2,68.2,paid,0,none
+2024-07-01,Barrick Lumwana,Small Scale Mining License,Cobalt,0.92,MT,39973.55,36771.74,0.08,2941.74,2941.74,paid,0,none
+2024-07-01,ZCCM Investments Holdings,Large Scale Mining License,Manganese,10.26,MT,287.73,2953.11,0.05,147.66,147.66,paid,0,none
+2024-07-01,Chibuluma Mines,Exploration License,Emerald,0.02,MT,101953.78,2446.58,0.06,146.79,146.79,paid,0,none
+2024-07-01,Chibuluma Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,60215.64,0.06,3612.94,3612.94,paid,0,none
+2024-07-01,Chibuluma Mines,Gemstone Mining License,Copper,156.39,MT,8212.78,1284387.11,0.055,70641.29,70641.29,paid,0,none
+2024-07-01,Chambishi Copper Smelter,Gemstone Mining License,Gold,0.0,MT,65000000.0,38014.78,0.06,2280.89,2280.89,paid,0,none
+2024-07-01,Chambishi Copper Smelter,Small Scale Mining License,Cobalt,1.01,MT,36837.07,37286.37,0.08,2982.91,1737.32,partial,0,none
+2024-07-01,Chambishi Copper Smelter,Gemstone Mining License,Manganese,6.24,MT,293.6,1830.81,0.05,91.54,91.54,paid,0,none
+2024-07-01,Kagem Mining,Gemstone Mining License,Manganese,7.09,MT,240.82,1706.55,0.05,85.33,85.33,paid,0,none
+2024-07-01,Kagem Mining,Gemstone Mining License,Cobalt,0.78,MT,33568.84,26239.4,0.08,2099.15,2099.15,paid,0,none
+2024-07-01,Gemfields Zambia,Exploration License,Cobalt,0.84,MT,50696.69,42627.73,0.08,3410.22,3410.22,paid,0,none
+2024-08-01,Konkola Copper Mines,Gemstone Mining License,Copper,185.58,MT,8268.21,1534406.77,0.055,84392.37,84392.37,paid,0,none
+2024-08-01,Konkola Copper Mines,Exploration License,Emerald,0.01,MT,120810.83,1061.09,0.06,63.67,63.67,paid,0,none
+2024-08-01,First Quantum Minerals,Large Scale Mining License,Copper,535.13,MT,9010.99,4822015.84,0.055,265210.87,136803.35,partial,0,none
+2024-08-01,Mopani Copper Mines,Large Scale Mining License,Emerald,0.03,MT,119934.03,3529.95,0.06,211.8,211.8,paid,0,none
+2024-08-01,Mopani Copper Mines,Exploration License,Manganese,1.93,MT,354.96,683.31,0.05,34.17,34.17,paid,0,none
+2024-08-01,Kansanshi Mining,Large Scale Mining License,Cobalt,1.08,MT,38641.56,41680.63,0.08,3334.45,3334.45,paid,0,none
+2024-08-01,Kansanshi Mining,Large Scale Mining License,Gold,0.0,MT,64750063.53,90506.2,0.06,5430.37,5430.37,paid,0,none
+2024-08-01,Kansanshi Mining,Large Scale Mining License,Emerald,0.02,MT,131633.57,2439.33,0.06,146.36,146.36,paid,0,none
+2024-08-01,Barrick Lumwana,Small Scale Mining License,Emerald,0.02,MT,110821.56,2127.96,0.06,127.68,127.68,paid,0,none
+2024-08-01,ZCCM Investments Holdings,Large Scale Mining License,Cobalt,0.55,MT,43208.5,23788.56,0.08,1903.08,1565.1,partial,0,none
+2024-08-01,ZCCM Investments Holdings,Exploration License,Gold,0.0,MT,63331126.29,86677.63,0.06,5200.66,5200.66,paid,0,none
+2024-08-01,Chibuluma Mines,Large Scale Mining License,Gold,0.0,MT,55000000.0,0.0,0.06,0.0,2526.92,paid,0,none
+2024-08-01,Chibuluma Mines,Large Scale Mining License,Cobalt,0.79,MT,55000.0,43521.29,0.08,3481.7,3481.7,paid,0,none
+2024-08-01,Chibuluma Mines,Gemstone Mining License,Emerald,0.01,MT,121943.54,1588.68,0.06,95.32,95.32,paid,0,none
+2024-08-01,Chambishi Copper Smelter,Exploration License,Emerald,0.03,MT,74514.02,2303.39,0.06,138.2,138.2,paid,0,none
+2024-08-01,Chambishi Copper Smelter,Small Scale Mining License,Manganese,7.36,MT,320.63,2358.8,0.05,117.94,117.94,paid,0,none
+2024-08-01,Kagem Mining,Small Scale Mining License,Copper,372.27,MT,10000.0,3722656.99,0.055,204746.13,204746.13,paid,0,none
+2024-08-01,Gemfields Zambia,Exploration License,Cobalt,0.58,MT,30000.0,17480.61,0.08,1398.45,822.41,partial,0,none
+2024-08-01,Gemfields Zambia,Small Scale Mining License,Gold,0.0,MT,60883088.62,44471.0,0.06,2668.26,2043.65,partial,0,none
+2024-08-01,Gemfields Zambia,Exploration License,Copper,414.5,MT,9631.48,3992272.09,0.055,219574.97,219574.97,paid,0,none
+2024-09-01,Konkola Copper Mines,Large Scale Mining License,Cobalt,1.54,MT,42002.75,64526.14,0.08,5162.09,5162.09,paid,0,none
+2024-09-01,Konkola Copper Mines,Small Scale Mining License,Copper,294.13,MT,7000.0,2058917.66,0.055,113240.47,113240.47,paid,0,none
+2024-09-01,First Quantum Minerals,Large Scale Mining License,Cobalt,0.65,MT,30262.62,19745.83,0.08,1579.67,1579.67,paid,0,none
+2024-09-01,First Quantum Minerals,Small Scale Mining License,Gold,0.0,MT,60241851.72,86912.22,0.06,5214.73,5214.73,paid,0,none
+2024-09-01,Mopani Copper Mines,Exploration License,Copper,371.09,MT,8993.01,3337225.64,0.055,183547.41,183547.41,paid,0,none
+2024-09-01,Kansanshi Mining,Small Scale Mining License,Gold,0.0,MT,65000000.0,42804.54,0.06,2568.27,2568.27,paid,0,none
+2024-09-01,Kansanshi Mining,Large Scale Mining License,Emerald,0.02,MT,150000.0,3696.98,0.06,221.82,221.82,paid,0,none
+2024-09-01,Kansanshi Mining,Large Scale Mining License,Copper,465.16,MT,7136.2,3319483.24,0.055,182571.58,182571.58,paid,0,none
+2024-09-01,Barrick Lumwana,Gemstone Mining License,Gold,0.0,MT,55000000.0,74200.95,0.06,4452.06,4452.06,paid,0,none
+2024-09-01,Barrick Lumwana,Small Scale Mining License,Manganese,7.68,MT,259.81,1995.43,0.05,99.77,99.77,paid,0,none
+2024-09-01,Barrick Lumwana,Exploration License,Cobalt,0.56,MT,36155.74,20313.02,0.08,1625.04,1625.04,paid,0,none
+2024-09-01,ZCCM Investments Holdings,Exploration License,Emerald,0.01,MT,150000.0,1708.19,0.06,102.49,102.49,paid,0,none
+2024-09-01,ZCCM Investments Holdings,Large Scale Mining License,Cobalt,0.54,MT,39598.44,21434.55,0.08,1714.76,1714.76,paid,0,none
+2024-09-01,ZCCM Investments Holdings,Large Scale Mining License,Gold,0.0,MT,63804808.13,71020.35,0.06,4261.22,4261.22,paid,0,none
+2024-09-01,Chibuluma Mines,Small Scale Mining License,Manganese,9.86,MT,255.61,2520.56,0.05,126.03,126.03,paid,0,none
+2024-09-01,Chambishi Copper Smelter,Large Scale Mining License,Emerald,0.03,MT,120661.47,3125.23,0.06,187.51,187.51,paid,0,none
+2024-09-01,Kagem Mining,Large Scale Mining License,Gold,0.0,MT,65000000.0,30666.78,0.06,1840.01,1840.01,paid,0,none
+2024-09-01,Kagem Mining,Exploration License,Cobalt,1.4,MT,54467.11,76181.62,0.08,6094.53,6094.53,paid,0,none
+2024-09-01,Kagem Mining,Small Scale Mining License,Emerald,0.02,MT,126911.25,2852.63,0.06,171.16,171.16,paid,0,none
+2024-09-01,Gemfields Zambia,Small Scale Mining License,Cobalt,1.0,MT,55000.0,55099.62,0.08,4407.97,4407.97,paid,0,none
+2024-09-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.02,MT,129058.89,3148.57,0.06,188.91,188.91,paid,0,none
+2024-10-01,Konkola Copper Mines,Gemstone Mining License,Manganese,4.58,MT,280.64,1284.85,0.05,64.24,64.24,paid,0,none
+2024-10-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.03,MT,111333.4,3727.64,0.06,223.66,223.66,paid,0,none
+2024-10-01,Mopani Copper Mines,Small Scale Mining License,Manganese,8.84,MT,257.16,2272.68,0.05,113.63,113.63,paid,0,none
+2024-10-01,Mopani Copper Mines,Gemstone Mining License,Copper,306.52,MT,9180.12,2813876.09,0.055,154763.18,154763.18,paid,0,none
+2024-10-01,Mopani Copper Mines,Exploration License,Emerald,0.02,MT,101872.44,2378.27,0.06,142.7,142.7,paid,0,none
+2024-10-01,Kansanshi Mining,Exploration License,Cobalt,1.04,MT,42371.0,44201.09,0.08,3536.09,3057.17,partial,0,none
+2024-10-01,Kansanshi Mining,Exploration License,Gold,0.0,MT,65000000.0,110797.23,0.06,6647.83,6647.83,paid,0,none
+2024-10-01,Kansanshi Mining,Exploration License,Manganese,2.24,MT,290.97,652.45,0.05,32.62,32.62,paid,0,none
+2024-10-01,Barrick Lumwana,Gemstone Mining License,Emerald,0.01,MT,62712.57,497.5,0.06,29.85,29.85,paid,0,none
+2024-10-01,Barrick Lumwana,Large Scale Mining License,Gold,0.0,MT,56678545.53,58904.03,0.06,3534.24,3534.24,paid,0,none
+2024-10-01,Barrick Lumwana,Gemstone Mining License,Manganese,6.7,MT,275.44,1844.98,0.05,92.25,70.08,partial,0,none
+2024-10-01,ZCCM Investments Holdings,Small Scale Mining License,Gold,0.0,MT,60883803.32,38930.19,0.06,2335.81,2335.81,paid,0,none
+2024-10-01,Chibuluma Mines,Large Scale Mining License,Gold,0.0,MT,58592279.47,53644.1,0.06,3218.65,3218.65,paid,0,none
+2024-10-01,Chibuluma Mines,Gemstone Mining License,Emerald,0.03,MT,121028.36,3090.53,0.06,185.43,185.43,paid,0,none
+2024-10-01,Chambishi Copper Smelter,Exploration License,Manganese,2.7,MT,383.0,1035.79,0.05,51.79,51.79,paid,0,none
+2024-10-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,304.26,MT,9353.05,2845788.71,0.055,156518.38,156518.38,paid,0,none
+2024-10-01,Chambishi Copper Smelter,Gemstone Mining License,Gold,0.0,MT,65000000.0,36827.28,0.06,2209.64,2209.64,paid,0,none
+2024-10-01,Kagem Mining,Exploration License,Cobalt,0.44,MT,37447.27,16352.84,0.08,1308.23,1308.23,paid,0,none
+2024-10-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,64170688.78,70282.88,0.06,4216.97,4216.97,paid,0,none
+2024-10-01,Gemfields Zambia,Exploration License,Copper,324.24,MT,7000.0,2269702.47,0.055,124833.64,124833.64,paid,0,none
+2024-11-01,Konkola Copper Mines,Large Scale Mining License,Emerald,0.01,MT,68760.83,1027.4,0.06,61.64,61.64,paid,0,none
+2024-11-01,Konkola Copper Mines,Gemstone Mining License,Copper,235.91,MT,8120.28,1915620.12,0.055,105359.11,105359.11,paid,0,none
+2024-11-01,First Quantum Minerals,Exploration License,Copper,361.73,MT,7372.26,2666733.41,0.055,146670.34,146670.34,paid,0,none
+2024-11-01,First Quantum Minerals,Exploration License,Cobalt,1.25,MT,30915.24,38617.69,0.08,3089.41,3089.41,paid,0,none
+2024-11-01,Mopani Copper Mines,Exploration License,Copper,227.17,MT,8409.19,1910341.02,0.055,105068.76,105068.76,paid,0,none
+2024-11-01,Kansanshi Mining,Exploration License,Gold,0.0,MT,65000000.0,30924.3,0.06,1855.46,1855.46,paid,0,none
+2024-11-01,Kansanshi Mining,Small Scale Mining License,Copper,157.87,MT,7000.0,1105089.12,0.055,60779.9,60779.9,paid,0,none
+2024-11-01,Barrick Lumwana,Exploration License,Cobalt,1.58,MT,30000.0,47479.22,0.08,3798.34,3798.34,paid,0,none
+2024-11-01,ZCCM Investments Holdings,Small Scale Mining License,Cobalt,0.5,MT,55000.0,27771.92,0.08,2221.75,2221.75,paid,0,none
+2024-11-01,ZCCM Investments Holdings,Gemstone Mining License,Gold,0.0,MT,60896369.61,66593.42,0.06,3995.61,3995.61,paid,0,none
+2024-11-01,Chibuluma Mines,Exploration License,Cobalt,1.01,MT,35921.97,36233.65,0.08,2898.69,2500.28,partial,0,none
+2024-11-01,Chibuluma Mines,Large Scale Mining License,Gold,0.0,MT,63634765.97,52313.58,0.06,3138.82,1915.18,partial,0,none
+2024-11-01,Chibuluma Mines,Gemstone Mining License,Copper,386.69,MT,8218.69,3178082.35,0.055,174794.53,174794.53,paid,0,none
+2024-11-01,Chambishi Copper Smelter,Large Scale Mining License,Cobalt,0.74,MT,47567.54,35097.25,0.08,2807.78,2807.78,paid,0,none
+2024-11-01,Chambishi Copper Smelter,Large Scale Mining License,Copper,204.71,MT,8566.76,1753700.66,0.055,96453.54,96453.54,paid,0,none
+2024-11-01,Chambishi Copper Smelter,Large Scale Mining License,Manganese,3.33,MT,258.32,861.23,0.05,43.06,43.06,paid,0,none
+2024-11-01,Kagem Mining,Large Scale Mining License,Emerald,0.01,MT,120126.66,1559.72,0.06,93.58,93.58,paid,0,none
+2024-11-01,Gemfields Zambia,Small Scale Mining License,Copper,465.67,MT,9201.36,4284766.79,0.055,235662.17,235662.17,paid,0,none
+2024-11-01,Gemfields Zambia,Gemstone Mining License,Cobalt,0.84,MT,55000.0,46284.23,0.08,3702.74,3702.74,paid,0,none
+2024-12-01,Konkola Copper Mines,Small Scale Mining License,Cobalt,1.64,MT,45876.02,75011.8,0.08,6000.94,6000.94,paid,0,none
+2024-12-01,First Quantum Minerals,Large Scale Mining License,Gold,0.0,MT,65000000.0,0.0,0.06,0.0,1472.56,paid,1,quantity_underreport
+2024-12-01,First Quantum Minerals,Gemstone Mining License,Copper,354.04,MT,9828.18,3479542.99,0.055,191374.86,191374.86,paid,0,none
+2024-12-01,First Quantum Minerals,Large Scale Mining License,Emerald,0.02,MT,50000.0,929.8,0.06,55.79,55.79,paid,0,none
+2024-12-01,Mopani Copper Mines,Large Scale Mining License,Gold,0.0,MT,57945507.0,63697.22,0.06,3821.83,3821.83,paid,0,none
+2024-12-01,Mopani Copper Mines,Small Scale Mining License,Emerald,0.03,MT,124570.41,3278.75,0.06,196.73,196.73,paid,0,none
+2024-12-01,Mopani Copper Mines,Large Scale Mining License,Copper,169.58,MT,10000.0,1695804.32,0.055,93269.24,85356.05,partial,0,none
+2024-12-01,Kansanshi Mining,Small Scale Mining License,Emerald,0.03,MT,79070.97,2679.76,0.06,160.79,160.79,paid,0,none
+2024-12-01,Kansanshi Mining,Exploration License,Cobalt,1.18,MT,37632.24,44487.1,0.08,3558.97,3558.97,paid,0,none
+2024-12-01,Kansanshi Mining,Large Scale Mining License,Copper,567.03,MT,9001.15,5103946.19,0.055,280717.04,280717.04,paid,0,none
+2024-12-01,Barrick Lumwana,Exploration License,Copper,459.49,MT,7037.99,3233887.57,0.055,177863.82,177863.82,paid,0,none
+2024-12-01,ZCCM Investments Holdings,Small Scale Mining License,Gold,0.0,MT,65000000.0,106333.91,0.06,6380.03,6380.03,paid,0,none
+2024-12-01,ZCCM Investments Holdings,Gemstone Mining License,Manganese,4.58,MT,378.37,1734.76,0.05,86.74,86.74,paid,0,none
+2024-12-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,65000000.0,38501.48,0.06,2310.09,2310.09,paid,0,none
+2024-12-01,Chibuluma Mines,Exploration License,Cobalt,0.55,MT,55000.0,30018.51,0.08,2401.48,2401.48,paid,0,none
+2024-12-01,Chibuluma Mines,Small Scale Mining License,Manganese,2.87,MT,277.25,795.56,0.05,39.78,39.78,paid,0,none
+2024-12-01,Chambishi Copper Smelter,Small Scale Mining License,Gold,0.0,MT,65000000.0,99420.64,0.06,5965.24,5965.24,paid,0,none
+2024-12-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,456.84,MT,9084.94,4150386.3,0.055,228271.25,228271.25,paid,0,none
+2024-12-01,Chambishi Copper Smelter,Exploration License,Manganese,3.1,MT,279.6,865.51,0.05,43.28,43.28,paid,0,none
+2024-12-01,Kagem Mining,Gemstone Mining License,Manganese,3.26,MT,220.32,719.15,0.05,35.96,35.96,paid,0,none
+2024-12-01,Kagem Mining,Gemstone Mining License,Cobalt,0.88,MT,52711.27,46505.1,0.08,3720.41,3720.41,paid,0,none
+2024-12-01,Kagem Mining,Gemstone Mining License,Gold,0.0,MT,63557519.96,67061.93,0.06,4023.72,4023.72,paid,0,none
+2024-12-01,Gemfields Zambia,Gemstone Mining License,Gold,0.0,MT,65000000.0,88327.07,0.06,5299.62,5299.62,paid,0,none
+2024-12-01,Gemfields Zambia,Large Scale Mining License,Manganese,1.52,MT,278.44,423.23,0.05,21.16,21.16,paid,0,none
+2025-01-01,Konkola Copper Mines,Exploration License,Emerald,0.03,MT,85848.84,2169.57,0.06,130.17,130.17,paid,0,none
+2025-01-01,Konkola Copper Mines,Exploration License,Manganese,3.26,MT,278.3,905.92,0.05,45.3,33.25,partial,0,none
+2025-01-01,Konkola Copper Mines,Large Scale Mining License,Cobalt,0.7485107244567056,MT,50098.49,37499.25704408702,0.08,2999.9405635269613,5400.51,paid,1,quantity_underreport
+2025-01-01,First Quantum Minerals,Gemstone Mining License,Cobalt,1.13,MT,42973.82,48609.62,0.08,3888.77,3888.77,paid,0,none
+2025-01-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.01,MT,123394.53,1226.68,0.06,73.6,73.6,paid,0,none
+2025-01-01,First Quantum Minerals,Large Scale Mining License,Manganese,7.98,MT,262.32,2094.29,0.05,104.71,104.71,paid,0,none
+2025-01-01,Mopani Copper Mines,Gemstone Mining License,Copper,494.64,MT,8362.16,4136226.22,0.055,227492.44,227492.44,paid,0,none
+2025-01-01,Mopani Copper Mines,Gemstone Mining License,Cobalt,0.54,MT,30000.0,16262.42,0.08,1300.99,1300.99,paid,0,none
+2025-01-01,Mopani Copper Mines,Large Scale Mining License,Manganese,2.17,MT,307.75,669.13,0.05,33.46,33.46,paid,0,none
+2025-01-01,Kansanshi Mining,Exploration License,Manganese,7.08,MT,288.56,2042.3,0.05,102.11,90.96,partial,0,none
+2025-01-01,Kansanshi Mining,Large Scale Mining License,Copper,149.16,MT,8774.52,1308824.0,0.055,71985.32,71985.32,paid,0,none
+2025-01-01,Barrick Lumwana,Large Scale Mining License,Emerald,0.02,MT,79056.86,1836.57,0.06,110.19,110.19,paid,0,none
+2025-01-01,ZCCM Investments Holdings,Large Scale Mining License,Gold,0.0,MT,65000000.0,43166.37,0.06,2589.98,2589.98,paid,0,none
+2025-01-01,ZCCM Investments Holdings,Gemstone Mining License,Cobalt,1.78,MT,35687.33463766078,63523.45565503619,0.08,5081.876452402895,6518.23,paid,1,price_underreport
+2025-01-01,Chibuluma Mines,Small Scale Mining License,Cobalt,1.31,MT,30000.0,39300.0,0.08,3144.0,3140.53,paid,0,none
+2025-01-01,Chibuluma Mines,Small Scale Mining License,Manganese,10.57,MT,311.1,3287.37,0.05,164.37,164.37,paid,0,none
+2025-01-01,Chambishi Copper Smelter,Gemstone Mining License,Cobalt,0.7,MT,47523.09,33352.72,0.08,2668.22,2668.22,paid,0,none
+2025-01-01,Chambishi Copper Smelter,Large Scale Mining License,Copper,313.11,MT,7568.74,2369823.72,0.055,130340.3,130340.3,paid,0,none
+2025-01-01,Chambishi Copper Smelter,Small Scale Mining License,Gold,0.0,MT,63374975.05,23789.68,0.06,1427.38,1427.38,paid,0,none
+2025-01-01,Kagem Mining,Large Scale Mining License,Gold,0.0,MT,63480043.4,79836.91,0.06,4790.21,4790.21,paid,0,none
+2025-01-01,Kagem Mining,Gemstone Mining License,Manganese,4.8,MT,308.05,1479.62,0.05,73.98,73.98,paid,0,none
+2025-01-01,Gemfields Zambia,Small Scale Mining License,Emerald,0.04,MT,125011.54,4524.55,0.06,271.47,158.15,partial,0,none
+2025-01-01,Gemfields Zambia,Exploration License,Gold,0.0,MT,65000000.0,102012.32,0.06,6120.74,6120.74,paid,0,none
+2025-02-01,Konkola Copper Mines,Exploration License,Manganese,3.01,MT,282.56,849.46,0.05,42.47,42.47,paid,0,none
+2025-02-01,First Quantum Minerals,Exploration License,Cobalt,1.17,MT,31004.86,36219.07,0.08,2897.53,2897.53,paid,0,none
+2025-02-01,First Quantum Minerals,Exploration License,Copper,532.62,MT,10000.0,5326150.14,0.055,292938.26,292938.26,paid,0,none
+2025-02-01,Mopani Copper Mines,Small Scale Mining License,Cobalt,1.71,MT,55000.0,94238.07,0.08,7539.05,7539.05,paid,0,none
+2025-02-01,Mopani Copper Mines,Small Scale Mining License,Emerald,0.01,MT,105970.41,1325.61,0.06,79.54,79.54,paid,0,none
+2025-02-01,Kansanshi Mining,Small Scale Mining License,Emerald,0.03,MT,150000.0,4480.59,0.06,268.84,268.84,paid,0,none
+2025-02-01,Kansanshi Mining,Gemstone Mining License,Cobalt,0.34,MT,55000.0,18711.79,0.08,1496.94,1496.94,paid,0,none
+2025-02-01,Kansanshi Mining,Large Scale Mining License,Copper,148.94,MT,7130.08,1061962.24,0.055,58407.92,58407.92,paid,0,none
+2025-02-01,Barrick Lumwana,Large Scale Mining License,Emerald,0.03,MT,112133.35,2997.11,0.06,179.83,179.83,paid,0,none
+2025-02-01,Barrick Lumwana,Large Scale Mining License,Cobalt,1.13,MT,55000.0,62062.63,0.08,4965.01,4965.01,paid,0,none
+2025-02-01,Barrick Lumwana,Exploration License,Copper,377.4,MT,10000.0,3774000.0,0.055,207570.0,144537.19,partial,0,none
+2025-02-01,ZCCM Investments Holdings,Large Scale Mining License,Manganese,7.75,MT,367.62,2847.24,0.05,142.36,142.36,paid,0,none
+2025-02-01,ZCCM Investments Holdings,Exploration License,Emerald,0.01,MT,105763.8,923.28,0.06,55.4,55.4,paid,0,none
+2025-02-01,ZCCM Investments Holdings,Large Scale Mining License,Cobalt,0.5,MT,55000.0,27729.41,0.08,2218.35,2218.35,paid,0,none
+2025-02-01,Chibuluma Mines,Small Scale Mining License,Manganese,6.878553989785113,MT,298.3189748240249,2052.003174504401,0.05,102.60015872522007,173.18,paid,1,combined_underreport
+2025-02-01,Chambishi Copper Smelter,Exploration License,Cobalt,0.86,MT,50117.29,43258.08,0.08,3460.65,3460.65,paid,0,none
+2025-02-01,Chambishi Copper Smelter,Large Scale Mining License,Copper,579.53,MT,10000.0,5795314.26,0.055,318742.28,318742.28,paid,0,none
+2025-02-01,Kagem Mining,Exploration License,Manganese,6.02,MT,367.77,2214.29,0.05,110.71,110.71,paid,0,none
+2025-02-01,Gemfields Zambia,Small Scale Mining License,Gold,0.0,MT,65000000.0,91903.0,0.06,5514.18,5514.18,paid,0,none
+2025-02-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.01,MT,69358.1,486.54,0.06,29.19,29.19,paid,0,none
+2025-02-01,Gemfields Zambia,Large Scale Mining License,Cobalt,0.9,MT,55000.0,49317.57,0.08,3945.41,3945.41,paid,0,none
+2025-03-01,Konkola Copper Mines,Exploration License,Copper,178.77,MT,9514.16,1700811.85,0.055,93544.65,93544.65,paid,0,none
+2025-03-01,Konkola Copper Mines,Exploration License,Emerald,0.02,MT,120380.29,2198.15,0.06,131.89,131.89,paid,0,none
+2025-03-01,Konkola Copper Mines,Large Scale Mining License,Cobalt,0.36,MT,55000.0,19862.91,0.08,1589.03,1589.03,paid,0,none
+2025-03-01,First Quantum Minerals,Small Scale Mining License,Emerald,0.01,MT,150000.0,1500.0,0.06,90.0,115.84,paid,0,none
+2025-03-01,Mopani Copper Mines,Gemstone Mining License,Copper,391.57,MT,10000.0,3915708.79,0.055,215363.98,215363.98,paid,0,none
+2025-03-01,Kansanshi Mining,Small Scale Mining License,Gold,0.0,MT,64239044.9,57415.32,0.06,3444.92,3444.92,paid,0,none
+2025-03-01,Barrick Lumwana,Small Scale Mining License,Copper,164.95,MT,10000.0,1649487.87,0.055,90721.83,90721.83,paid,0,none
+2025-03-01,ZCCM Investments Holdings,Exploration License,Gold,0.0,MT,63245665.84,23021.79,0.06,1381.31,775.65,partial,0,none
+2025-03-01,Chibuluma Mines,Small Scale Mining License,Manganese,2.8,MT,330.36,925.76,0.05,46.29,46.29,paid,0,none
+2025-03-01,Chambishi Copper Smelter,Exploration License,Manganese,5.69,MT,380.04,2163.06,0.05,108.15,108.15,paid,0,none
+2025-03-01,Chambishi Copper Smelter,Small Scale Mining License,Emerald,0.04,MT,102128.36,3662.56,0.06,219.75,168.83,partial,0,none
+2025-03-01,Chambishi Copper Smelter,Large Scale Mining License,Cobalt,2.27,MT,49655.26,112475.66,0.08,8998.05,5100.39,partial,0,none
+2025-03-01,Kagem Mining,Large Scale Mining License,Copper,252.12,MT,8363.92,2108672.89,0.055,115977.01,115977.01,paid,0,none
+2025-03-01,Gemfields Zambia,Large Scale Mining License,Gold,0.0,MT,65000000.0,106607.31,0.06,6396.44,6396.44,paid,0,none
+2025-03-01,Gemfields Zambia,Exploration License,Emerald,0.02,MT,68066.43,1464.75,0.06,87.88,87.88,paid,0,none
+2025-04-01,Konkola Copper Mines,Exploration License,Manganese,7.24,MT,340.94,2467.89,0.05,123.39,123.39,paid,0,none
+2025-04-01,First Quantum Minerals,Small Scale Mining License,Copper,450.3,MT,6320.691931156414,2846207.5765997334,0.055,156541.41671298534,142451.01,partial,1,price_underreport
+2025-04-01,First Quantum Minerals,Large Scale Mining License,Manganese,7.81,MT,297.7,2324.74,0.05,116.24,116.24,paid,0,none
+2025-04-01,First Quantum Minerals,Exploration License,Emerald,0.03,MT,123061.19,3299.44,0.06,197.97,197.97,paid,0,none
+2025-04-01,Mopani Copper Mines,Large Scale Mining License,Gold,0.0,MT,64774674.14,55546.36,0.06,3332.78,3332.78,paid,0,none
+2025-04-01,Mopani Copper Mines,Large Scale Mining License,Cobalt,0.86,MT,42265.94,36400.22,0.08,2912.02,2912.02,paid,0,none
+2025-04-01,Mopani Copper Mines,Exploration License,Copper,255.25,MT,8445.67,2155770.4,0.055,118567.37,118567.37,paid,0,none
+2025-04-01,Kansanshi Mining,Gemstone Mining License,Manganese,3.09,MT,307.29,948.95,0.05,47.45,47.45,paid,0,none
+2025-04-01,Kansanshi Mining,Gemstone Mining License,Copper,432.44,MT,9823.62,4248165.35,0.055,233649.09,233649.09,paid,0,none
+2025-04-01,Barrick Lumwana,Gemstone Mining License,Cobalt,1.05,MT,55000.0,57727.62,0.08,4618.21,4618.21,paid,0,none
+2025-04-01,Barrick Lumwana,Gemstone Mining License,Emerald,0.03,MT,150000.0,4388.22,0.06,263.29,263.29,paid,0,none
+2025-04-01,Barrick Lumwana,Large Scale Mining License,Gold,0.0,MT,65000000.0,50331.51,0.06,3019.89,3019.89,paid,0,none
+2025-04-01,ZCCM Investments Holdings,Exploration License,Emerald,0.01,MT,85423.88,1132.33,0.06,67.94,67.94,paid,0,none
+2025-04-01,Chibuluma Mines,Small Scale Mining License,Emerald,0.01,MT,119471.93,1694.38,0.06,101.66,101.66,paid,0,none
+2025-04-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,64930155.79,66465.81,0.06,3987.95,3987.95,paid,0,none
+2025-04-01,Chambishi Copper Smelter,Large Scale Mining License,Gold,0.0,MT,55000000.0,56447.93,0.06,3386.88,3386.88,paid,0,none
+2025-04-01,Chambishi Copper Smelter,Exploration License,Copper,254.52,MT,9911.51,2522636.24,0.055,138744.99,138744.99,paid,0,none
+2025-04-01,Chambishi Copper Smelter,Exploration License,Cobalt,1.22,MT,52051.76,63271.83,0.08,5061.75,5061.75,paid,0,none
+2025-04-01,Kagem Mining,Small Scale Mining License,Emerald,0.02,MT,94694.4,2044.81,0.06,122.69,64.86,partial,0,none
+2025-04-01,Kagem Mining,Small Scale Mining License,Copper,125.2,MT,10000.0,1252024.81,0.055,68861.36,44517.25,partial,0,none
+2025-04-01,Kagem Mining,Large Scale Mining License,Manganese,6.61,MT,278.21,1840.36,0.05,92.02,92.02,paid,0,none
+2025-04-01,Gemfields Zambia,Small Scale Mining License,Cobalt,0.69,MT,55000.0,38048.22,0.08,3043.86,1827.31,partial,0,none
+2025-05-01,Konkola Copper Mines,Exploration License,Emerald,0.01,MT,118664.29,1186.6429,0.06,71.198574,46.51,paid,0,none
+2025-05-01,First Quantum Minerals,Large Scale Mining License,Emerald,0.03,MT,150000.0,3939.28,0.06,236.36,236.36,paid,0,none
+2025-05-01,First Quantum Minerals,Small Scale Mining License,Cobalt,1.4,MT,51540.22,72090.3,0.08,5767.22,5767.22,paid,0,none
+2025-05-01,First Quantum Minerals,Gemstone Mining License,Manganese,6.96,MT,354.22,2466.1,0.05,123.31,123.31,paid,0,none
+2025-05-01,Mopani Copper Mines,Gemstone Mining License,Emerald,0.02,MT,122379.03,2669.09,0.06,160.15,160.15,paid,0,none
+2025-05-01,Mopani Copper Mines,Small Scale Mining License,Cobalt,1.9,MT,55000.0,104667.19,0.08,8373.38,8373.38,paid,0,none
+2025-05-01,Mopani Copper Mines,Exploration License,Manganese,4.75,MT,292.0,1387.81,0.05,69.39,69.39,paid,0,none
+2025-05-01,Kansanshi Mining,Small Scale Mining License,Manganese,3.5,MT,400.0,1400.76,0.05,70.04,70.04,paid,0,none
+2025-05-01,Barrick Lumwana,Small Scale Mining License,Gold,0.0,MT,65000000.0,54657.88,0.06,3279.47,3279.47,paid,0,none
+2025-05-01,Barrick Lumwana,Gemstone Mining License,Manganese,7.28,MT,299.34,2179.43,0.05,108.97,108.97,paid,0,none
+2025-05-01,Barrick Lumwana,Exploration License,Emerald,0.01,MT,123541.52,1463.37,0.06,87.8,87.8,paid,0,none
+2025-05-01,ZCCM Investments Holdings,Large Scale Mining License,Emerald,0.03,MT,132371.01,3612.27,0.06,216.74,216.74,paid,0,none
+2025-05-01,ZCCM Investments Holdings,Small Scale Mining License,Manganese,9.47,MT,388.22,3675.32,0.05,183.77,136.15,partial,0,none
+2025-05-01,ZCCM Investments Holdings,Exploration License,Cobalt,0.54,MT,55000.0,29506.3,0.08,2360.5,2360.5,paid,0,none
+2025-05-01,Chibuluma Mines,Exploration License,Cobalt,1.1,MT,50764.77,55949.24,0.08,4475.94,4475.94,paid,0,none
+2025-05-01,Chibuluma Mines,Exploration License,Emerald,0.01,MT,102228.63,917.95,0.06,55.08,55.08,paid,0,none
+2025-05-01,Chambishi Copper Smelter,Gemstone Mining License,Manganese,3.33,MT,400.0,1331.92,0.05,66.6,66.6,paid,0,none
+2025-05-01,Chambishi Copper Smelter,Large Scale Mining License,Copper,587.95,MT,10000.0,5879480.83,0.055,323371.45,323371.45,paid,0,none
+2025-05-01,Kagem Mining,Exploration License,Manganese,5.01,MT,376.07,1885.49,0.05,94.27,94.27,paid,0,none
+2025-05-01,Gemfields Zambia,Small Scale Mining License,Cobalt,0.61,MT,37331.37,22806.19,0.08,1824.5,1824.5,paid,0,none
+2025-06-01,Konkola Copper Mines,Exploration License,Copper,308.12,MT,10000.0,3081220.4,0.055,169467.12,169467.12,paid,0,none
+2025-06-01,First Quantum Minerals,Large Scale Mining License,Emerald,0.01,MT,91643.05374284797,916.4305374284797,0.06,54.985832245708785,58.08,partial,1,price_underreport
+2025-06-01,First Quantum Minerals,Small Scale Mining License,Cobalt,1.67,MT,55000.0,91705.56,0.08,7336.44,6705.89,partial,0,none
+2025-06-01,Mopani Copper Mines,Small Scale Mining License,Gold,0.0,MT,58183466.71,126615.32,0.06,7596.92,7596.92,paid,0,none
+2025-06-01,Kansanshi Mining,Exploration License,Copper,468.41,MT,10000.0,4684146.41,0.055,257628.05,257628.05,paid,0,none
+2025-06-01,Kansanshi Mining,Large Scale Mining License,Manganese,5.38,MT,383.41,2062.94,0.05,103.15,103.15,paid,0,none
+2025-06-01,Kansanshi Mining,Gemstone Mining License,Gold,0.0,MT,65000000.0,34815.09,0.06,2088.91,2088.91,paid,0,none
+2025-06-01,Barrick Lumwana,Small Scale Mining License,Gold,0.0,MT,65000000.0,61490.19,0.06,3689.41,3689.41,paid,0,none
+2025-06-01,Barrick Lumwana,Exploration License,Emerald,0.01,MT,98102.86,680.14,0.06,40.81,40.81,paid,0,none
+2025-06-01,Barrick Lumwana,Large Scale Mining License,Copper,209.36,MT,9757.63,2042857.45,0.055,112357.16,112357.16,paid,0,none
+2025-06-01,ZCCM Investments Holdings,Exploration License,Cobalt,0.85,MT,39504.7,33653.9,0.08,2692.31,1786.62,partial,0,none
+2025-06-01,ZCCM Investments Holdings,Small Scale Mining License,Gold,0.0,MT,65000000.0,93838.78,0.06,5630.33,5630.33,paid,0,none
+2025-06-01,Chibuluma Mines,Exploration License,Copper,193.72,MT,8673.34,1680231.3,0.055,92412.72,92412.72,paid,0,none
+2025-06-01,Chibuluma Mines,Gemstone Mining License,Gold,0.0,MT,65000000.0,70025.58,0.06,4201.53,4201.53,paid,0,none
+2025-06-01,Chambishi Copper Smelter,Large Scale Mining License,Emerald,0.02,MT,148013.14,3698.92,0.06,221.94,221.94,paid,0,none
+2025-06-01,Kagem Mining,Exploration License,Copper,321.86,MT,10000.0,3218577.26,0.055,177021.75,177021.75,paid,0,none
+2025-06-01,Kagem Mining,Large Scale Mining License,Gold,0.0,MT,62883860.15,50373.83,0.06,3022.43,3022.43,paid,0,none
+2025-06-01,Kagem Mining,Large Scale Mining License,Emerald,0.03,MT,72686.95,2371.65,0.06,142.3,142.3,paid,0,none
+2025-06-01,Gemfields Zambia,Small Scale Mining License,Gold,0.0,MT,64938623.67,100925.03,0.06,6055.5,6055.5,paid,0,none
+2025-06-01,Gemfields Zambia,Small Scale Mining License,Copper,471.29,MT,7561.44,3563606.2,0.055,195998.34,195998.34,paid,0,none
+2025-06-01,Gemfields Zambia,Exploration License,Manganese,10.88,MT,348.25,3788.28,0.05,189.41,189.41,paid,0,none
+2025-07-01,Konkola Copper Mines,Large Scale Mining License,Gold,0.0,MT,65000000.0,71025.27,0.06,4261.52,4261.52,paid,0,none
+2025-07-01,Konkola Copper Mines,Large Scale Mining License,Cobalt,1.81,MT,55000.0,99374.02,0.08,7949.92,7949.92,paid,0,none
+2025-07-01,First Quantum Minerals,Exploration License,Emerald,0.0226204979135706,MT,83714.43,1893.6620891507519,0.06,113.61972534904511,144.57,paid,1,quantity_underreport
+2025-07-01,First Quantum Minerals,Large Scale Mining License,Gold,0.0,MT,65000000.0,73530.13,0.06,4411.81,4411.81,paid,0,none
+2025-07-01,First Quantum Minerals,Large Scale Mining License,Cobalt,1.13,MT,49803.42,56465.86,0.08,4517.27,4517.27,paid,0,none
+2025-07-01,Mopani Copper Mines,Small Scale Mining License,Copper,484.72940981773195,MT,7634.446182215068,3700640.5921903467,0.055,203535.23257046906,328382.14,paid,1,combined_underreport
+2025-07-01,Kansanshi Mining,Small Scale Mining License,Cobalt,1.85,MT,46542.77,86161.79,0.08,6892.94,6892.94,paid,0,none
+2025-07-01,Kansanshi Mining,Small Scale Mining License,Emerald,0.02,MT,118551.83,2522.35,0.06,151.34,128.14,partial,0,none
+2025-07-01,Barrick Lumwana,Gemstone Mining License,Gold,0.0,MT,59424492.8,86155.2,0.06,5169.31,5169.31,paid,0,none
+2025-07-01,ZCCM Investments Holdings,Small Scale Mining License,Copper,375.26,MT,8271.65,3103987.89,0.055,170719.33,170719.33,paid,0,none
+2025-07-01,Chibuluma Mines,Large Scale Mining License,Emerald,0.02,MT,130669.93,2886.63,0.06,173.2,173.2,paid,0,none
+2025-07-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,55000000.0,28449.99,0.06,1707.0,1158.63,partial,0,none
+2025-07-01,Chibuluma Mines,Exploration License,Cobalt,0.97,MT,43655.43,42523.25,0.08,3401.86,3401.86,paid,0,none
+2025-07-01,Chambishi Copper Smelter,Large Scale Mining License,Gold,0.0,MT,62226989.33,36785.06,0.06,2207.1,2207.1,paid,0,none
+2025-07-01,Chambishi Copper Smelter,Small Scale Mining License,Emerald,0.03,MT,137886.07,4537.07,0.06,272.22,272.22,paid,0,none
+2025-07-01,Chambishi Copper Smelter,Small Scale Mining License,Cobalt,0.461791064635077,MT,47277.12,21832.151577680295,0.08,1746.5721262144236,2797.86,paid,1,quantity_underreport
+2025-07-01,Kagem Mining,Gemstone Mining License,Cobalt,1.47,MT,39381.61,57847.04,0.08,4627.76,4627.76,paid,0,none
+2025-07-01,Gemfields Zambia,Large Scale Mining License,Cobalt,1.74,MT,55000.0,95626.6,0.08,7650.13,7650.13,paid,0,none
+2025-07-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.01,MT,109413.73,1211.3,0.06,72.68,72.68,paid,0,none
+2025-07-01,Gemfields Zambia,Exploration License,Gold,0.0,MT,65000000.0,64189.17,0.06,3851.35,3851.35,paid,0,none
+2025-08-01,Konkola Copper Mines,Small Scale Mining License,Copper,316.91,MT,9567.42,3032016.58,0.055,166760.91,166760.91,paid,0,none
+2025-08-01,First Quantum Minerals,Large Scale Mining License,Manganese,9.68,MT,245.86,2379.21,0.05,118.96,118.96,paid,0,none
+2025-08-01,First Quantum Minerals,Gemstone Mining License,Emerald,0.03,MT,150000.0,4988.41,0.06,299.3,299.3,paid,0,none
+2025-08-01,First Quantum Minerals,Large Scale Mining License,Copper,652.34,MT,8565.26,5587456.93,0.055,307310.13,307310.13,paid,0,none
+2025-08-01,Mopani Copper Mines,Large Scale Mining License,Copper,363.41,MT,9191.73,3340393.8,0.055,183721.66,183721.66,paid,0,none
+2025-08-01,Mopani Copper Mines,Gemstone Mining License,Gold,0.0,MT,65000000.0,69404.04,0.06,4164.24,4164.24,paid,0,none
+2025-08-01,Kansanshi Mining,Small Scale Mining License,Manganese,5.75,MT,271.8,1562.41,0.05,78.12,78.12,paid,0,none
+2025-08-01,Kansanshi Mining,Large Scale Mining License,Emerald,0.01,MT,150000.0,1437.83,0.06,86.27,86.27,paid,0,none
+2025-08-01,Barrick Lumwana,Exploration License,Gold,0.0,MT,65000000.0,45278.34,0.06,2716.7,2716.7,paid,0,none
+2025-08-01,ZCCM Investments Holdings,Small Scale Mining License,Gold,0.0,MT,55000000.0,44996.03,0.06,2699.76,2699.76,paid,0,none
+2025-08-01,ZCCM Investments Holdings,Large Scale Mining License,Copper,452.08,MT,8961.68,4051421.58,0.055,222828.19,222828.19,paid,0,none
+2025-08-01,ZCCM Investments Holdings,Small Scale Mining License,Emerald,0.02,MT,92736.58,1729.84,0.06,103.79,103.79,paid,0,none
+2025-08-01,Chibuluma Mines,Exploration License,Manganese,3.91,MT,257.55,1005.78,0.05,50.29,50.29,paid,0,none
+2025-08-01,Chambishi Copper Smelter,Exploration License,Cobalt,0.72,MT,34072.93,24420.93,0.08,1953.67,1953.67,paid,0,none
+2025-08-01,Kagem Mining,Small Scale Mining License,Cobalt,1.93,MT,55000.0,105999.75,0.08,8479.98,8479.98,paid,0,none
+2025-08-01,Kagem Mining,Gemstone Mining License,Emerald,0.03,MT,150000.0,4825.12,0.06,289.51,289.51,paid,0,none
+2025-08-01,Kagem Mining,Small Scale Mining License,Gold,0.0,MT,65000000.0,33659.31,0.06,2019.56,2019.56,paid,0,none
+2025-08-01,Gemfields Zambia,Exploration License,Manganese,5.4,MT,214.59,1157.9,0.05,57.9,57.9,paid,0,none
+2025-08-01,Gemfields Zambia,Large Scale Mining License,Copper,308.62,MT,9208.84,2842002.97,0.055,156310.16,156310.16,paid,0,none
+2025-09-01,Konkola Copper Mines,Large Scale Mining License,Manganese,4.82,MT,271.04,1306.51,0.05,65.33,65.33,paid,0,none
+2025-09-01,Konkola Copper Mines,Gemstone Mining License,Gold,0.0,MT,61555648.58,32327.42,0.06,1939.65,1939.65,paid,0,none
+2025-09-01,First Quantum Minerals,Large Scale Mining License,Copper,189.86,MT,8821.44,1674836.86,0.055,92116.03,92116.03,paid,0,none
+2025-09-01,First Quantum Minerals,Gemstone Mining License,Manganese,7.43,MT,284.33,2113.65,0.05,105.68,105.68,paid,0,none
+2025-09-01,Mopani Copper Mines,Large Scale Mining License,Emerald,0.04,MT,76967.64,2820.3,0.06,169.22,169.22,paid,0,none
+2025-09-01,Kansanshi Mining,Gemstone Mining License,Manganese,8.83,MT,239.67,2116.51,0.05,105.83,105.83,paid,0,none
+2025-09-01,Kansanshi Mining,Large Scale Mining License,Copper,459.67,MT,9500.14,4366890.99,0.055,240179.0,152128.98,partial,0,none
+2025-09-01,Kansanshi Mining,Gemstone Mining License,Gold,0.0,MT,59216773.81,82288.69,0.06,4937.32,4937.32,paid,0,none
+2025-09-01,Barrick Lumwana,Small Scale Mining License,Emerald,0.01,MT,99361.87,1377.67,0.06,82.66,56.88,partial,0,none
+2025-09-01,Barrick Lumwana,Exploration License,Cobalt,1.82,MT,53621.88,97484.01,0.08,7798.72,7798.72,paid,0,none
+2025-09-01,Barrick Lumwana,Small Scale Mining License,Copper,276.28,MT,7000.0,1933962.6,0.055,106367.94,106367.94,paid,0,none
+2025-09-01,ZCCM Investments Holdings,Exploration License,Copper,499.39,MT,9255.64,4622210.6,0.055,254221.58,254221.58,paid,0,none
+2025-09-01,Chibuluma Mines,Small Scale Mining License,Cobalt,2.18,MT,43245.26,94272.46,0.08,7541.8,7541.8,paid,0,none
+2025-09-01,Chambishi Copper Smelter,Large Scale Mining License,Manganese,4.33,MT,218.48,946.71,0.05,47.34,47.34,paid,0,none
+2025-09-01,Chambishi Copper Smelter,Exploration License,Emerald,0.03,MT,150000.0,4621.09,0.06,277.27,277.27,paid,0,none
+2025-09-01,Kagem Mining,Large Scale Mining License,Gold,0.0,MT,65000000.0,82969.96,0.06,4978.2,4978.2,paid,0,none
+2025-09-01,Kagem Mining,Gemstone Mining License,Copper,487.47,MT,9328.6,4547457.66,0.055,250110.17,250110.17,paid,0,none
+2025-09-01,Kagem Mining,Large Scale Mining License,Cobalt,1.43,MT,55000.0,78473.36,0.08,6277.87,6277.87,paid,0,none
+2025-09-01,Gemfields Zambia,Large Scale Mining License,Emerald,0.02,MT,84932.54,1692.2,0.06,101.53,101.53,paid,0,none
+2025-10-01,Konkola Copper Mines,Exploration License,Gold,0.0,MT,65000000.0,0.0,0.06,0.0,5656.09,paid,0,none
+2025-10-01,First Quantum Minerals,Large Scale Mining License,Manganese,3.54,MT,294.7,1042.14,0.05,52.11,52.11,paid,0,none
+2025-10-01,First Quantum Minerals,Exploration License,Copper,186.75,MT,7531.86,1406565.05,0.055,77361.08,77361.08,paid,0,none
+2025-10-01,First Quantum Minerals,Exploration License,Emerald,0.02,MT,112707.71,2463.24,0.06,147.79,147.79,paid,0,none
+2025-10-01,Mopani Copper Mines,Gemstone Mining License,Copper,664.1,MT,8403.73,5580941.94,0.055,306951.81,306951.81,paid,0,none
+2025-10-01,Mopani Copper Mines,Small Scale Mining License,Cobalt,1.97,MT,30000.0,59102.93,0.08,4728.23,4728.23,paid,0,none
+2025-10-01,Kansanshi Mining,Gemstone Mining License,Cobalt,1.24,MT,43026.45,53312.96,0.08,4265.04,4265.04,paid,0,none
+2025-10-01,Kansanshi Mining,Small Scale Mining License,Copper,113.68,MT,9918.09,1127463.0,0.055,62010.46,62010.46,paid,0,none
+2025-10-01,Kansanshi Mining,Gemstone Mining License,Manganese,5.47,MT,278.63,1522.7,0.05,76.14,76.14,paid,0,none
+2025-10-01,Barrick Lumwana,Large Scale Mining License,Cobalt,0.52,MT,37044.6,19309.9,0.08,1544.79,1544.79,paid,0,none
+2025-10-01,Barrick Lumwana,Gemstone Mining License,Manganese,7.22,MT,253.37,1830.35,0.05,91.52,48.2,partial,0,none
+2025-10-01,Barrick Lumwana,Small Scale Mining License,Copper,307.38,MT,7911.05,2431708.19,0.055,133743.95,133743.95,paid,0,none
+2025-10-01,ZCCM Investments Holdings,Large Scale Mining License,Gold,0.0,MT,65000000.0,52147.19,0.06,3128.83,3128.83,paid,0,none
+2025-10-01,ZCCM Investments Holdings,Exploration License,Cobalt,2.27,MT,55000.0,125108.73,0.08,10008.7,6235.4,partial,0,none
+2025-10-01,Chibuluma Mines,Exploration License,Cobalt,2.14,MT,30000.0,64128.71,0.08,5130.3,5130.3,paid,0,none
+2025-10-01,Chibuluma Mines,Small Scale Mining License,Manganese,1.81,MT,305.75,552.87,0.05,27.64,27.64,paid,0,none
+2025-10-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,65000000.0,33824.56,0.06,2029.47,2029.47,paid,0,none
+2025-10-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,261.59,MT,8536.07,2232933.78,0.055,122811.36,122811.36,paid,0,none
+2025-10-01,Kagem Mining,Small Scale Mining License,Cobalt,0.47,MT,55000.0,25773.11,0.08,2061.85,2061.85,paid,0,none
+2025-10-01,Gemfields Zambia,Exploration License,Gold,0.0,MT,65000000.0,68453.07,0.06,4107.18,4107.18,paid,0,none
+2025-11-01,Konkola Copper Mines,Exploration License,Gold,0.0,MT,62182817.61,83128.84,0.06,4987.73,4987.73,paid,0,none
+2025-11-01,Konkola Copper Mines,Gemstone Mining License,Manganese,4.52,MT,286.16,1293.36,0.05,64.67,64.67,paid,0,none
+2025-11-01,First Quantum Minerals,Large Scale Mining License,Copper,174.44,MT,8679.55,1514066.58,0.055,83273.66,83273.66,paid,0,none
+2025-11-01,Mopani Copper Mines,Small Scale Mining License,Copper,563.21,MT,8989.65,5063083.94,0.055,278469.62,278469.62,paid,0,none
+2025-11-01,Kansanshi Mining,Exploration License,Gold,0.0,MT,60467103.72,29333.44,0.06,1760.01,1760.01,paid,0,none
+2025-11-01,Kansanshi Mining,Small Scale Mining License,Manganese,6.12,MT,371.85,2277.44,0.05,113.87,113.87,paid,0,none
+2025-11-01,Barrick Lumwana,Exploration License,Copper,381.28,MT,7900.33,3012257.0,0.055,165674.13,165674.13,paid,0,none
+2025-11-01,ZCCM Investments Holdings,Exploration License,Emerald,0.01,MT,116465.98,1018.25,0.06,61.09,61.09,paid,0,none
+2025-11-01,ZCCM Investments Holdings,Exploration License,Cobalt,0.54,MT,53676.24,28775.09,0.08,2302.01,2302.01,paid,0,none
+2025-11-01,Chibuluma Mines,Exploration License,Cobalt,1.3,MT,30000.0,38909.69,0.08,3112.78,3112.78,paid,0,none
+2025-11-01,Chibuluma Mines,Large Scale Mining License,Copper,563.81,MT,10000.0,5638136.29,0.055,310097.5,310097.5,paid,0,none
+2025-11-01,Chibuluma Mines,Small Scale Mining License,Gold,0.0,MT,55000000.0,67817.98,0.06,4069.08,4069.08,paid,0,none
+2025-11-01,Chambishi Copper Smelter,Exploration License,Cobalt,0.94,MT,53406.87,50364.87,0.08,4029.19,2810.94,partial,0,none
+2025-11-01,Chambishi Copper Smelter,Small Scale Mining License,Emerald,0.02,MT,134588.36,2603.04,0.06,156.18,156.18,paid,0,none
+2025-11-01,Chambishi Copper Smelter,Gemstone Mining License,Copper,160.42,MT,10000.0,1604171.05,0.055,88229.41,88229.41,paid,0,none
+2025-11-01,Kagem Mining,Small Scale Mining License,Copper,181.69,MT,9103.68,1654019.96,0.055,90971.1,90971.1,paid,0,none
+2025-11-01,Gemfields Zambia,Small Scale Mining License,Copper,326.12,MT,10000.0,3261213.01,0.055,179366.72,179366.72,paid,0,none
+2025-11-01,Gemfields Zambia,Small Scale Mining License,Cobalt,1.22,MT,36199.54,44163.4388,0.08,3533.0751040000005,3534.29,paid,0,none

@@ -1,0 +1,77 @@
+{
+  "training_date": "2025-11-12T14:08:01.928158",
+  "dataset_size": "mega (63,911 records)",
+  "revenue_prediction": {
+    "models": [
+      {
+        "model": "XGBoost",
+        "type": "Revenue Prediction",
+        "train_r2": 0.9999762343979216,
+        "test_r2": 0.9996108305430186,
+        "accuracy_pct": 99.96108305430185,
+        "mae": 6340.205396371028,
+        "rmse": 24972.63825041334,
+        "file": "/media/typo/Jays_datasets/models/xgboost_revenue_mega.pkl"
+      },
+      {
+        "model": "Random Forest",
+        "type": "Revenue Prediction",
+        "train_r2": 0.9999995738187254,
+        "test_r2": 0.9999859067480584,
+        "accuracy_pct": 99.99859067480584,
+        "mae": 185.76951290742895,
+        "rmse": 4752.26510532769,
+        "file": "/media/typo/Jays_datasets/models/random_forest_revenue_mega.pkl"
+      },
+      {
+        "model": "Gradient Boosting",
+        "type": "Revenue Prediction",
+        "train_r2": 0.9999998290707025,
+        "test_r2": 0.9999927117991919,
+        "accuracy_pct": 99.99927117991919,
+        "mae": 523.0215878668615,
+        "rmse": 3417.473982338202,
+        "file": "/media/typo/Jays_datasets/models/gradient_boosting_revenue_mega.pkl"
+      }
+    ],
+    "best_model": "Gradient Boosting"
+  },
+  "fraud_detection": {
+    "models": [
+      {
+        "model": "XGBoost",
+        "type": "Fraud Detection",
+        "accuracy": 0.9996640631561267,
+        "accuracy_pct": 99.96640631561266,
+        "precision": 0.9914712153518124,
+        "recall": 1.0,
+        "f1_score": 0.9957173447537473,
+        "auc_roc": 0.9999500049807069,
+        "file": "/media/typo/Jays_datasets/models/xgboost_fraud_mega.pkl"
+      },
+      {
+        "model": "Random Forest",
+        "type": "Fraud Detection",
+        "accuracy": 0.9999160157890317,
+        "accuracy_pct": 99.99160157890317,
+        "precision": 0.9978540772532188,
+        "recall": 1.0,
+        "f1_score": 0.9989258861439313,
+        "auc_roc": 0.9999548917119159,
+        "file": "/media/typo/Jays_datasets/models/random_forest_fraud_mega.pkl"
+      },
+      {
+        "model": "Gradient Boosting",
+        "type": "Fraud Detection",
+        "accuracy": 0.9999160157890317,
+        "accuracy_pct": 99.99160157890317,
+        "precision": 0.9978540772532188,
+        "recall": 1.0,
+        "f1_score": 0.9989258861439313,
+        "auc_roc": 0.9999563013459186,
+        "file": "/media/typo/Jays_datasets/models/gradient_boosting_fraud_mega.pkl"
+      }
+    ],
+    "best_model": "Random Forest"
+  }
+}

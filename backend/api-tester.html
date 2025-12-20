@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZMIS API Tester</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .token-info {
+            margin-top: 15px;
+            padding: 15px;
+            background: #f0f4ff;
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        .token-info button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-left: 10px;
+        }
+
+        .token-info button:hover {
+            background: #5568d3;
+        }
+
+        .token-status {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .status.online {
+            background: #4caf50;
+            color: white;
+        }
+
+        .status.offline {
+            background: #f44336;
+            color: white;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .tab {
+            padding: 12px 25px;
+            background: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .tab:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+
+        .tab.active {
+            background: #667eea;
+            color: white;
+        }
+
+        .content {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .endpoint {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid #667eea;
+        }
+
+        .endpoint h3 {
+            color: #333;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .method {
+            padding: 4px 12px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .method.get { background: #61affe; color: white; }
+        .method.post { background: #49cc90; color: white; }
+        .method.put { background: #fca130; color: white; }
+        .method.delete { background: #f93e3e; color: white; }
+
+        .endpoint-url {
+            font-family: 'Courier New', monospace;
+            color: #666;
+            margin-bottom: 15px;
+            word-break: break-all;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+            font-weight: 500;
+        }
+
+        .input-group input,
+        .input-group textarea,
+        .input-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+            font-family: 'Courier New', monospace;
+        }
+
+        .password-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .password-wrapper input {
+            flex: 1;
+            padding-right: 45px;
+        }
+
+        .password-toggle {
+            position: absolute;
+            right: 10px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 20px;
+            padding: 5px;
+            color: #666;
+            transition: color 0.3s;
+        }
+
+        .password-toggle:hover {
+            color: #667eea;
+        }
+
+        .input-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin-right: 10px;
+        }
+
+        .btn-primary {
+            background: #667eea;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+        }
+
+        .response {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            white-space: pre-wrap;
+            word-break: break-all;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .response.success {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+        }
+
+        .response.error {
+            background: #f8d7da;
+            border: 1px solid #f5c6cb;
+            color: #721c24;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .auth-note {
+            background: #fff3cd;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            border-left: 4px solid #ffc107;
+            font-size: 14px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>⛏️ ZMIS API Tester</h1>
+            <p>Zambia Mining Intelligence System - Test all backend endpoints in your browser</p>
+            <div class="status" id="status">Checking...</div>
+            <div class="token-info">
+                <span class="token-status" id="token-status">🔑 Token: Not loaded</span>
+                <button onclick="clearToken()">🗑️ Clear Token</button>
+                <button onclick="showToken()">👁️ Show Token</button>
+                <button onclick="location.reload()">🔄 Refresh Page</button>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('health')">🏥 Health Check</button>
+            <button class="tab" onclick="showTab('auth')">🔐 Authentication</button>
+            <button class="tab" onclick="showTab('companies')">🏢 Mining Companies</button>
+            <button class="tab" onclick="showTab('reports')">📊 Production Reports</button>
+            <button class="tab" onclick="showTab('ml')">🤖 Machine Learning</button>
+        </div>
+
+        <div class="content">
+            <!-- Health Check Tab -->
+            <div id="health-tab" class="tab-content">
+                <h2>🏥 Health Check Endpoint</h2>
+
+                <div class="endpoint">
+                    <h3><span class="method get">GET</span> Health Check</h3>
+                    <div class="endpoint-url">/health</div>
+                    <p>Check if backend is running and database is connected</p>
+                    <button class="btn btn-primary" onclick="testHealthCheck()">Test</button>
+                    <div class="response hidden" id="health-response"></div>
+                </div>
+            </div>
+
+            <!-- Authentication Tab -->
+            <div id="auth-tab" class="tab-content hidden">
+                <h2>🔐 Authentication Endpoints</h2>
+
+                <!-- Register -->
+                <div class="endpoint">
+                    <h3><span class="method post">POST</span> Register User</h3>
+                    <div class="endpoint-url">/api/auth/register</div>
+
+                    <div class="input-group">
+                        <label>Username (required)</label>
+                        <input type="text" id="register-username" value="test_analyst" placeholder="john_analyst">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email (required)</label>
+                        <input type="email" id="register-email" value="test@zmis.gov.zm" placeholder="user@example.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Password (required - min 8 chars, 1 uppercase, 1 lowercase, 1 digit)</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="register-password" value="TestPass123" placeholder="SecurePass123">
+                            <button class="password-toggle" type="button" onclick="togglePassword('register-password', this)">👁️</button>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Role</label>
+                        <select id="register-role">
+                            <option value="analyst">Analyst</option>
+                            <option value="admin">Admin</option>
+                            <option value="regulator">Regulator</option>
+                            <option value="inspector">Inspector</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="testRegister()">Register & Save Token</button>
+                    <div class="response hidden" id="register-response"></div>
+                </div>
+
+                <!-- Login -->
+                <div class="endpoint">
+                    <h3><span class="method post">POST</span> Login</h3>
+                    <div class="endpoint-url">/api/auth/login</div>
+
+                    <div class="input-group">
+                        <label>Username or Email</label>
+                        <input type="text" id="login-username" value="admin@zmis.gov.zm" placeholder="username or email">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Password</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="login-password" value="Admin123!" placeholder="password">
+                            <button class="password-toggle" type="button" onclick="togglePassword('login-password', this)">👁️</button>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="testLogin()">Login & Save Token</button>
+                    <div class="response hidden" id="login-response"></div>
+                </div>
+
+                <!-- Get Profile -->
+                <div class="endpoint">
+                    <h3><span class="method get">GET</span> Get Profile</h3>
+                    <div class="endpoint-url">/api/auth/profile</div>
+                    <div class="auth-note">⚠️ Requires authentication (saved token will be used)</div>
+
+                    <button class="btn btn-primary" onclick="testGetProfile()">Get Profile</button>
+                    <div class="response hidden" id="profile-response"></div>
+                </div>
+
+                <!-- Change Password -->
+                <div class="endpoint">
+                    <h3><span class="method post">POST</span> Change Password</h3>
+                    <div class="endpoint-url">/api/auth/change-password</div>
+                    <div class="auth-note">⚠️ Requires authentication</div>
+
+                    <div class="input-group">
+                        <label>Current Password</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="current-password" value="Admin123!">
+                            <button class="password-toggle" type="button" onclick="togglePassword('current-password', this)">👁️</button>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>New Password</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="new-password" value="NewAdmin123!">
+                            <button class="password-toggle" type="button" onclick="togglePassword('new-password', this)">👁️</button>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="testChangePassword()">Change Password</button>
+                    <div class="response hidden" id="change-password-response"></div>
+                </div>
+            </div>
+
+            <!-- Mining Companies Tab -->
+            <div id="companies-tab" class="tab-content hidden">
+                <h2>🏢 Mining Companies Endpoints</h2>
+
+                <!-- List Companies -->
+                <div class="endpoint">
+                    <h3><span class="method get">GET</span> List All Companies</h3>
+                    <div class="endpoint-url">/api/mining/companies</div>
+
+                    <div class="input-group">
+                        <label>Page</label>
+                        <input type="number" id="companies-page" value="1" min="1">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Per Page (max 100)</label>
+                        <input type="number" id="companies-per-page" value="20" min="1" max="100">
+                    </div>
+
+                    <button class="btn btn-primary" onclick="testGetCompanies()">Get Companies</button>
+                    <div class="response hidden" id="get-companies-response"></div>
+                </div>
+
+                <!-- Create Company -->
+                <div class="endpoint">
+                    <h3><span class="method post">POST</span> Create Company</h3>
+                    <div class="endpoint-url">/api/mining/companies</div>
+                    <div class="auth-note">⚠️ Requires authentication with admin/regulator role</div>
+
+                    <div class="input-group">
+                        <label>Company Name</label>
+                        <input type="text" id="company-name" value="Konkola Copper Mines" placeholder="Company name">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Registration Number</label>
+                        <input type="text" id="company-reg" value="REG-2025-001" placeholder="REG-2024-001">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Contact Email</label>
+                        <input type="email" id="company-email" value="info@kcm.com.zm" placeholder="contact@company.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Contact Phone</label>
+                        <input type="text" id="company-phone" value="+260211234567" placeholder="+260211234567">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Address</label>
+                        <input type="text" id="company-address" value="Chingola, Copperbelt Province, Zambia" placeholder="Company address">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Status</label>
+                        <select id="company-status">
+                            <option value="active">Active</option>
+                            <option value="inactive">Inactive</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="testCreateCompany()">Create Company</button>
+                    <div class="response hidden" id="create-company-response"></div>
+                </div>
+            </div>
+
+            <!-- Production Reports Tab -->
+            <div id="reports-tab" class="tab-content hidden">
+                <h2>📊 Production Reports Endpoints</h2>
+
+                <!-- List Reports -->
+                <div class="endpoint">
+                    <h3><span class="method get">GET</span> List Production Reports</h3>
+                    <div class="endpoint-url">/api/mining/production-reports</div>
+
+                    <div class="input-group">
+                        <label>Company ID (optional)</label>
+                        <input type="number" id="reports-company-id" placeholder="Leave empty for all">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Start Date (optional)</label>
+                        <input type="date" id="reports-start-date">
+                    </div>
+
+                    <div class="input-group">
+                        <label>End Date (optional)</label>
+                        <input type="date" id="reports-end-date">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Mineral Type (optional)</label>
+                        <select id="reports-mineral">
+                            <option value="">All Minerals</option>
+                            <option value="copper">Copper</option>
+                            <option value="cobalt">Cobalt</option>
+                            <option value="gold">Gold</option>
+                            <option value="emerald">Emerald</option>
+                            <option value="manganese">Manganese</option>
+                            <option value="zinc">Zinc</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Page</label>
+                        <input type="number" id="reports-page" value="1" min="1">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Per Page</label>
+                        <input type="number" id="reports-per-page" value="20" min="1" max="100">
+                    </div>
+
+                    <button class="btn btn-primary" onclick="testGetReports()">Get Reports</button>
+                    <div class="response hidden" id="get-reports-response"></div>
+                </div>
+
+                <!-- Create Report -->
+                <div class="endpoint">
+                    <h3><span class="method post">POST</span> Submit Production Report</h3>
+                    <div class="endpoint-url">/api/mining/production-reports</div>
+                    <div class="auth-note">⚠️ Requires authentication. Total value and royalty (6%) auto-calculated.</div>
+
+                    <div class="input-group">
+                        <label>Company ID</label>
+                        <input type="number" id="report-company-id" value="1" placeholder="1">
+                    </div>
+
+                    <div class="input-group">
+                        <label>License ID</label>
+                        <input type="number" id="report-license-id" value="1" placeholder="1">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Report Date</label>
+                        <input type="date" id="report-date" value="2025-01-15">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Mineral Type</label>
+                        <select id="report-mineral">
+                            <option value="copper">Copper</option>
+                            <option value="cobalt">Cobalt</option>
+                            <option value="gold">Gold</option>
+                            <option value="emerald">Emerald</option>
+                            <option value="manganese">Manganese</option>
+                            <option value="zinc">Zinc</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Quantity Produced</label>
+                        <input type="number" id="report-quantity" value="5000" placeholder="5000">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Unit</label>
+                        <select id="report-unit">
+                            <option value="tonnes">Tonnes</option>
+                            <option value="kg">Kilograms</option>
+                            <option value="grams">Grams</option>
+                            <option value="carats">Carats</option>
+                            <option value="ounces">Ounces</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Market Price (per unit)</label>
+                        <input type="number" id="report-price" value="8500" placeholder="8500.00">
+                    </div>
+
+                    <button class="btn btn-primary" onclick="testCreateReport()">Submit Report</button>
+                    <div class="response hidden" id="create-report-response"></div>
+                </div>
+            </div>
+
+            <!-- Machine Learning Tab -->
+            <div id="ml-tab" class="tab-content hidden">
+                <h2>🤖 Machine Learning Endpoints</h2>
+
+                <!-- Predict Revenue -->
+                <div class="endpoint">
+                    <h3><span class="method post">POST</span> Predict Revenue</h3>
+                    <div class="endpoint-url">/api/ml/predict-revenue</div>
+
+                    <div class="input-group">
+                        <label>Company Name</label>
+                        <input type="text" id="predict-company" value="Kansanshi Mining" placeholder="Company name">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Mineral Type</label>
+                        <select id="predict-mineral">
+                            <option value="Copper">Copper</option>
+                            <option value="Cobalt">Cobalt</option>
+                            <option value="Gold">Gold</option>
+                            <option value="Emerald">Emerald</option>
+                            <option value="Manganese">Manganese</option>
+                            <option value="Zinc">Zinc</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Quantity Produced (MT)</label>
+                        <input type="number" id="predict-quantity" value="250" min="0.01" step="0.01" placeholder="250.5">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Market Price (USD per MT)</label>
+                        <input type="number" id="predict-price" value="8500" min="0" step="0.01" placeholder="8500.00">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Prediction Period (days)</label>
+                        <input type="number" id="predict-period" value="30" min="1" max="365">
+                    </div>
+
+                    <button class="btn btn-primary" onclick="testPredictRevenue()">Predict Revenue</button>
+                    <div class="response hidden" id="predict-revenue-response"></div>
+                </div>
+
+                <!-- Fraud Detection -->
+                <div class="endpoint">
+                    <h3><span class="method post">POST</span> Fraud Detection</h3>
+                    <div class="endpoint-url">/api/ml/fraud-detection</div>
+                    <p>Detect anomalies in production reports (99.99% accuracy, 100% recall)</p>
+
+                    <div class="input-group">
+                        <label>Company Name</label>
+                        <input type="text" id="fraud-company" value="Mopani Copper Mines" placeholder="Company name">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Mineral Type</label>
+                        <select id="fraud-mineral">
+                            <option value="Copper">Copper</option>
+                            <option value="Cobalt">Cobalt</option>
+                            <option value="Gold">Gold</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Quantity Produced (MT)</label>
+                        <input type="number" id="fraud-quantity" value="120" step="0.01" placeholder="120.5">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Market Price (USD per MT)</label>
+                        <input type="number" id="fraud-price" value="8500" step="0.01" placeholder="8500.00">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Total Value (USD)</label>
+                        <input type="number" id="fraud-total" value="1020000" step="0.01" placeholder="1020000.00">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Expected Royalty (6% - USD)</label>
+                        <input type="number" id="fraud-expected" value="61200" step="0.01" placeholder="61200.00">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Actual Royalty Paid (USD)</label>
+                        <input type="number" id="fraud-actual" value="30000" step="0.01" placeholder="30000.00">
+                    </div>
+
+                    <button class="btn btn-primary" onclick="testFraudDetection()">Analyze Report</button>
+                    <div class="response hidden" id="fraud-detection-response"></div>
+                </div>
+
+                <!-- Get Predictions -->
+                <div class="endpoint">
+                    <h3><span class="method get">GET</span> Get Historical Predictions</h3>
+                    <div class="endpoint-url">/api/ml/predictions</div>
+
+                    <button class="btn btn-primary" onclick="testGetPredictions()">Get Predictions</button>
+                    <div class="response hidden" id="get-predictions-response"></div>
+                </div>
+
+                <!-- Model Info -->
+                <div class="endpoint">
+                    <h3><span class="method get">GET</span> Model Information & Metrics</h3>
+                    <div class="endpoint-url">/api/ml/model-info</div>
+
+                    <button class="btn btn-primary" onclick="testModelPerformance()">Get Model Info</button>
+                    <div class="response hidden" id="model-performance-response"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const BASE_URL = 'http://localhost:5000';
+        let savedToken = localStorage.getItem('zmis_token');
+
+        // Check backend status on page load
+        window.onload = function() {
+            checkBackendStatus();
+            updateTokenStatus();
+        };
+
+        // Toggle password visibility
+        function togglePassword(inputId, button) {
+            const input = document.getElementById(inputId);
+            if (input.type === 'password') {
+                input.type = 'text';
+                button.textContent = '🙈';
+            } else {
+                input.type = 'password';
+                button.textContent = '👁️';
+            }
+        }
+
+        async function checkBackendStatus() {
+            try {
+                const response = await fetch(`${BASE_URL}/health`);
+                const data = await response.json();
+
+                const statusEl = document.getElementById('status');
+                if (response.ok && data.status === 'healthy') {
+                    statusEl.textContent = '✅ Backend Online';
+                    statusEl.className = 'status online';
+                } else {
+                    statusEl.textContent = '❌ Backend Offline';
+                    statusEl.className = 'status offline';
+                }
+            } catch (error) {
+                const statusEl = document.getElementById('status');
+                statusEl.textContent = '❌ Backend Offline';
+                statusEl.className = 'status offline';
+            }
+        }
+
+        function updateTokenStatus() {
+            const tokenStatus = document.getElementById('token-status');
+            if (savedToken) {
+                tokenStatus.textContent = '🔑 Token: Loaded';
+                tokenStatus.style.color = '#4caf50';
+            } else {
+                tokenStatus.textContent = '🔑 Token: Not loaded (Register or Login first)';
+                tokenStatus.style.color = '#f44336';
+            }
+        }
+
+        function clearToken() {
+            savedToken = null;
+            localStorage.removeItem('zmis_token');
+            updateTokenStatus();
+            alert('Token cleared! You need to register or login again.');
+        }
+
+        function showToken() {
+            if (savedToken) {
+                // Show first and last 20 chars of token
+                const tokenPreview = savedToken.length > 40
+                    ? savedToken.substring(0, 20) + '...' + savedToken.substring(savedToken.length - 20)
+                    : savedToken;
+                alert(`Current Token:\n\n${tokenPreview}\n\nLength: ${savedToken.length} characters\n\nFull token logged to console.`);
+                console.log('Full Token:', savedToken);
+            } else {
+                alert('No token loaded. Please register or login first.');
+            }
+        }
+
+        function showTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.add('hidden');
+            });
+            document.querySelectorAll('.tab').forEach(button => {
+                button.classList.remove('active');
+            });
+            document.getElementById(`${tabName}-tab`).classList.remove('hidden');
+            event.target.classList.add('active');
+        }
+
+        function showResponse(elementId, data, isError = false) {
+            const element = document.getElementById(elementId);
+            element.classList.remove('hidden');
+            element.className = `response ${isError ? 'error' : 'success'}`;
+            element.textContent = JSON.stringify(data, null, 2);
+        }
+
+        // Health Check
+        async function testHealthCheck() {
+            try {
+                const response = await fetch(`${BASE_URL}/health`);
+                const data = await response.json();
+                showResponse('health-response', data, !response.ok);
+            } catch (error) {
+                showResponse('health-response', { error: error.message }, true);
+            }
+        }
+
+        // Authentication Tests
+        async function testRegister() {
+            const username = document.getElementById('register-username').value;
+            const email = document.getElementById('register-email').value;
+            const password = document.getElementById('register-password').value;
+            const role = document.getElementById('register-role').value;
+
+            try {
+                const response = await fetch(`${BASE_URL}/api/auth/register`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ username, email, password, role })
+                });
+                const data = await response.json();
+
+                // Save token if successful
+                if (response.ok && data.data && data.data.access_token) {
+                    savedToken = data.data.access_token;
+                    localStorage.setItem('zmis_token', savedToken);
+                    updateTokenStatus();
+                    data._message = '✅ Token automatically saved! You can now test protected endpoints. Click "👁️ Show Token" to verify.';
+                    console.log('New token saved:', savedToken.substring(0, 30) + '...');
+                }
+
+                showResponse('register-response', data, !response.ok);
+            } catch (error) {
+                showResponse('register-response', { error: error.message }, true);
+            }
+        }
+
+        async function testLogin() {
+            const username = document.getElementById('login-username').value;
+            const password = document.getElementById('login-password').value;
+
+            try {
+                const response = await fetch(`${BASE_URL}/api/auth/login`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ username_or_email: username, password })
+                });
+                const data = await response.json();
+
+                // Save token if successful
+                if (response.ok && data.data && data.data.access_token) {
+                    savedToken = data.data.access_token;
+                    localStorage.setItem('zmis_token', savedToken);
+                    updateTokenStatus();
+                    data._message = '✅ Token automatically saved! You can now test protected endpoints. Click "👁️ Show Token" to verify.';
+                    console.log('New token saved:', savedToken.substring(0, 30) + '...');
+                }
+
+                showResponse('login-response', data, !response.ok);
+            } catch (error) {
+                showResponse('login-response', { error: error.message }, true);
+            }
+        }
+
+        async function testGetProfile() {
+            if (!savedToken) {
+                showResponse('profile-response', { error: 'No token found. Please register or login first.' }, true);
+                return;
+            }
+
+            try {
+                const response = await fetch(`${BASE_URL}/api/auth/profile`, {
+                    headers: { 'Authorization': `Bearer ${savedToken}` }
+                });
+                const data = await response.json();
+                showResponse('profile-response', data, !response.ok);
+            } catch (error) {
+                showResponse('profile-response', { error: error.message }, true);
+            }
+        }
+
+        async function testChangePassword() {
+            if (!savedToken) {
+                showResponse('change-password-response', { error: 'No token found. Please login first.' }, true);
+                return;
+            }
+
+            const currentPassword = document.getElementById('current-password').value;
+            const newPassword = document.getElementById('new-password').value;
+
+            try {
+                const response = await fetch(`${BASE_URL}/api/auth/change-password`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${savedToken}`
+                    },
+                    body: JSON.stringify({ current_password: currentPassword, new_password: newPassword })
+                });
+                const data = await response.json();
+                showResponse('change-password-response', data, !response.ok);
+            } catch (error) {
+                showResponse('change-password-response', { error: error.message }, true);
+            }
+        }
+
+        // Mining Companies Tests
+        async function testGetCompanies() {
+            if (!savedToken) {
+                showResponse('get-companies-response', { error: 'No token found. Please login first.' }, true);
+                return;
+            }
+
+            const page = document.getElementById('companies-page').value;
+            const perPage = document.getElementById('companies-per-page').value;
+
+            try {
+                const response = await fetch(`${BASE_URL}/api/mining/companies?page=${page}&per_page=${perPage}`, {
+                    headers: {
+                        'Authorization': `Bearer ${savedToken}`
+                    }
+                });
+                const data = await response.json();
+                showResponse('get-companies-response', data, !response.ok);
+            } catch (error) {
+                showResponse('get-companies-response', { error: error.message }, true);
+            }
+        }
+
+        async function testCreateCompany() {
+            if (!savedToken) {
+                showResponse('create-company-response', { error: 'No token found. Please login first.' }, true);
+                return;
+            }
+
+            const company = {
+                name: document.getElementById('company-name').value,
+                registration_number: document.getElementById('company-reg').value,
+                contact_email: document.getElementById('company-email').value,
+                contact_phone: document.getElementById('company-phone').value,
+                address: document.getElementById('company-address').value,
+                status: document.getElementById('company-status').value
+            };
+
+            try {
+                const response = await fetch(`${BASE_URL}/api/mining/companies`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${savedToken}`
+                    },
+                    body: JSON.stringify(company)
+                });
+                const data = await response.json();
+                showResponse('create-company-response', data, !response.ok);
+            } catch (error) {
+                showResponse('create-company-response', { error: error.message }, true);
+            }
+        }
+
+        // Production Reports Tests
+        async function testGetReports() {
+            if (!savedToken) {
+                showResponse('get-reports-response', { error: 'No token found. Please login first.' }, true);
+                return;
+            }
+
+            const companyId = document.getElementById('reports-company-id').value;
+            const startDate = document.getElementById('reports-start-date').value;
+            const endDate = document.getElementById('reports-end-date').value;
+            const mineral = document.getElementById('reports-mineral').value;
+            const page = document.getElementById('reports-page').value;
+            const perPage = document.getElementById('reports-per-page').value;
+
+            let url = `${BASE_URL}/api/mining/production-reports?page=${page}&per_page=${perPage}`;
+            if (companyId) url += `&company_id=${companyId}`;
+            if (startDate) url += `&start_date=${startDate}`;
+            if (endDate) url += `&end_date=${endDate}`;
+            if (mineral) url += `&mineral_type=${mineral}`;
+
+            try {
+                const response = await fetch(url, {
+                    headers: {
+                        'Authorization': `Bearer ${savedToken}`
+                    }
+                });
+                const data = await response.json();
+                showResponse('get-reports-response', data, !response.ok);
+            } catch (error) {
+                showResponse('get-reports-response', { error: error.message }, true);
+            }
+        }
+
+        async function testCreateReport() {
+            if (!savedToken) {
+                showResponse('create-report-response', { error: 'No token found. Please login first.' }, true);
+                return;
+            }
+
+            const report = {
+                company_id: parseInt(document.getElementById('report-company-id').value),
+                license_id: parseInt(document.getElementById('report-license-id').value),
+                report_date: document.getElementById('report-date').value,
+                mineral_type: document.getElementById('report-mineral').value,
+                quantity_produced: parseFloat(document.getElementById('report-quantity').value),
+                unit: document.getElementById('report-unit').value,
+                market_price: parseFloat(document.getElementById('report-price').value)
+            };
+
+            try {
+                const response = await fetch(`${BASE_URL}/api/mining/production-reports`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${savedToken}`
+                    },
+                    body: JSON.stringify(report)
+                });
+                const data = await response.json();
+                showResponse('create-report-response', data, !response.ok);
+            } catch (error) {
+                showResponse('create-report-response', { error: error.message }, true);
+            }
+        }
+
+        // Machine Learning Tests
+        async function testPredictRevenue() {
+            if (!savedToken) {
+                showResponse('predict-revenue-response', { error: 'No token found. Please login first.' }, true);
+                return;
+            }
+
+            const companyName = document.getElementById('predict-company').value;
+            const mineralType = document.getElementById('predict-mineral').value;
+            const quantity = parseFloat(document.getElementById('predict-quantity').value);
+            const price = parseFloat(document.getElementById('predict-price').value);
+            const period = parseInt(document.getElementById('predict-period').value);
+
+            try {
+                const response = await fetch(`${BASE_URL}/api/ml/predict-revenue`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${savedToken}`
+                    },
+                    body: JSON.stringify({
+                        company_name: companyName,
+                        mineral_type: mineralType,
+                        quantity_produced: quantity,
+                        market_price: price,
+                        prediction_period: period
+                    })
+                });
+                const data = await response.json();
+                showResponse('predict-revenue-response', data, !response.ok);
+            } catch (error) {
+                showResponse('predict-revenue-response', { error: error.message }, true);
+            }
+        }
+
+        async function testFraudDetection() {
+            if (!savedToken) {
+                showResponse('fraud-detection-response', { error: 'No token found. Please login first.' }, true);
+                return;
+            }
+
+            const companyName = document.getElementById('fraud-company').value;
+            const mineralType = document.getElementById('fraud-mineral').value;
+            const quantity = parseFloat(document.getElementById('fraud-quantity').value);
+            const price = parseFloat(document.getElementById('fraud-price').value);
+            const totalValue = parseFloat(document.getElementById('fraud-total').value);
+            const expectedRoyalty = parseFloat(document.getElementById('fraud-expected').value);
+            const actualRoyalty = parseFloat(document.getElementById('fraud-actual').value);
+
+            try {
+                const response = await fetch(`${BASE_URL}/api/ml/fraud-detection`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${savedToken}`
+                    },
+                    body: JSON.stringify({
+                        company_name: companyName,
+                        mineral_type: mineralType,
+                        quantity_produced: quantity,
+                        market_price: price,
+                        total_value: totalValue,
+                        expected_royalty: expectedRoyalty,
+                        actual_royalty_paid: actualRoyalty
+                    })
+                });
+                const data = await response.json();
+                showResponse('fraud-detection-response', data, !response.ok);
+            } catch (error) {
+                showResponse('fraud-detection-response', { error: error.message }, true);
+            }
+        }
+
+        async function testGetPredictions() {
+            if (!savedToken) {
+                showResponse('get-predictions-response', { error: 'No token found. Please login first.' }, true);
+                return;
+            }
+
+            try {
+                const response = await fetch(`${BASE_URL}/api/ml/predictions`, {
+                    headers: {
+                        'Authorization': `Bearer ${savedToken}`
+                    }
+                });
+                const data = await response.json();
+                showResponse('get-predictions-response', data, !response.ok);
+            } catch (error) {
+                showResponse('get-predictions-response', { error: error.message }, true);
+            }
+        }
+
+        async function testModelPerformance() {
+            if (!savedToken) {
+                showResponse('model-performance-response', { error: 'No token found. Please login first.' }, true);
+                return;
+            }
+
+            try {
+                const response = await fetch(`${BASE_URL}/api/ml/model-info`, {
+                    headers: {
+                        'Authorization': `Bearer ${savedToken}`
+                    }
+                });
+                const data = await response.json();
+                showResponse('model-performance-response', data, !response.ok);
+            } catch (error) {
+                showResponse('model-performance-response', { error: error.message }, true);
+            }
+        }
+    </script>
+</body>
+</html>

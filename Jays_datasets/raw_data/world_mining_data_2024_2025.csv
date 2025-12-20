@@ -1,0 +1,64 @@
+mineral,country,production_mt,year,source
+Copper,Chile,5300000.0,2024,World Mining Data 2025
+Copper,Peru,2400000.0,2024,World Mining Data 2025
+Copper,China,1700000.0,2024,World Mining Data 2025
+Copper,Congo DRC,1600000.0,2024,World Mining Data 2025
+Copper,USA,1200000.0,2024,World Mining Data 2025
+Copper,Australia,850000.0,2024,World Mining Data 2025
+Copper,Zambia,763287.0,2024,World Mining Data 2025
+Copper,Russia,760000.0,2024,World Mining Data 2025
+Copper,Kazakhstan,650000.0,2024,World Mining Data 2025
+Copper,Mexico,570000.0,2024,World Mining Data 2025
+Copper,Canada,520000.0,2024,World Mining Data 2025
+Cobalt,Congo DRC,130000.0,2024,World Mining Data 2025
+Cobalt,Russia,7500.0,2024,World Mining Data 2025
+Cobalt,Australia,5600.0,2024,World Mining Data 2025
+Cobalt,Philippines,4600.0,2024,World Mining Data 2025
+Cobalt,Cuba,3500.0,2024,World Mining Data 2025
+Cobalt,Zambia,2900.0,2024,World Mining Data 2025
+Cobalt,Madagascar,2800.0,2024,World Mining Data 2025
+Cobalt,Canada,2600.0,2024,World Mining Data 2025
+Cobalt,PNG,2400.0,2024,World Mining Data 2025
+Gold,China,370.0,2024,World Mining Data 2025
+Gold,Australia,310.0,2024,World Mining Data 2025
+Gold,Russia,300.0,2024,World Mining Data 2025
+Gold,USA,170.0,2024,World Mining Data 2025
+Gold,Canada,170.0,2024,World Mining Data 2025
+Gold,Peru,140.0,2024,World Mining Data 2025
+Gold,Ghana,130.0,2024,World Mining Data 2025
+Gold,Indonesia,110.0,2024,World Mining Data 2025
+Gold,South Africa,100.0,2024,World Mining Data 2025
+Gold,Mexico,100.0,2024,World Mining Data 2025
+Gold,Zambia,2.5,2024,World Mining Data 2025
+Nickel,Indonesia,1600000.0,2024,World Mining Data 2025
+Nickel,Philippines,330000.0,2024,World Mining Data 2025
+Nickel,Russia,280000.0,2024,World Mining Data 2025
+Nickel,New Caledonia,220000.0,2024,World Mining Data 2025
+Nickel,Australia,160000.0,2024,World Mining Data 2025
+Nickel,Canada,150000.0,2024,World Mining Data 2025
+Nickel,Brazil,78000.0,2024,World Mining Data 2025
+Nickel,China,72000.0,2024,World Mining Data 2025
+Zinc,China,4200000.0,2024,World Mining Data 2025
+Zinc,Peru,1400000.0,2024,World Mining Data 2025
+Zinc,Australia,1300000.0,2024,World Mining Data 2025
+Zinc,India,750000.0,2024,World Mining Data 2025
+Zinc,USA,730000.0,2024,World Mining Data 2025
+Zinc,Mexico,650000.0,2024,World Mining Data 2025
+Zinc,Bolivia,500000.0,2024,World Mining Data 2025
+Zinc,Kazakhstan,380000.0,2024,World Mining Data 2025
+Lead,China,1700000.0,2024,World Mining Data 2025
+Lead,Australia,410000.0,2024,World Mining Data 2025
+Lead,USA,290000.0,2024,World Mining Data 2025
+Lead,Peru,280000.0,2024,World Mining Data 2025
+Lead,Mexico,230000.0,2024,World Mining Data 2025
+Lead,India,170000.0,2024,World Mining Data 2025
+Lead,Russia,130000.0,2024,World Mining Data 2025
+Lead,Bolivia,95000.0,2024,World Mining Data 2025
+Iron_Ore,Australia,900000000.0,2024,World Mining Data 2025
+Iron_Ore,Brazil,380000000.0,2024,World Mining Data 2025
+Iron_Ore,China,360000000.0,2024,World Mining Data 2025
+Iron_Ore,India,240000000.0,2024,World Mining Data 2025
+Iron_Ore,Russia,100000000.0,2024,World Mining Data 2025
+Iron_Ore,South Africa,79000000.0,2024,World Mining Data 2025
+Iron_Ore,Ukraine,59000000.0,2024,World Mining Data 2025
+Iron_Ore,Canada,53000000.0,2024,World Mining Data 2025

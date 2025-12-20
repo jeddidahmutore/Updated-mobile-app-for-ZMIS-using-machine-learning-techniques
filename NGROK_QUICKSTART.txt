@@ -1,0 +1,63 @@
+================================================================================
+NGROK QUICK START GUIDE - ZMIS Backend
+================================================================================
+
+STEP 1: INSTALL NGROK
+---------------------
+1. Download: https://ngrok.com/download
+2. Extract ngrok.exe to this folder or add to PATH
+3. Sign up: https://ngrok.com/signup
+4. Get auth token from: https://dashboard.ngrok.com/get-started/your-authtoken
+5. Run: ngrok config add-authtoken YOUR_TOKEN
+
+STEP 2: START YOUR BACKEND
+---------------------------
+Terminal 1:
+  python start.py
+
+Wait for: "Starting ZMIS Backend Server..."
+
+STEP 3: START NGROK
+-------------------
+Terminal 2 (choose one):
+
+  Option A: start_ngrok.bat
+  Option B: .\start_ngrok.ps1
+  Option C: ngrok http 5000
+
+STEP 4: GET YOUR PUBLIC URL
+----------------------------
+Look for: "Forwarding https://xxxx.ngrok-free.app -> http://localhost:5000"
+Copy the https://xxxx.ngrok-free.app URL
+
+STEP 5: TEST IT
+---------------
+Visit in browser:
+  https://your-ngrok-url.ngrok-free.app/health
+
+Or test with curl:
+  curl https://your-ngrok-url.ngrok-free.app/health
+
+STEP 6: UPDATE FLUTTER APP (if needed)
+---------------------------------------
+Change API base URL from:
+  http://localhost:5000
+To:
+  https://your-ngrok-url.ngrok-free.app
+
+USEFUL URLS:
+------------
+- Ngrok Web Interface: http://127.0.0.1:4040
+- API Swagger Docs: https://your-ngrok-url.ngrok-free.app/swagger
+- Health Check: https://your-ngrok-url.ngrok-free.app/health
+
+TROUBLESHOOTING:
+----------------
+- "ngrok not found" -> Install ngrok first
+- "ERR_NGROK_108" -> Run: ngrok config add-authtoken YOUR_TOKEN
+- "Connection refused" -> Make sure backend is running on port 5000
+- CORS errors -> Check backend/app/__init__.py CORS settings
+
+For full documentation, see: NGROK_SETUP.md
+
+================================================================================

@@ -1,0 +1,16 @@
+{
+  "download_date": "2025-11-12T13:54:51.803771",
+  "datasets": [
+    {
+      "name": "World Bank Commodity Prices",
+      "file": "/media/typo/Jays_datasets/raw_data/worldbank_commodity_prices.csv",
+      "source": "World Bank"
+    },
+    {
+      "name": "Real Mining Statistics 2024",
+      "file": "/media/typo/Jays_datasets/raw_data/real_mining_statistics_2024.json",
+      "source": "USGS/Statista/World Bank"
+    }
+  ],
+  "total_datasets": 2
+}

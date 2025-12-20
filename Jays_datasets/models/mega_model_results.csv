@@ -1,0 +1,7 @@
+model,type,train_r2,test_r2,accuracy_pct,mae,rmse,file,accuracy,precision,recall,f1_score,auc_roc
+XGBoost,Revenue Prediction,0.9999762343979216,0.9996108305430186,99.96108305430185,6340.205396371028,24972.63825041334,/media/typo/Jays_datasets/models/xgboost_revenue_mega.pkl,,,,,
+Random Forest,Revenue Prediction,0.9999995738187254,0.9999859067480584,99.99859067480584,185.76951290742895,4752.26510532769,/media/typo/Jays_datasets/models/random_forest_revenue_mega.pkl,,,,,
+Gradient Boosting,Revenue Prediction,0.9999998290707025,0.9999927117991919,99.99927117991919,523.0215878668615,3417.473982338202,/media/typo/Jays_datasets/models/gradient_boosting_revenue_mega.pkl,,,,,
+XGBoost,Fraud Detection,,,99.96640631561266,,,/media/typo/Jays_datasets/models/xgboost_fraud_mega.pkl,0.9996640631561267,0.9914712153518124,1.0,0.9957173447537473,0.9999500049807069
+Random Forest,Fraud Detection,,,99.99160157890317,,,/media/typo/Jays_datasets/models/random_forest_fraud_mega.pkl,0.9999160157890317,0.9978540772532188,1.0,0.9989258861439313,0.9999548917119159
+Gradient Boosting,Fraud Detection,,,99.99160157890317,,,/media/typo/Jays_datasets/models/gradient_boosting_fraud_mega.pkl,0.9999160157890317,0.9978540772532188,1.0,0.9989258861439313,0.9999563013459186
