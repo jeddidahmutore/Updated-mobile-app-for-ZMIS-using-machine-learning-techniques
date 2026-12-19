@@ -21,6 +21,13 @@ async function shot(page, name) {
   console.log("saved", name);
 }
 
+// Scrolls the Flutter view (the canvas does not scroll with the DOM).
+async function scrollDown(page, px = 900) {
+  await page.mouse.move(206, 500);
+  await page.mouse.wheel(0, px);
+  await wait(1200);
+}
+
 async function tap(page, pattern) {
   const candidates = [
     page.getByRole("button", { name: pattern }),
@@ -173,9 +180,10 @@ await step("revenue prediction", async () => {
   await go(page, "/predictions/revenue");
   await dumpInputs(page, "revenue");
   await type(page, "e.g., Kansanshi Mining", "Copperbelt Ridge Mining Ltd", 0);
-  await type(page, "e.g., 250.5", "3200", 1);
+  await type(page, "e.g., 250.5", "450", 1);
   await type(page, "e.g., 8500", "9100", 2);
   await shot(page, "11_revenue_prediction_form");
+  await scrollDown(page);
   await tap(page, /Run Prediction/);
   await wait(2500);
   await shot(page, "12_revenue_prediction_result");
@@ -190,6 +198,7 @@ await step("fraud detection", async () => {
   await type(page, "Enter amount paid", "310000", 5);
   await wait(800);
   await shot(page, "13_fraud_detection_form");
+  await scrollDown(page);
   await tap(page, /Analyze for Fraud/);
   await wait(2500);
   await shot(page, "14_fraud_detection_result");

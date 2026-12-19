@@ -105,8 +105,8 @@ jobs:
           python3 -m http.server 8080 --directory "Zambia Mining Intelligence System/build/web" &
           sleep 2
           mkdir -p docs/screenshots
-          node tool/screenshots.mjs http://localhost:8080 docs/screenshots | tee docs/screenshots/_run_log.txt
-          tail -40 /tmp/api.log >> docs/screenshots/_run_log.txt
+          node tool/screenshots.mjs http://localhost:8080 docs/screenshots | tee /tmp/screenshot_run.txt
+          tail -40 /tmp/api.log
 
       - name: Commit refreshed screenshots
         if: github.ref == 'refs/heads/main'

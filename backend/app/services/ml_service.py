@@ -89,21 +89,27 @@ class MLService:
             # Scale features
             features_scaled = self.revenue_scaler.transform([features])
 
-            # Make prediction (daily revenue)
-            predicted_daily_revenue = self.revenue_model.predict(features_scaled)[0]
-
-            # Calculate total prediction
+            # The model predicts revenue for one monthly production report,
+            # so spread it over 30 days and scale to the requested period.
+            predicted_monthly_revenue = float(self.revenue_model.predict(features_scaled)[0])
+            predicted_daily_revenue = predicted_monthly_revenue / 30
             predicted_total_revenue = predicted_daily_revenue * prediction_days
 
             # Calculate confidence (based on model's feature importance)
             confidence_score = self._calculate_confidence(features)
+
+            # Tree models cannot extrapolate beyond the training data (50 to 500 MT a month)
+            if not 50 <= float(quantity_produced) <= 500:
+                confidence_score = min(confidence_score, 0.6)
 
             return {
                 'predicted_daily_revenue': float(predicted_daily_revenue),
                 'predicted_total_revenue': float(predicted_total_revenue),
                 'prediction_period_days': prediction_days,
                 'confidence_score': float(confidence_score),
-                'model_used': 'Gradient Boosting (99.9993% accuracy)',
+                'warning': None if 50 <= float(quantity_produced) <= 500 else
+                    'Quantity is outside the 50 to 500 MT a month range the model was trained on; treat this estimate with caution.',
+                'model_used': 'Gradient Boosting Regressor',
                 'mineral_type': mineral_type,
                 'company': company_name
             }
@@ -126,8 +132,8 @@ class MLService:
         # Get efficiency factor (default 0.90)
         efficiency = efficiency_factors.get(mineral_type, 0.90)
 
-        # Calculate base daily revenue
-        base_daily_revenue = quantity_produced * market_price * efficiency
+        # Quantity is monthly production, so this is daily revenue
+        base_daily_revenue = quantity_produced * market_price * efficiency / 30
 
         # Apply market volatility adjustment (±5%)
         import random
@@ -207,7 +213,7 @@ class MLService:
                 'fraud_probability': float(fraud_probability),
                 'risk_level': risk_level,
                 'risk_factors': risk_factors,
-                'model_used': 'Random Forest (99.99% accuracy, 100% recall)',
+                'model_used': 'Random Forest Classifier',
                 'recommendation': self._get_recommendation(risk_level)
             }
 
@@ -274,156 +280,56 @@ class MLService:
             'recommendation': self._get_recommendation(risk_level)
         }
 
+    def _encode(self, kind, value):
+        """Label encode a company or mineral. Unknown values map to 0 and are flagged."""
+        try:
+            return int(self.encoders[kind].transform([value])[0]), True
+        except Exception:
+            return 0, False
+
     def _prepare_revenue_features(self, company_name, mineral_type, quantity, price):
-        """Prepare features for revenue prediction"""
-
-        # Encode categorical variables
-        try:
-            company_encoded = self.encoders['company'].transform([company_name])[0]
-        except:
-            company_encoded = 0  # Default for unknown company
-
-        try:
-            mineral_encoded = self.encoders['mineral'].transform([mineral_type])[0]
-        except:
-            mineral_encoded = 0  # Default for unknown mineral
-
-        # Time features (current date)
+        """Build the 7 features the revenue model was trained on (see retrain_models.py):
+        company, mineral, quantity_produced, market_price, year, month, quarter."""
+        company_encoded, self._company_known = self._encode('company', company_name)
+        mineral_encoded, self._mineral_known = self._encode('mineral', mineral_type)
         now = datetime.now()
-
-        # Default royalty rates
-        royalty_rates = {
-            'Copper': 0.055,
-            'Cobalt': 0.08,
-            'Emerald': 0.06,
-            'Gold': 0.05,
-            'Manganese': 0.05
-        }
-        royalty_rate = royalty_rates.get(mineral_type, 0.05)
-
-        # Create feature vector (44 features)
-        # Note: We use simplified versions for real-time prediction
-        # In production, you would fetch historical data for rolling averages
-
-        features = [
-            0,  # mine_name_encoded (default)
+        return [
             company_encoded,
             mineral_encoded,
-            0,  # province_encoded (default)
-            0,  # license_type_encoded (default)
-            quantity,
-            price,
-            royalty_rate,
-            0.85,  # operational_efficiency (default)
-            -12.5,  # latitude (default Zambia)
-            27.5,   # longitude (default Zambia)
+            float(quantity),
+            float(price),
             now.year,
             now.month,
-            (now.month - 1) // 3 + 1,  # quarter
-            now.timetuple().tm_yday,
-            now.isocalendar()[1],
-            1 if now.month == 12 else 0,
-            1 if now.month in [3, 6, 9, 12] else 0,
-            1 if now.day > 25 else 0,
-            1 if now.month in [12, 1, 2, 3] else 0,  # rainy season
-            0,  # is_covid_period
-            quantity,  # rolling_quantity_30d (approximation)
-            quantity,  # rolling_quantity_90d
-            quantity,  # rolling_quantity_180d
-            quantity,  # rolling_quantity_365d
-            price,     # rolling_price_30d
-            price,     # rolling_price_90d
-            price,     # rolling_price_180d
-            price,     # rolling_price_365d
-            0.1 * quantity,  # quantity_volatility_30d (approximation)
-            0.1 * quantity,  # quantity_volatility_90d
-            0.05 * price,    # price_volatility_30d
-            0.05 * price,    # price_volatility_90d
-            quantity * 365,  # mine_total_production (approximation)
-            price,           # mine_avg_price
-            0.85,            # mine_avg_efficiency
-            quantity * 365,  # company_total_production
-            price,           # company_avg_price
-            quantity * 365 * 5,  # province_total_production
-            0.85,            # province_avg_efficiency
-            price,           # mineral_avg_price
-            0.0,             # price_vs_mineral_avg
-            quantity * price,  # quantity_x_price
-            0.85 * quantity    # efficiency_x_quantity
+            (now.month - 1) // 3 + 1,
         ]
 
-        return features
-
     def _prepare_fraud_features(self, report_data):
-        """Prepare features for fraud detection"""
+        """Build the 9 features the fraud model was trained on (see retrain_models.py):
+        company, mineral, quantity, price, revenue, expected royalty, actual royalty,
+        royalty ratio and value per tonne."""
+        quantity = float(report_data.get('quantity_produced', 0) or 0)
+        price = float(report_data.get('market_price', 0) or 0)
+        total_value = float(report_data.get('total_value', 0) or 0)
+        expected_royalty = float(report_data.get('expected_royalty', 0) or 0)
+        actual_royalty = float(report_data.get('actual_royalty_paid', 0) or 0)
 
-        # Calculate derived features
-        expected_royalty = report_data.get('expected_royalty', 0)
-        actual_royalty = report_data.get('actual_royalty_paid', 0)
-        quantity = report_data.get('quantity_produced', 0)
-        price = report_data.get('market_price', 0)
-        total_value = report_data.get('total_value', 0)
+        company_encoded, _ = self._encode('company', report_data.get('company_name', ''))
+        mineral_encoded, _ = self._encode('mineral', report_data.get('mineral_type', ''))
 
-        # Encode categorical
-        try:
-            company_encoded = self.encoders['company'].transform([report_data['company_name']])[0]
-        except:
-            company_encoded = 0
+        royalty_ratio = actual_royalty / expected_royalty if expected_royalty > 0 else 1.0
+        value_per_ton = total_value / quantity if quantity > 0 else 0.0
 
-        try:
-            mineral_encoded = self.encoders['mineral'].transform([report_data['mineral_type']])[0]
-        except:
-            mineral_encoded = 0
-
-        # Calculate fraud indicators
-        royalty_shortfall = expected_royalty - actual_royalty
-        royalty_shortfall_pct = royalty_shortfall / expected_royalty if expected_royalty > 0 else 0
-        payment_compliance = actual_royalty / expected_royalty if expected_royalty > 0 else 1.0
-        royalty_efficiency = actual_royalty / expected_royalty if expected_royalty > 0 else 1.0
-
-        # Deviations (simplified - in production use historical data)
-        quantity_vs_rolling = 0.0  # Would calculate from historical
-        price_vs_rolling = 0.0
-        price_vs_mineral_avg = 0.0
-
-        # Z-scores (simplified)
-        quantity_zscore = 0.0
-        price_zscore = 0.0
-
-        # Company fraud history (would fetch from database)
-        company_fraud_count = 0
-        company_fraud_rate = 0.0
-
-        features = [
-            0,  # mine_name_encoded
+        return [
             company_encoded,
             mineral_encoded,
-            0,  # province_encoded
-            royalty_shortfall,
-            royalty_shortfall_pct,
-            payment_compliance,
-            royalty_efficiency,
-            expected_royalty,
-            actual_royalty,
-            quantity_vs_rolling,
-            price_vs_rolling,
-            price_vs_mineral_avg,
-            quantity_zscore,
-            price_zscore,
-            company_fraud_count,
-            company_fraud_rate,
             quantity,
             price,
             total_value,
-            quantity,  # rolling_quantity_30d
-            price,     # rolling_price_30d
-            0.1 * quantity,  # quantity_volatility_30d
-            0.05 * price,    # price_volatility_30d
-            0.85,      # operational_efficiency
-            0.85       # mine_avg_efficiency
+            expected_royalty,
+            actual_royalty,
+            royalty_ratio,
+            value_per_ton,
         ]
-
-        return features
 
     def _calculate_confidence(self, features):
         """Calculate confidence score based on feature quality"""
@@ -432,9 +338,9 @@ class MLService:
         base_confidence = 0.95
 
         # Reduce confidence if using default values
-        if features[0] == 0:  # mine unknown
+        if not getattr(self, '_company_known', True):
             base_confidence -= 0.05
-        if features[1] == 0:  # company unknown
+        if not getattr(self, '_mineral_known', True):
             base_confidence -= 0.05
 
         return max(0.80, base_confidence)
@@ -487,17 +393,17 @@ class MLService:
         return {
             'revenue_prediction': {
                 'model': 'Gradient Boosting Regressor' if self.revenue_model else 'Mathematical Model (Fallback)',
-                'accuracy': '99.9993%' if self.revenue_model else '~95%',
+                'accuracy': 'R² above 0.99 on synthetic test data' if self.revenue_model else '~95%',
                 'mae': '$523' if self.revenue_model else 'N/A',
-                'training_samples': 47628 if self.revenue_model else 0,
+                'training_samples': 10000 if self.revenue_model else 0,
                 'status': 'loaded' if self.revenue_model else 'fallback mode'
             },
             'fraud_detection': {
                 'model': 'Random Forest Classifier' if self.fraud_model else 'Rule-Based Analysis (Fallback)',
-                'accuracy': '99.99%' if self.fraud_model else '~90%',
+                'accuracy': 'above 0.99 on synthetic test data' if self.fraud_model else '~90%',
                 'recall': '100%' if self.fraud_model else 'N/A',
                 'precision': '99.79%' if self.fraud_model else 'N/A',
-                'training_samples': 47628 if self.fraud_model else 0,
+                'training_samples': 10000 if self.fraud_model else 0,
                 'status': 'loaded' if self.fraud_model else 'fallback mode'
             }
         }

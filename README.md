@@ -14,7 +14,55 @@ ZMIS was built as my final year project at ZCAS University (2025). The full proj
 
 ## Gallery
 
-The repository does not yet include app screenshots. The images below are the evaluation charts produced by the fraud detection module (`backend/predictive_analytics/ZRA Tax Refund NEW`), which flags suspicious VAT refund claims.
+### App screens
+
+Captured automatically by CI from the Flutter web build running against the Flask API and a PostGIS database filled with sample data (`backend/seed_demo.py`). Company names, reports and users in the screenshots are sample data.
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="docs/screenshots/01_login.png" width="200"><br><sub><b>Login</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/02_register.png" width="200"><br><sub><b>Create account</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/03_admin_dashboard.png" width="200"><br><sub><b>Admin dashboard</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/04_navigation_drawer.png" width="200"><br><sub><b>Navigation</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="docs/screenshots/05_companies.png" width="200"><br><sub><b>Mining companies</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/06_company_detail.png" width="200"><br><sub><b>Company details</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/07_register_company.png" width="200"><br><sub><b>Register a company</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/08_production_reports.png" width="200"><br><sub><b>Production reports</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="docs/screenshots/09_report_detail.png" width="200"><br><sub><b>Report details</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/10_submit_report.png" width="200"><br><sub><b>Submit a report or CSV</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/11_revenue_prediction_form.png" width="200"><br><sub><b>Revenue prediction</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/12_revenue_prediction_result.png" width="200"><br><sub><b>Revenue prediction result</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="docs/screenshots/13_fraud_detection_form.png" width="200"><br><sub><b>Fraud detection</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/14_fraud_detection_result.png" width="200"><br><sub><b>Fraud detection result</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/15_forecast_form.png" width="200"><br><sub><b>Economic forecast</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/16_forecast_result.png" width="200"><br><sub><b>Forecast result</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="docs/screenshots/17_analytics_royalties.png" width="200"><br><sub><b>Analytics: royalties</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/18_analytics_revenue.png" width="200"><br><sub><b>Analytics: revenue</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/19_analytics_fraud.png" width="200"><br><sub><b>Analytics: fraud</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/20_user_management.png" width="200"><br><sub><b>User management</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="docs/screenshots/21_profile.png" width="200"><br><sub><b>Profile</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/22_settings.png" width="200"><br><sub><b>Settings</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/23_regulator_dashboard.png" width="200"><br><sub><b>Regulator dashboard</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/24_analyst_dashboard.png" width="200"><br><sub><b>Analyst dashboard</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="docs/screenshots/25_inspector_dashboard.png" width="200"><br><sub><b>Inspector dashboard</b></sub></td>
+  </tr>
+</table>
+
+### Fraud model evaluation
+
+The charts below are produced by the VAT refund fraud detection module (`backend/predictive_analytics/ZRA Tax Refund NEW`).
 
 <table>
   <tr>
@@ -172,7 +220,7 @@ Point the app at your backend by editing `baseUrl` in `lib/config/api_config.dar
 
 ## Author
 
-**Jeddidah Mutore Jephtah**, software engineer, Zimbabwe. [github.com/jephtahmutore](https://github.com/jephtahmutore)
+**Jeddidah Jephtah Mutore**, software engineer, Zimbabwe. [github.com/jephtahmutore](https://github.com/jephtahmutore)
 
 Supervised by Mrs. Prudence Chukwugozi, ZCAS University.
 
