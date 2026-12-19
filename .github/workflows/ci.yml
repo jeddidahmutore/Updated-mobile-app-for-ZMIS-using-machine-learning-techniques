@@ -43,3 +43,75 @@ jobs:
           python-version: "3.12"
       - name: Compile all backend modules
         run: python -m compileall -q backend/app backend/app.py
+
+  screenshots:
+    name: Screenshots of every page
+    needs: [flutter, backend]
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    services:
+      postgres:
+        image: postgis/postgis:15-3.3
+        env:
+          POSTGRES_DB: zmis_db
+          POSTGRES_USER: zmis_user
+          POSTGRES_PASSWORD: zmis_password   # throwaway CI container, same as docker-compose.yml
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U zmis_user"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+    env:
+      DB_HOST: localhost
+      DB_PORT: 5432
+      DB_NAME: zmis_db
+      DB_USER: zmis_user
+      DB_PASSWORD: zmis_password
+      DEMO_PASSWORD: DemoPass123
+      FLASK_ENV: development
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Train the models, seed sample data and start the API
+        working-directory: backend
+        run: |
+          pip install -r requirements.txt
+          python retrain_models.py
+          python seed_demo.py
+          nohup python app.py > /tmp/api.log 2>&1 &
+          sleep 6
+          curl --fail http://localhost:5000/health
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Build the web app against the local API
+        working-directory: "Zambia Mining Intelligence System"
+        run: |
+          flutter pub get
+          flutter build web --release --dart-define=API_BASE_URL=http://localhost:5000
+
+      - name: Screenshot every page
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8080 --directory "Zambia Mining Intelligence System/build/web" &
+          sleep 2
+          mkdir -p docs/screenshots
+          node tool/screenshots.mjs http://localhost:8080 docs/screenshots | tee docs/screenshots/_run_log.txt
+          tail -40 /tmp/api.log >> docs/screenshots/_run_log.txt
+
+      - name: Commit refreshed screenshots
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots
+          git diff --cached --quiet || (git commit -m "Update app screenshots [skip ci]" && git pull --rebase && git push)

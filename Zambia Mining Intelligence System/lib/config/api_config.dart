@@ -10,7 +10,11 @@ class ApiConfig {
 
   // IMPORTANT: Update this based on where you're testing:
   // Using ngrok URL for public access
-  static const String baseUrl = 'https://nonrealistic-felicia-ethnohistorical.ngrok-free.dev';
+  // Override at build time: flutter build web --dart-define=API_BASE_URL=http://localhost:5000
+  static const String baseUrl = String.fromEnvironment(
+    'API_BASE_URL',
+    defaultValue: 'https://nonrealistic-felicia-ethnohistorical.ngrok-free.dev',
+  );
 
   // API version prefix
   static const String apiPrefix = '/api';
