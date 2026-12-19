@@ -27,7 +27,7 @@ class GlassPanel extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(radius),
-        boxShadow: [BoxShadow(color: edge.withAlpha(40), blurRadius: 24, spreadRadius: -6)],
+        boxShadow: [BoxShadow(color: edge.withAlpha(AppColors.isDark ? 40 : 34), blurRadius: 24, spreadRadius: -6)],
       ),
       child: ClipRRect(
         borderRadius: BorderRadius.circular(radius),
@@ -40,10 +40,9 @@ class GlassPanel extends StatelessWidget {
               gradient: LinearGradient(
                 begin: Alignment.topLeft,
                 end: Alignment.bottomRight,
-                colors: [
-                  (tint ?? const Color(0xFF16224A)).withAlpha(170),
-                  const Color(0xFF0A1028).withAlpha(150),
-                ],
+                colors: AppColors.isDark
+                    ? [(tint ?? const Color(0xFF16224A)).withAlpha(170), const Color(0xFF0A1028).withAlpha(150)]
+                    : [Colors.white.withAlpha(225), (tint ?? const Color(0xFFEAF1FF)).withAlpha(190)],
               ),
               border: Border.all(color: edge.withAlpha(70), width: 1),
             ),
@@ -76,10 +75,11 @@ class NeonText extends StatelessWidget {
 
 /// Icon inside a glowing ring.
 class GlowIcon extends StatelessWidget {
-  const GlowIcon(this.icon, {super.key, this.color = AppColors.accent, this.size = 22, this.box = 44});
+  const GlowIcon(this.icon, {super.key, Color? color, this.size = 22, this.box = 44}) : _color = color;
 
   final IconData icon;
-  final Color color;
+  final Color? _color;
+  Color get color => _color ?? AppColors.accent;
   final double size;
   final double box;
 
@@ -101,10 +101,11 @@ class GlowIcon extends StatelessWidget {
 
 /// Small uppercase label used above sections, e.g. "SYSTEM STATUS".
 class HudLabel extends StatelessWidget {
-  const HudLabel(this.text, {super.key, this.color = AppColors.accent});
+  const HudLabel(this.text, {super.key, Color? color}) : _color = color;
 
   final String text;
-  final Color color;
+  final Color? _color;
+  Color get color => _color ?? AppColors.accent;
 
   @override
   Widget build(BuildContext context) {

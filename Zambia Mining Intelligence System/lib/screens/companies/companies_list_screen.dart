@@ -217,7 +217,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
       color: AppColors.card,
       child: Row(
         children: [
-          const Text(
+          Text(
             'Status:',
             style: TextStyle(
               fontSize: 14,
@@ -269,7 +269,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const Icon(
+            Icon(
               Icons.error_outline,
               size: 64,
               color: AppColors.error,
@@ -277,7 +277,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
             const SizedBox(height: 16),
             Text(
               'Error Loading Companies',
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
                 color: AppColors.textPrimary,
@@ -287,7 +287,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
             Text(
               message,
               textAlign: TextAlign.center,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 14,
                 color: AppColors.textSecondary,
               ),
@@ -321,7 +321,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
               color: AppColors.textHint,
             ),
             const SizedBox(height: 16),
-            const Text(
+            Text(
               'No Companies Found',
               style: TextStyle(
                 fontSize: 18,
@@ -335,7 +335,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
                   ? 'Try adjusting your search or filters'
                   : 'No companies have been added yet',
               textAlign: TextAlign.center,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 14,
                 color: AppColors.textSecondary,
               ),

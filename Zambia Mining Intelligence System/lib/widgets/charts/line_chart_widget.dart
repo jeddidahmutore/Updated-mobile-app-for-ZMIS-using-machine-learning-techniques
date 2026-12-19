@@ -36,7 +36,7 @@ class RevenueLineChart extends StatelessWidget {
           children: [
             Text(
               title,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.bold,
                 color: AppColors.textPrimary,
@@ -119,7 +119,7 @@ class RevenueLineChart extends StatelessWidget {
                 padding: const EdgeInsets.only(top: 8),
                 child: Text(
                   data[index].label,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 10,
                     color: AppColors.textSecondary,
                   ),
@@ -137,7 +137,7 @@ class RevenueLineChart extends StatelessWidget {
           getTitlesWidget: (value, meta) {
             return Text(
               _formatYValue(value),
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 10,
                 color: AppColors.textSecondary,
               ),

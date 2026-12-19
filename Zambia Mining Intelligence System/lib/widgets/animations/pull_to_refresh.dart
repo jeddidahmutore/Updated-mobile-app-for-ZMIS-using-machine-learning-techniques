@@ -7,15 +7,16 @@ class MiningRefreshIndicator extends StatelessWidget {
   final Widget child;
   final Future<void> Function() onRefresh;
   final Color color;
-  final Color backgroundColor;
+  final Color? _backgroundColor;
+  Color get backgroundColor => _backgroundColor ?? AppColors.surface;
 
   const MiningRefreshIndicator({
     super.key,
     required this.child,
     required this.onRefresh,
     this.color = AppColors.primary,
-    this.backgroundColor = AppColors.surface,
-  });
+    Color? backgroundColor,
+  }) : _backgroundColor = backgroundColor;
 
   @override
   Widget build(BuildContext context) {

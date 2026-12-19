@@ -8,20 +8,20 @@ import '../constants/app_colors.dart';
 class AppTheme {
   static const Color primaryColor = AppColors.primary;
   static const Color secondaryColor = AppColors.secondary;
-  static const Color successColor = AppColors.success;
-  static const Color warningColor = AppColors.warning;
-  static const Color errorColor = AppColors.error;
-  static const Color infoColor = AppColors.info;
-  static const Color backgroundColor = AppColors.background;
-  static const Color surfaceColor = AppColors.surface;
-  static const Color cardColor = AppColors.card;
-  static const Color textPrimary = AppColors.textPrimary;
-  static const Color textSecondary = AppColors.textSecondary;
-  static const Color textHint = AppColors.textHint;
-  static const Color adminColor = AppColors.adminColor;
-  static const Color regulatorColor = AppColors.regulatorColor;
-  static const Color analystColor = AppColors.analystColor;
-  static const Color inspectorColor = AppColors.inspectorColor;
+  static final Color successColor = AppColors.success;
+  static final Color warningColor = AppColors.warning;
+  static final Color errorColor = AppColors.error;
+  static final Color infoColor = AppColors.info;
+  static final Color backgroundColor = AppColors.background;
+  static final Color surfaceColor = AppColors.surface;
+  static final Color cardColor = AppColors.card;
+  static final Color textPrimary = AppColors.textPrimary;
+  static final Color textSecondary = AppColors.textSecondary;
+  static final Color textHint = AppColors.textHint;
+  static final Color adminColor = AppColors.adminColor;
+  static final Color regulatorColor = AppColors.regulatorColor;
+  static final Color analystColor = AppColors.analystColor;
+  static final Color inspectorColor = AppColors.inspectorColor;
 
   static OutlineInputBorder _border(Color c, [double w = 1]) => OutlineInputBorder(
         borderRadius: BorderRadius.circular(14),
@@ -29,7 +29,9 @@ class AppTheme {
       );
 
   static ThemeData _build() {
-    final base = ThemeData(useMaterial3: true, brightness: Brightness.dark);
+    final dark = AppColors.isDark;
+    final b = dark ? Brightness.dark : Brightness.light;
+    final base = ThemeData(useMaterial3: true, brightness: b);
     final body = GoogleFonts.spaceGroteskTextTheme(base.textTheme).apply(
       bodyColor: AppColors.textPrimary,
       displayColor: AppColors.textPrimary,
@@ -37,18 +39,20 @@ class AppTheme {
     final display = GoogleFonts.orbitronTextTheme(base.textTheme).apply(displayColor: AppColors.textPrimary);
 
     return base.copyWith(
-      brightness: Brightness.dark,
+      brightness: b,
       primaryColor: AppColors.primary,
       scaffoldBackgroundColor: Colors.transparent,
       canvasColor: AppColors.surface,
-      colorScheme: const ColorScheme.dark(
+      colorScheme: ColorScheme(
+        brightness: b,
         primary: AppColors.primary,
+        onPrimary: Colors.white,
         secondary: AppColors.accent,
+        onSecondary: dark ? const Color(0xFF02101A) : Colors.white,
         tertiary: AppColors.accentViolet,
         error: AppColors.error,
+        onError: Colors.white,
         surface: AppColors.surface,
-        onPrimary: Colors.white,
-        onSecondary: Color(0xFF02101A),
         onSurface: AppColors.textPrimary,
         outline: AppColors.border,
       ),
@@ -65,8 +69,8 @@ class AppTheme {
         elevation: 0,
         scrolledUnderElevation: 0,
         centerTitle: true,
-        iconTheme: const IconThemeData(color: AppColors.accent),
-        actionsIconTheme: const IconThemeData(color: AppColors.accent),
+        iconTheme: IconThemeData(color: AppColors.accent),
+        actionsIconTheme: IconThemeData(color: AppColors.accent),
         titleTextStyle: GoogleFonts.orbitron(
           color: AppColors.textPrimary,
           fontSize: 17,
@@ -81,7 +85,7 @@ class AppTheme {
         shadowColor: AppColors.accent.withAlpha(60),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(18),
-          side: const BorderSide(color: AppColors.border),
+          side: BorderSide(color: AppColors.border),
         ),
       ),
       elevatedButtonTheme: ElevatedButtonThemeData(
@@ -97,7 +101,7 @@ class AppTheme {
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: OutlinedButton.styleFrom(
           foregroundColor: AppColors.accent,
-          side: const BorderSide(color: AppColors.borderStrong),
+          side: BorderSide(color: AppColors.borderStrong),
           padding: const EdgeInsets.symmetric(horizontal: 28, vertical: 16),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
         ),
@@ -119,24 +123,24 @@ class AppTheme {
         errorBorder: _border(AppColors.error),
         focusedErrorBorder: _border(AppColors.error, 1.6),
         contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
-        hintStyle: const TextStyle(color: AppColors.textHint),
-        labelStyle: const TextStyle(color: AppColors.textSecondary),
+        hintStyle: TextStyle(color: AppColors.textHint),
+        labelStyle: TextStyle(color: AppColors.textSecondary),
         prefixIconColor: AppColors.accent,
         suffixIconColor: AppColors.textSecondary,
       ),
       chipTheme: base.chipTheme.copyWith(
         backgroundColor: AppColors.surfaceAlt,
         selectedColor: AppColors.accent.withAlpha(50),
-        side: const BorderSide(color: AppColors.border),
-        labelStyle: const TextStyle(color: AppColors.textPrimary),
+        side: BorderSide(color: AppColors.border),
+        labelStyle: TextStyle(color: AppColors.textPrimary),
         checkmarkColor: AppColors.accent,
       ),
-      dialogTheme: const DialogThemeData(backgroundColor: AppColors.surface, surfaceTintColor: Colors.transparent),
-      bottomSheetTheme: const BottomSheetThemeData(backgroundColor: AppColors.surface, surfaceTintColor: Colors.transparent),
-      drawerTheme: const DrawerThemeData(backgroundColor: Color(0xF0070C1F), surfaceTintColor: Colors.transparent),
-      popupMenuTheme: const PopupMenuThemeData(color: AppColors.surface, surfaceTintColor: Colors.transparent),
+      dialogTheme: DialogThemeData(backgroundColor: AppColors.surface, surfaceTintColor: Colors.transparent),
+      bottomSheetTheme: BottomSheetThemeData(backgroundColor: AppColors.surface, surfaceTintColor: Colors.transparent),
+      drawerTheme: DrawerThemeData(backgroundColor: dark ? const Color(0xF0070C1F) : const Color(0xF7F5F8FF), surfaceTintColor: Colors.transparent),
+      popupMenuTheme: PopupMenuThemeData(color: AppColors.surface, surfaceTintColor: Colors.transparent),
       snackBarTheme: const SnackBarThemeData(behavior: SnackBarBehavior.floating),
-      tabBarTheme: const TabBarThemeData(
+      tabBarTheme: TabBarThemeData(
         labelColor: AppColors.accent,
         unselectedLabelColor: AppColors.textSecondary,
         indicatorColor: AppColors.accent,
@@ -146,16 +150,26 @@ class AppTheme {
         thumbColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? AppColors.accent : AppColors.textSecondary),
         trackColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? AppColors.accent.withAlpha(70) : AppColors.surfaceAlt),
       ),
-      listTileTheme: const ListTileThemeData(iconColor: AppColors.accent, textColor: AppColors.textPrimary),
-      iconTheme: const IconThemeData(color: AppColors.textPrimary, size: 22),
-      dividerTheme: const DividerThemeData(color: AppColors.border, thickness: 1),
-      progressIndicatorTheme: const ProgressIndicatorThemeData(color: AppColors.accent),
+      listTileTheme: ListTileThemeData(iconColor: AppColors.accent, textColor: AppColors.textPrimary),
+      iconTheme: IconThemeData(color: AppColors.textPrimary, size: 22),
+      dividerTheme: DividerThemeData(color: AppColors.border, thickness: 1),
+      progressIndicatorTheme: ProgressIndicatorThemeData(color: AppColors.accent),
     );
   }
 
-  /// The 2050 interface is dark by design; both modes use it.
-  static final ThemeData lightTheme = _build();
-  static final ThemeData darkTheme = lightTheme;
+  static ThemeData _buildFor(bool dark) {
+    final previous = AppColors.isDark;
+    AppColors.isDark = dark;
+    final theme = _build();
+    AppColors.isDark = previous;
+    return theme;
+  }
+
+  /// 2050 light: bright frosted glass with deep navy text.
+  static final ThemeData lightTheme = _buildFor(false);
+
+  /// 2050 dark: deep space control room with neon accents.
+  static final ThemeData darkTheme = _buildFor(true);
 
   static Color getRoleColor(String role) => AppColors.getRoleColor(role);
   static Color getStatusColor(String status) => AppColors.getStatusColor(status);

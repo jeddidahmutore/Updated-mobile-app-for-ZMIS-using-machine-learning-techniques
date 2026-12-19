@@ -106,7 +106,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
 
     if (_selectedCompany == null) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
+        SnackBar(
           content: Text('Please select a company'),
           backgroundColor: AppColors.error,
         ),
@@ -192,11 +192,11 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text('✓ Successfully uploaded: $successCount reports',
-                          style: const TextStyle(color: AppColors.success)),
+                          style: TextStyle(color: AppColors.success)),
                       if (errorCount > 0) ...[
                         const SizedBox(height: 8),
                         Text('✗ Failed: $errorCount reports',
-                            style: const TextStyle(color: AppColors.error)),
+                            style: TextStyle(color: AppColors.error)),
                         if (errors != null && errors.isNotEmpty) ...[
                           const SizedBox(height: 16),
                           const Text('Errors:',
@@ -300,7 +300,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
                         style: TextStyle(fontSize: 13),
                       ),
                       const SizedBox(height: 8),
-                      const Text(
+                      Text(
                         'company_id, report_date, mineral_type, quantity_produced, unit, market_price',
                         style: TextStyle(
                           fontSize: 11,
@@ -324,7 +324,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
 
               const SizedBox(height: 24),
 
-              const Row(
+              Row(
                 children: [
                   Expanded(child: Divider()),
                   Padding(
@@ -496,7 +496,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text(
+            Text(
               'Company',
               style: TextStyle(
                 fontSize: 14,
@@ -548,7 +548,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
               },
             ),
             if (provider.isLoading && activeCompanies.isEmpty)
-              const Padding(
+              Padding(
                 padding: EdgeInsets.only(top: 8),
                 child: Text(
                   'Loading companies...',
@@ -573,7 +573,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
       children: [
         Text(
           label,
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 14,
             fontWeight: FontWeight.w600,
             color: AppColors.textPrimary,
@@ -619,7 +619,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
+        Text(
           'Report Date',
           style: TextStyle(
             fontSize: 14,
@@ -643,7 +643,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
                 const SizedBox(width: 12),
                 Text(
                   DateFormat('MMMM dd, yyyy').format(_selectedDate),
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 14,
                     color: AppColors.textPrimary,
                   ),
@@ -672,7 +672,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
               children: [
                 Icon(Icons.calculate, color: AppColors.success, size: 20),
                 const SizedBox(width: 8),
-                const Text(
+                Text(
                   'Royalty Calculation',
                   style: TextStyle(
                     fontSize: 16,
@@ -710,7 +710,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
                   Icon(Icons.info_outline,
                       size: 16, color: AppColors.info.withAlpha(204)),
                   const SizedBox(width: 8),
-                  const Expanded(
+                  Expanded(
                     child: Text(
                       'Royalty is automatically calculated at 6% of total production value',
                       style: TextStyle(

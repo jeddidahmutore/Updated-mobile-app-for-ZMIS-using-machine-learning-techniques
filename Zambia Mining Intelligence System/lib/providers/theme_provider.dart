@@ -4,7 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// Theme Provider
 /// Manages dark/light theme switching and persists user preference
 class ThemeProvider extends ChangeNotifier {
-  bool _isDarkMode = false;
+  bool _isDarkMode = true; // the 2050 dark look is the default
   bool _isInitialized = false;
 
   bool get isDarkMode => _isDarkMode;
@@ -15,7 +15,7 @@ class ThemeProvider extends ChangeNotifier {
   /// Initialize theme from saved preferences
   Future<void> loadThemePreference() async {
     final prefs = await SharedPreferences.getInstance();
-    _isDarkMode = prefs.getBool('dark_mode') ?? false;
+    _isDarkMode = prefs.getBool('dark_mode') ?? true;
     _isInitialized = true;
     notifyListeners();
   }

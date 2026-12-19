@@ -173,7 +173,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text(
+                  Text(
                     'ML Fraud Detection Model',
                     style: TextStyle(
                       fontSize: 16,
@@ -204,7 +204,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text(
+          Text(
             'Enter Report Data for Analysis',
             style: TextStyle(
               fontSize: 18,
@@ -361,7 +361,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
+        Text(
           'Mineral Type',
           style: TextStyle(
             fontSize: 14,
@@ -373,7 +373,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
         DropdownButtonFormField<String>(
           value: _selectedMineralType,
           decoration: InputDecoration(
-            prefixIcon: const Icon(Icons.diamond, color: AppColors.warning),
+            prefixIcon: Icon(Icons.diamond, color: AppColors.warning),
             filled: true,
             fillColor: AppColors.surfaceAlt,
             border: OutlineInputBorder(
@@ -415,7 +415,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
+        Text(
           'Fraud Analysis Results',
           style: TextStyle(
             fontSize: 18,
@@ -502,7 +502,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                   children: [
                     Icon(Icons.recommend, color: _getRiskColor(riskLevel)),
                     const SizedBox(width: 8),
-                    const Text(
+                    Text(
                       'Recommendation',
                       style: TextStyle(
                         fontSize: 16,
@@ -515,7 +515,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                 const SizedBox(height: 12),
                 Text(
                   fraudAnalysis?['recommendation'] ?? 'Review manually',
-                  style: const TextStyle(fontSize: 14, color: AppColors.textPrimary),
+                  style: TextStyle(fontSize: 14, color: AppColors.textPrimary),
                 ),
               ],
             ),
@@ -539,7 +539,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                   children: [
                     Icon(Icons.flag, color: AppColors.warning),
                     const SizedBox(width: 8),
-                    const Text(
+                    Text(
                       'Risk Factors',
                       style: TextStyle(
                         fontSize: 16,
@@ -558,7 +558,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                     child: Row(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        const Icon(
+                        Icon(
                           Icons.arrow_right,
                           size: 20,
                           color: AppColors.textSecondary,
@@ -567,7 +567,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                         Expanded(
                           child: Text(
                             factor.toString(),
-                            style: const TextStyle(
+                            style: TextStyle(
                               fontSize: 14,
                               color: AppColors.textPrimary,
                             ),
@@ -600,7 +600,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                     children: [
                       Icon(Icons.account_balance, color: AppColors.info),
                       const SizedBox(width: 8),
-                      const Text(
+                      Text(
                         'Royalty Analysis',
                         style: TextStyle(
                           fontSize: 16,
@@ -655,7 +655,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                   children: [
                     Icon(Icons.info_outline, color: AppColors.info, size: 20),
                     const SizedBox(width: 8),
-                    const Text(
+                    Text(
                       'Model Information',
                       style: TextStyle(
                         fontSize: 16,
@@ -690,7 +690,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
         children: [
           Text(
             label,
-            style: const TextStyle(fontSize: 14, color: AppColors.textSecondary),
+            style: TextStyle(fontSize: 14, color: AppColors.textSecondary),
           ),
           Text(
             value,

@@ -205,7 +205,7 @@ class DashboardHome extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: 8),
-                      const Text(
+                      Text(
                         'Authentication flow is working perfectly.\nYou are now logged in!',
                         textAlign: TextAlign.center,
                         style: TextStyle(
@@ -214,7 +214,7 @@ class DashboardHome extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: 16),
-                      const Text(
+                      Text(
                         'Next: Phase 4 - Role-Based Dashboards',
                         textAlign: TextAlign.center,
                         style: TextStyle(
@@ -254,14 +254,14 @@ class DashboardHome extends StatelessWidget {
             children: [
               Text(
                 label,
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 12,
                   color: AppColors.textSecondary,
                 ),
               ),
               Text(
                 value,
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 14,
                   fontWeight: FontWeight.w600,
                   color: AppColors.textPrimary,

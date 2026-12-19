@@ -129,7 +129,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                     const SizedBox(height: 16),
 
                     // Title
-                    const Text(
+                    Text(
                       'Create Account',
                       style: TextStyle(
                         fontSize: 28,
@@ -141,7 +141,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                     const SizedBox(height: 8),
 
                     // Subtitle
-                    const Text(
+                    Text(
                       'Join ZMIS',
                       style: TextStyle(
                         fontSize: 16,
@@ -200,7 +200,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                     Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        const Text(
+                        Text(
                           'Role',
                           style: TextStyle(
                             fontSize: 14,
@@ -317,7 +317,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                     Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        const Text(
+                        Text(
                           "Already have an account? ",
                           style: TextStyle(color: AppColors.textSecondary),
                         ),

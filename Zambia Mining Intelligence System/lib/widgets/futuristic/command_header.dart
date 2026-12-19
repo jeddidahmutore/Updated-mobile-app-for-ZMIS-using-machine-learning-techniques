@@ -34,7 +34,7 @@ class CommandHeader extends StatelessWidget {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text('Welcome back,', style: GoogleFonts.spaceGrotesk(color: AppColors.textSecondary, fontSize: 13)),
               NeonText(name,
-                  colors: [Colors.white, color],
+                  colors: [AppColors.textStrong, color],
                   style: GoogleFonts.orbitron(fontSize: 21, fontWeight: FontWeight.w800, letterSpacing: 0.6)),
             ]),
           ),
@@ -42,8 +42,8 @@ class CommandHeader extends StatelessWidget {
         const SizedBox(height: 14),
         Wrap(spacing: 8, runSpacing: 8, children: [
           _Chip(role, color),
-          const _Chip('Systems online', AppColors.success, pulse: true),
-          const _Chip('AI engines: 2 active', AppColors.accent),
+          _Chip('Systems online', AppColors.success, pulse: true),
+          _Chip('AI engines: 2 active', AppColors.accent),
         ]),
       ]),
     );

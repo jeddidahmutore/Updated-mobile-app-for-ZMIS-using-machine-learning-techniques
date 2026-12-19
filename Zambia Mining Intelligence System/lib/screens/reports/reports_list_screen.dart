@@ -318,7 +318,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
       children: [
         Text(
           '$label:',
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 12,
             fontWeight: FontWeight.w500,
             color: AppColors.textPrimary,
@@ -401,13 +401,13 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const Icon(
+            Icon(
               Icons.error_outline,
               size: 64,
               color: AppColors.error,
             ),
             const SizedBox(height: 16),
-            const Text(
+            Text(
               'Error Loading Reports',
               style: TextStyle(
                 fontSize: 18,
@@ -419,7 +419,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
             Text(
               message,
               textAlign: TextAlign.center,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 14,
                 color: AppColors.textSecondary,
               ),
@@ -453,7 +453,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
               color: AppColors.textHint,
             ),
             const SizedBox(height: 16),
-            const Text(
+            Text(
               'No Reports Found',
               style: TextStyle(
                 fontSize: 18,
@@ -470,7 +470,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
                   ? 'Try adjusting your search or filters'
                   : 'No production reports have been submitted yet',
               textAlign: TextAlign.center,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 14,
                 color: AppColors.textSecondary,
               ),

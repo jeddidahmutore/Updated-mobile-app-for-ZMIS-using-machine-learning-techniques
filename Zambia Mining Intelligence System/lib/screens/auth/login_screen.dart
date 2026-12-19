@@ -108,7 +108,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     const SizedBox(height: 6),
                     Text(
                       'Welcome Back',
-                      style: GoogleFonts.orbitron(fontSize: 22, fontWeight: FontWeight.w700, color: Colors.white),
+                      style: GoogleFonts.orbitron(fontSize: 22, fontWeight: FontWeight.w700, color: AppColors.textStrong),
                     ),
                     const SizedBox(height: 20),
 
@@ -210,7 +210,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        const Text(
+                        Text(
                           "Don't have an account? ",
                           style: TextStyle(color: AppColors.textSecondary),
                         ),
@@ -231,7 +231,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       alignment: WrapAlignment.center,
                       spacing: 14,
                       runSpacing: 8,
-                      children: const [
+                      children: [
                         _StatusDot('Encrypted session', AppColors.success),
                         _StatusDot('AI fraud engine online', AppColors.accent),
                         _StatusDot('Live data link', AppColors.accentViolet),

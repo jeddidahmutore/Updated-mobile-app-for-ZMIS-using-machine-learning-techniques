@@ -38,7 +38,7 @@ class ReportCard extends StatelessWidget {
                   Expanded(
                     child: Text(
                       report.companyName,
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.bold,
                         color: AppColors.textPrimary,
@@ -219,7 +219,7 @@ class ReportCard extends StatelessWidget {
               ),
               Text(
                 value,
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 12,
                   fontWeight: FontWeight.w600,
                   color: AppColors.textPrimary,

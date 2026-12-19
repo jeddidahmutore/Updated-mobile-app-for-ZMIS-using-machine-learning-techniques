@@ -257,7 +257,8 @@ class AnimatedCounter extends StatelessWidget {
 class AnimatedProgress extends StatelessWidget {
   final double value;
   final Color color;
-  final Color backgroundColor;
+  final Color? _backgroundColor;
+  Color get backgroundColor => _backgroundColor ?? AppColors.textSecondary;
   final double height;
   final Duration duration;
   final BorderRadius? borderRadius;
@@ -266,11 +267,11 @@ class AnimatedProgress extends StatelessWidget {
     super.key,
     required this.value,
     this.color = Colors.blue,
-    this.backgroundColor = AppColors.textSecondary,
+    Color? backgroundColor,
     this.height = 8,
     this.duration = const Duration(milliseconds: 800),
     this.borderRadius,
-  });
+  }) : _backgroundColor = backgroundColor;
 
   @override
   Widget build(BuildContext context) {

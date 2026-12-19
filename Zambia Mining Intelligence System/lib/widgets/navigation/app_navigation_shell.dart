@@ -158,8 +158,8 @@ class _AppNavigationShellState extends State<AppNavigationShell> {
           // Logout at bottom
           const Divider(height: 1),
           ListTile(
-            leading: const Icon(Icons.logout, color: AppColors.error),
-            title: const Text(
+            leading: Icon(Icons.logout, color: AppColors.error),
+            title: Text(
               'Logout',
               style: TextStyle(color: AppColors.error),
             ),

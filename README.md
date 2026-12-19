@@ -60,6 +60,18 @@ Captured automatically by CI from the Flutter web build running against the Flas
   </tr>
 </table>
 
+The app has a dark theme (above, the default) and a light theme, switched with Dark Mode in Settings:
+
+<table>
+  <tr>
+    <td align="center" width="20%"><img src="docs/screenshots/26_light_login.png" width="160"><br><sub><b>Login</b></sub></td>
+    <td align="center" width="20%"><img src="docs/screenshots/27_light_admin_dashboard.png" width="160"><br><sub><b>Admin dashboard</b></sub></td>
+    <td align="center" width="20%"><img src="docs/screenshots/28_light_companies.png" width="160"><br><sub><b>Companies</b></sub></td>
+    <td align="center" width="20%"><img src="docs/screenshots/29_light_analytics.png" width="160"><br><sub><b>Analytics</b></sub></td>
+    <td align="center" width="20%"><img src="docs/screenshots/30_light_settings.png" width="160"><br><sub><b>Settings</b></sub></td>
+  </tr>
+</table>
+
 ### Fraud model evaluation
 
 The charts below are produced by the VAT refund fraud detection module (`backend/predictive_analytics/ZRA Tax Refund NEW`).

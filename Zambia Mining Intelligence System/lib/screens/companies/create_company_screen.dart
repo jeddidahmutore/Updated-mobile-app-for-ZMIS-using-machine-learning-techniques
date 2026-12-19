@@ -66,7 +66,7 @@ class _CreateCompanyScreenState extends State<CreateCompanyScreen> {
 
     if (success) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
+        SnackBar(
           content: Text('Company created successfully'),
           backgroundColor: AppColors.success,
         ),
@@ -235,7 +235,7 @@ class _CreateCompanyScreenState extends State<CreateCompanyScreen> {
           borderSide: const BorderSide(color: AppColors.primary, width: 2),
         ),
       ),
-      items: const [
+      items: [
         DropdownMenuItem(
           value: 'active',
           child: Row(

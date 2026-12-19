@@ -63,25 +63,25 @@ class _SplashScreenState extends State<SplashScreen> {
                   const SizedBox(height: 40),
 
                   // App Name
-                  const Text(
+                  Text(
                     'ZMIS',
                     style: TextStyle(
                       fontSize: 40,
                       fontWeight: FontWeight.bold,
-                      color: Colors.white,
+                      color: AppColors.textStrong,
                       letterSpacing: 2,
                     ),
                   ),
                   const SizedBox(height: 8),
 
                   // Subtitle
-                  const Padding(
+                  Padding(
                     padding: EdgeInsets.symmetric(horizontal: 24),
                     child: Text(
                       'Zambia Mining Intelligence System',
                       style: TextStyle(
                         fontSize: 16,
-                        color: Colors.white70,
+                        color: AppColors.textSecondary,
                         letterSpacing: 0.5,
                       ),
                       textAlign: TextAlign.center,
@@ -90,18 +90,18 @@ class _SplashScreenState extends State<SplashScreen> {
                   const SizedBox(height: 60),
 
                   // Loading Indicator
-                  const LoadingIndicator(
+                  LoadingIndicator(
                     message: 'Loading...',
-                    color: Colors.white,
+                    color: AppColors.accent,
                   ),
                   const SizedBox(height: 40),
 
                   // Version
-                  const Text(
+                  Text(
                     'Version 1.0.0',
                     style: TextStyle(
                       fontSize: 12,
-                      color: Colors.white54,
+                      color: AppColors.textHint,
                     ),
                   ),
                 ],

@@ -275,7 +275,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
         child: Container(
           height: 300,
           padding: const EdgeInsets.all(16),
-          child: const Center(
+          child: Center(
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -305,7 +305,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
         child: Container(
           height: 300,
           padding: const EdgeInsets.all(16),
-          child: const Center(
+          child: Center(
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -334,7 +334,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
         child: Container(
           height: 300,
           padding: const EdgeInsets.all(16),
-          child: const Center(
+          child: Center(
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -368,7 +368,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
         child: Container(
           height: 300,
           padding: const EdgeInsets.all(16),
-          child: const Center(
+          child: Center(
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -397,7 +397,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
         child: Container(
           height: 300,
           padding: const EdgeInsets.all(16),
-          child: const Center(
+          child: Center(
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -427,7 +427,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
         child: Container(
           height: 300,
           padding: const EdgeInsets.all(16),
-          child: const Center(
+          child: Center(
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -463,7 +463,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
         const SizedBox(height: 4),
         Text(
           title,
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 12,
             color: AppColors.textSecondary,
           ),
@@ -537,7 +537,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             },
           ),
           ListTile(
-            leading: const Icon(Icons.assessment, color: AppColors.success),
+            leading: Icon(Icons.assessment, color: AppColors.success),
             title: const Text('Analytics & Reports'),
             subtitle: const Text('View graphs and reports'),
             onTap: () {
@@ -547,7 +547,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
           ),
           const Divider(),
           ListTile(
-            leading: const Icon(Icons.manage_accounts, color: AppColors.error),
+            leading: Icon(Icons.manage_accounts, color: AppColors.error),
             title: const Text('User Management'),
             subtitle: const Text('Manage users and reset passwords'),
             onTap: () {
@@ -615,7 +615,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
                 ),
                 Text(
                   subtitle,
-                  style: const TextStyle(
+                  style: TextStyle(
                     color: AppColors.textSecondary,
                     fontSize: 12,
                   ),
@@ -625,7 +625,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
           ),
           Text(
             time,
-            style: const TextStyle(
+            style: TextStyle(
               color: AppColors.textSecondary,
               fontSize: 11,
             ),

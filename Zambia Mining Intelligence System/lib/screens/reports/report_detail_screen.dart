@@ -26,7 +26,7 @@ class ReportDetailScreen extends StatelessWidget {
               icon: const Icon(Icons.more_vert),
               onSelected: (value) => _handleAction(context, report, value),
               itemBuilder: (context) => [
-                const PopupMenuItem(
+                PopupMenuItem(
                   value: 'approve',
                   child: Row(
                     children: [
@@ -36,7 +36,7 @@ class ReportDetailScreen extends StatelessWidget {
                     ],
                   ),
                 ),
-                const PopupMenuItem(
+                PopupMenuItem(
                   value: 'reject',
                   child: Row(
                     children: [
@@ -335,7 +335,7 @@ class ReportDetailScreen extends StatelessWidget {
               children: [
                 Icon(Icons.calculate, color: AppColors.success, size: 20),
                 const SizedBox(width: 8),
-                const Text(
+                Text(
                   'Royalty Calculation',
                   style: TextStyle(
                     fontSize: 16,
@@ -400,7 +400,7 @@ class ReportDetailScreen extends StatelessWidget {
           padding: const EdgeInsets.all(8),
           child: Text(
             report.notes!,
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 14,
               color: AppColors.textPrimary,
               height: 1.5,
@@ -478,7 +478,7 @@ class ReportDetailScreen extends StatelessWidget {
                 const SizedBox(width: 8),
                 Text(
                   title,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.bold,
                     color: AppColors.textPrimary,
@@ -518,7 +518,7 @@ class ReportDetailScreen extends StatelessWidget {
               children: [
                 Text(
                   label,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 12,
                     fontWeight: FontWeight.w500,
                     color: AppColors.textSecondary,
@@ -580,7 +580,7 @@ class ReportDetailScreen extends StatelessWidget {
               color: AppColors.textHint,
             ),
             const SizedBox(height: 16),
-            const Text(
+            Text(
               'Report Not Found',
               style: TextStyle(
                 fontSize: 18,

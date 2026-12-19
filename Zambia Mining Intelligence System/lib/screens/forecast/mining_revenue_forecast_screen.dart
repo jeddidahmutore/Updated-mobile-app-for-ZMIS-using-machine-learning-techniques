@@ -181,7 +181,7 @@ class _MiningRevenueForecastScreenState
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text(
+                  Text(
                     'Economic Forecasting Engine',
                     style: TextStyle(
                       fontSize: 16,
@@ -212,7 +212,7 @@ class _MiningRevenueForecastScreenState
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text(
+          Text(
             'Forecast Parameters',
             style: TextStyle(
               fontSize: 18,
@@ -296,7 +296,7 @@ class _MiningRevenueForecastScreenState
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
+        Text(
           'Mineral Type',
           style: TextStyle(
             fontSize: 14,
@@ -308,7 +308,7 @@ class _MiningRevenueForecastScreenState
         DropdownButtonFormField<String>(
           value: _selectedMineralType,
           decoration: InputDecoration(
-            prefixIcon: const Icon(Icons.diamond, color: AppColors.info),
+            prefixIcon: Icon(Icons.diamond, color: AppColors.info),
             filled: true,
             fillColor: AppColors.surfaceAlt,
             border: OutlineInputBorder(
@@ -338,7 +338,7 @@ class _MiningRevenueForecastScreenState
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
+        Text(
           'Scenario',
           style: TextStyle(
             fontSize: 14,
@@ -351,7 +351,7 @@ class _MiningRevenueForecastScreenState
           value: _selectedScenario,
           decoration: InputDecoration(
             prefixIcon:
-                const Icon(Icons.show_chart, color: AppColors.info),
+                Icon(Icons.show_chart, color: AppColors.info),
             filled: true,
             fillColor: AppColors.surfaceAlt,
             border: OutlineInputBorder(
@@ -386,7 +386,7 @@ class _MiningRevenueForecastScreenState
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            const Text(
+            Text(
               'Forecast Period',
               style: TextStyle(
                 fontSize: 14,
@@ -402,7 +402,7 @@ class _MiningRevenueForecastScreenState
               ),
               child: Text(
                 '$_forecastPeriod months',
-                style: const TextStyle(
+                style: TextStyle(
                   fontWeight: FontWeight.bold,
                   color: AppColors.info,
                 ),
@@ -498,7 +498,7 @@ class _MiningRevenueForecastScreenState
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
+        Text(
           'Forecast Results',
           style: TextStyle(
             fontSize: 18,
@@ -538,7 +538,7 @@ class _MiningRevenueForecastScreenState
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
+        Text(
           'Multi-Scenario Comparison',
           style: TextStyle(
             fontSize: 18,
@@ -584,14 +584,14 @@ class _MiningRevenueForecastScreenState
           children: [
             Icon(Icons.analytics, size: 48, color: AppColors.info),
             const SizedBox(height: 12),
-            const Text(
+            Text(
               'Total Projected Revenue',
               style: TextStyle(fontSize: 14, color: AppColors.textSecondary),
             ),
             const SizedBox(height: 8),
             Text(
               '\$${_formatCurrency(forecast.totalProjectedRevenue)}',
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 32,
                 fontWeight: FontWeight.bold,
                 color: AppColors.info,
@@ -707,7 +707,7 @@ class _MiningRevenueForecastScreenState
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text(
+            Text(
               'Revenue Projection',
               style: TextStyle(
                 fontSize: 16,
@@ -741,7 +741,7 @@ class _MiningRevenueForecastScreenState
                         getTitlesWidget: (value, meta) {
                           return Text(
                             'M${value.toInt()}',
-                            style: const TextStyle(
+                            style: TextStyle(
                               fontSize: 10,
                               color: AppColors.textSecondary,
                             ),
@@ -756,7 +756,7 @@ class _MiningRevenueForecastScreenState
                         getTitlesWidget: (value, meta) {
                           return Text(
                             _formatShortCurrency(value),
-                            style: const TextStyle(
+                            style: TextStyle(
                               fontSize: 10,
                               color: AppColors.textSecondary,
                             ),
@@ -873,7 +873,7 @@ class _MiningRevenueForecastScreenState
               children: [
                 Icon(Icons.public, color: AppColors.info, size: 20),
                 const SizedBox(width: 8),
-                const Text(
+                Text(
                   'Economic Indicators',
                   style: TextStyle(
                     fontSize: 16,
@@ -934,12 +934,12 @@ class _MiningRevenueForecastScreenState
           Expanded(
             child: Text(
               label,
-              style: const TextStyle(fontSize: 14, color: AppColors.textSecondary),
+              style: TextStyle(fontSize: 14, color: AppColors.textSecondary),
             ),
           ),
           Text(
             value,
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 14,
               fontWeight: FontWeight.w600,
               color: AppColors.textPrimary,
@@ -959,7 +959,7 @@ class _MiningRevenueForecastScreenState
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text(
+            Text(
               'Monthly Breakdown',
               style: TextStyle(
                 fontSize: 16,
@@ -981,7 +981,7 @@ class _MiningRevenueForecastScreenState
                       backgroundColor: AppColors.info.withAlpha(26),
                       child: Text(
                         '${point.month}',
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontSize: 12,
                           color: AppColors.info,
                           fontWeight: FontWeight.bold,
@@ -994,7 +994,7 @@ class _MiningRevenueForecastScreenState
                     ),
                     trailing: Text(
                       '\$${_formatCurrency(point.revenue)}',
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontWeight: FontWeight.bold,
                         color: AppColors.info,
                       ),
@@ -1018,7 +1018,7 @@ class _MiningRevenueForecastScreenState
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text(
+            Text(
               'Scenario Comparison',
               style: TextStyle(
                 fontSize: 16,
@@ -1111,7 +1111,7 @@ class _MiningRevenueForecastScreenState
         const SizedBox(height: 4),
         Text(
           value,
-          style: const TextStyle(
+          style: TextStyle(
             fontSize: 16,
             fontWeight: FontWeight.bold,
             color: AppColors.textPrimary,

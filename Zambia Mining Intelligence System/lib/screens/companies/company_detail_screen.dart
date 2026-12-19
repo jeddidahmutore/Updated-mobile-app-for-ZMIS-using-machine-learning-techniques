@@ -239,7 +239,7 @@ class CompanyDetailScreen extends StatelessWidget {
                 const SizedBox(width: 8),
                 Text(
                   title,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.bold,
                     color: AppColors.textPrimary,
@@ -278,7 +278,7 @@ class CompanyDetailScreen extends StatelessWidget {
               children: [
                 Text(
                   label,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 12,
                     fontWeight: FontWeight.w500,
                     color: AppColors.textSecondary,
@@ -287,7 +287,7 @@ class CompanyDetailScreen extends StatelessWidget {
                 const SizedBox(height: 4),
                 Text(
                   value,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 14,
                     color: AppColors.textPrimary,
                   ),
@@ -309,13 +309,13 @@ class CompanyDetailScreen extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const Icon(
+            Icon(
               Icons.error_outline,
               size: 64,
               color: AppColors.error,
             ),
             const SizedBox(height: 16),
-            const Text(
+            Text(
               'Error Loading Company',
               style: TextStyle(
                 fontSize: 18,
@@ -327,7 +327,7 @@ class CompanyDetailScreen extends StatelessWidget {
             Text(
               message,
               textAlign: TextAlign.center,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 14,
                 color: AppColors.textSecondary,
               ),
@@ -361,7 +361,7 @@ class CompanyDetailScreen extends StatelessWidget {
               color: AppColors.textHint,
             ),
             const SizedBox(height: 16),
-            const Text(
+            Text(
               'Company Not Found',
               style: TextStyle(
                 fontSize: 18,

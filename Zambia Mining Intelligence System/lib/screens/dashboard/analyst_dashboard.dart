@@ -390,7 +390,7 @@ class _AnalystDashboardState extends State<AnalystDashboard> {
             },
           ),
           ListTile(
-            leading: const Icon(Icons.assessment, color: AppColors.success),
+            leading: Icon(Icons.assessment, color: AppColors.success),
             title: const Text('Analytics & Reports'),
             subtitle: const Text('View graphs and reports'),
             onTap: () {

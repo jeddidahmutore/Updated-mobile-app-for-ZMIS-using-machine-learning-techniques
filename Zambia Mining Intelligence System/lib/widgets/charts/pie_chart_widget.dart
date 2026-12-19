@@ -43,7 +43,7 @@ class _MineralPieChartState extends State<MineralPieChart> {
           children: [
             Text(
               widget.title,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.bold,
                 color: AppColors.textPrimary,
@@ -138,7 +138,7 @@ class _MineralPieChartState extends State<MineralPieChart> {
           fontSize: fontSize,
           fontWeight: FontWeight.bold,
           color: Colors.white,
-          shadows: const [
+          shadows: [
             Shadow(
               color: AppColors.textHint,
               blurRadius: 2,

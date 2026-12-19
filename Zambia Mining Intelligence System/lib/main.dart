@@ -11,6 +11,7 @@ import 'providers/forecast_provider.dart';
 import 'providers/theme_provider.dart';
 import 'utils/logger.dart';
 import 'widgets/futuristic/cosmic_background.dart';
+import 'constants/app_colors.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -52,10 +53,28 @@ class MyApp extends StatelessWidget {
             initialRoute: AppRoutes.splash,
             onGenerateRoute: AppRoutes.generateRoute,
             routes: AppRoutes.getRoutes(),
-            builder: (context, child) => CosmicBackground(child: child),
+            builder: (context, child) {
+              // Neutral and status colours are runtime getters that follow the theme,
+              // so when the mode changes every widget is rebuilt once.
+              final dark = Theme.of(context).brightness == Brightness.dark;
+              if (AppColors.isDark != dark) {
+                AppColors.isDark = dark;
+                WidgetsBinding.instance.addPostFrameCallback((_) => _rebuildAll(context));
+              }
+              return CosmicBackground(child: child);
+            },
           );
         },
       ),
     );
   }
+}
+
+void _rebuildAll(BuildContext context) {
+  void rebuild(Element el) {
+    el.markNeedsBuild();
+    el.visitChildren(rebuild);
+  }
+
+  if (context.mounted) (context as Element).visitChildren(rebuild);
 }

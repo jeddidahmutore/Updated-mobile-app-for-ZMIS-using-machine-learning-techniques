@@ -81,8 +81,8 @@ class StatsCard extends StatelessWidget {
                 style: GoogleFonts.orbitron(
                   fontSize: 24,
                   fontWeight: FontWeight.w800,
-                  color: Colors.white,
-                  shadows: [Shadow(color: c, blurRadius: 14)],
+                  color: AppColors.textStrong,
+                  shadows: [Shadow(color: c.withAlpha(AppColors.isDark ? 255 : 90), blurRadius: 14)],
                 ),
                 maxLines: 1,
               ),

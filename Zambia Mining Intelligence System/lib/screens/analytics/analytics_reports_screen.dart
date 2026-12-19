@@ -392,7 +392,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                   ),
                   child: Text(
                     change,
-                    style: const TextStyle(
+                    style: TextStyle(
                       color: AppColors.success,
                       fontSize: 12,
                       fontWeight: FontWeight.bold,
@@ -404,7 +404,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
             const SizedBox(height: 8),
             Text(
               title,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 12,
                 color: AppColors.textSecondary,
               ),
@@ -435,7 +435,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
             padding: const EdgeInsets.all(16),
             child: Row(
               children: [
-                const Icon(Icons.warning_amber, color: AppColors.error, size: 40),
+                Icon(Icons.warning_amber, color: AppColors.error, size: 40),
                 const SizedBox(width: 16),
                 Expanded(
                   child: Column(
@@ -520,7 +520,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 300,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -563,7 +563,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 250,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -595,7 +595,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 250,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -637,7 +637,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 300,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -664,7 +664,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 300,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -707,7 +707,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 300,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -735,7 +735,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 300,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -778,7 +778,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 300,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -810,7 +810,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 300,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -853,7 +853,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 300,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -904,7 +904,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 250,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -983,7 +983,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           return Card(
             child: Container(
               height: 250,
-              child: const Center(
+              child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -1047,7 +1047,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                         color: AppColors.success.withAlpha(26),
                         borderRadius: BorderRadius.circular(12),
                       ),
-                      child: const Text(
+                      child: Text(
                         'Complete',
                         style: TextStyle(color: AppColors.success, fontSize: 12),
                       ),
@@ -1113,7 +1113,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
   void _exportReport() {
     // TODO: Implement PDF export
     ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(
+      SnackBar(
         content: Text('PDF export feature coming soon'),
         backgroundColor: AppColors.info,
       ),

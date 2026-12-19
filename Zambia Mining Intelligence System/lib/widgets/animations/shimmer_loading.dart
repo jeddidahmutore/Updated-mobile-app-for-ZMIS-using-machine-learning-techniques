@@ -141,7 +141,7 @@ class ShimmerListItem extends StatelessWidget {
               Container(
                 width: 48,
                 height: 48,
-                decoration: const BoxDecoration(
+                decoration: BoxDecoration(
                   color: AppColors.card,
                   shape: BoxShape.circle,
                 ),
@@ -304,7 +304,7 @@ class ShimmerProfile extends StatelessWidget {
           Container(
             width: 100,
             height: 100,
-            decoration: const BoxDecoration(
+            decoration: BoxDecoration(
               color: AppColors.card,
               shape: BoxShape.circle,
             ),

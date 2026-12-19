@@ -59,7 +59,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
     if (!mounted) return;
     ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(
+      SnackBar(
         content: Text('Settings saved successfully'),
         backgroundColor: AppColors.success,
       ),
@@ -117,7 +117,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               if (!mounted) return;
               Navigator.pop(context);
               ScaffoldMessenger.of(context).showSnackBar(
-                const SnackBar(
+                SnackBar(
                   content: Text('Settings reset to defaults'),
                   backgroundColor: AppColors.info,
                 ),
@@ -207,7 +207,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     onChanged: (value) {
                       setState(() => _notificationsEnabled = value);
                     },
-                    secondary: const Icon(
+                    secondary: Icon(
                       Icons.notifications_active,
                       color: AppColors.info,
                     ),
@@ -234,7 +234,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     onChanged: (value) {
                       setState(() => _autoRefresh = value);
                     },
-                    secondary: const Icon(
+                    secondary: Icon(
                       Icons.refresh,
                       color: AppColors.success,
                     ),
@@ -242,7 +242,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   if (_autoRefresh) ...[
                     const Divider(height: 1),
                     ListTile(
-                      leading: const Icon(
+                      leading: Icon(
                         Icons.timer,
                         color: AppColors.warning,
                       ),
@@ -391,7 +391,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ),
                   const Divider(height: 1),
                   ListTile(
-                    leading: const Icon(Icons.build, color: AppColors.info),
+                    leading: Icon(Icons.build, color: AppColors.info),
                     title: const Text('Build Number'),
                     trailing: const Text(
                       '1',
@@ -401,7 +401,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   const Divider(height: 1),
                   ListTile(
                     leading:
-                        const Icon(Icons.flutter_dash, color: AppColors.success),
+                        Icon(Icons.flutter_dash, color: AppColors.success),
                     title: const Text('Framework'),
                     trailing: const Text(
                       'Flutter',

@@ -162,7 +162,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text(
+                  Text(
                     'ML Revenue Prediction Model',
                     style: TextStyle(
                       fontSize: 16,
@@ -193,7 +193,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text(
+          Text(
             'Enter Prediction Parameters',
             style: TextStyle(
               fontSize: 18,
@@ -311,7 +311,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
+        Text(
           'Mineral Type',
           style: TextStyle(
             fontSize: 14,
@@ -360,7 +360,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
+        Text(
           'Prediction Results',
           style: TextStyle(
             fontSize: 18,
@@ -383,14 +383,14 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
               children: [
                 Icon(Icons.trending_up, size: 48, color: AppColors.success),
                 const SizedBox(height: 12),
-                const Text(
+                Text(
                   'Predicted Total Revenue',
                   style: TextStyle(fontSize: 14, color: AppColors.textSecondary),
                 ),
                 const SizedBox(height: 8),
                 Text(
                   '\$${_formatCurrency(prediction?['total_revenue_usd'] ?? 0)}',
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 32,
                     fontWeight: FontWeight.bold,
                     color: AppColors.success,
@@ -419,7 +419,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text(
+                Text(
                   'Breakdown',
                   style: TextStyle(
                     fontSize: 16,
@@ -469,7 +469,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
                   children: [
                     Icon(Icons.info_outline, color: AppColors.info, size: 20),
                     const SizedBox(width: 8),
-                    const Text(
+                    Text(
                       'Model Information',
                       style: TextStyle(
                         fontSize: 16,
@@ -507,11 +507,11 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
         children: [
           Text(
             label,
-            style: const TextStyle(fontSize: 14, color: AppColors.textSecondary),
+            style: TextStyle(fontSize: 14, color: AppColors.textSecondary),
           ),
           Text(
             value,
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 14,
               fontWeight: FontWeight.w600,
               color: AppColors.textPrimary,

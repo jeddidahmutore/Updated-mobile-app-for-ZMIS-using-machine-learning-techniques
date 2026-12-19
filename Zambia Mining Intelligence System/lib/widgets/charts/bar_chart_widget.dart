@@ -36,7 +36,7 @@ class ProductionBarChart extends StatelessWidget {
           children: [
             Text(
               title,
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.bold,
                 color: AppColors.textPrimary,
@@ -118,7 +118,7 @@ class ProductionBarChart extends StatelessWidget {
                   quarterTurns: data.length > 5 ? 1 : 0,
                   child: Text(
                     _truncateLabel(data[index].label),
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 10,
                       color: AppColors.textSecondary,
                     ),
@@ -138,7 +138,7 @@ class ProductionBarChart extends StatelessWidget {
           getTitlesWidget: (value, meta) {
             return Text(
               _formatValue(value),
-              style: const TextStyle(
+              style: TextStyle(
                 fontSize: 10,
                 color: AppColors.textSecondary,
               ),

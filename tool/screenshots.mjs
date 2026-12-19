@@ -249,4 +249,21 @@ for (const [role, n] of [["regulator", 23], ["analyst", 24], ["inspector", 25]])
   });
 }
 
+// Light theme: the same app with the Dark Mode switch turned off
+await step("light theme", async () => {
+  const ctx = await phone();
+  await ctx.addInitScript(() => localStorage.setItem("flutter.dark_mode", "false"));
+  const p = await login(ctx, "demo.admin@zmis.test", "26_light_login");
+  await shot(p, "27_light_admin_dashboard");
+  await go(p, "/companies");
+  await shot(p, "28_light_companies");
+  await go(p, "/analytics/reports");
+  await wait(1500);
+  await tap(p, /^Revenue/);
+  await shot(p, "29_light_analytics");
+  await go(p, "/settings");
+  await shot(p, "30_light_settings");
+  await ctx.close();
+});
+
 await browser.close();

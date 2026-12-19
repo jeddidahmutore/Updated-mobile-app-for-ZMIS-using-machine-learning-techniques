@@ -14,19 +14,22 @@ class CosmicBackground extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final dark = AppColors.isDark;
     return Stack(
       fit: StackFit.expand,
       children: [
-        const DecoratedBox(
+        DecoratedBox(
           decoration: BoxDecoration(
             gradient: LinearGradient(
               begin: Alignment.topCenter,
               end: Alignment.bottomCenter,
-              colors: [Color(0xFF070B1F), AppColors.background, AppColors.backgroundDeep],
+              colors: dark
+                  ? const [Color(0xFF070B1F), Color(0xFF050816), Color(0xFF02040C)]
+                  : const [Color(0xFFF9FBFF), Color(0xFFEFF3FC), Color(0xFFE3E9F7)],
             ),
           ),
         ),
-        const RepaintBoundary(child: CustomPaint(painter: _CosmosPainter())),
+        RepaintBoundary(child: CustomPaint(painter: _CosmosPainter(dark))),
         if (child != null) child!,
       ],
     );
@@ -34,7 +37,8 @@ class CosmicBackground extends StatelessWidget {
 }
 
 class _CosmosPainter extends CustomPainter {
-  const _CosmosPainter();
+  const _CosmosPainter(this.dark);
+  final bool dark;
 
   void _orb(Canvas canvas, Offset c, double r, Color color) {
     final paint = Paint()
@@ -47,13 +51,13 @@ class _CosmosPainter extends CustomPainter {
     final w = size.width, h = size.height;
 
     // Nebula glows
-    _orb(canvas, Offset(w * 0.05, h * 0.08), w * 0.75, const Color(0x3300E5FF));
-    _orb(canvas, Offset(w * 1.0, h * 0.35), w * 0.70, const Color(0x2E9D6BFF));
-    _orb(canvas, Offset(w * 0.3, h * 1.0), w * 0.80, const Color(0x262F7BFF));
+    _orb(canvas, Offset(w * 0.05, h * 0.08), w * 0.75, dark ? const Color(0x3300E5FF) : const Color(0x2900C8F0));
+    _orb(canvas, Offset(w * 1.0, h * 0.35), w * 0.70, dark ? const Color(0x2E9D6BFF) : const Color(0x229D6BFF));
+    _orb(canvas, Offset(w * 0.3, h * 1.0), w * 0.80, dark ? const Color(0x262F7BFF) : const Color(0x1F2F7BFF));
 
     // Perspective grid on the lower part of the screen
     final grid = Paint()
-      ..color = const Color(0x1400E5FF)
+      ..color = dark ? const Color(0x1400E5FF) : const Color(0x142F5BBF)
       ..strokeWidth = 1;
     final horizon = h * 0.62;
     for (var i = 0; i < 14; i++) {
@@ -72,11 +76,11 @@ class _CosmosPainter extends CustomPainter {
     for (var i = 0; i < 90; i++) {
       final p = Offset(rnd.nextDouble() * w, rnd.nextDouble() * h * 0.7);
       final a = 40 + rnd.nextInt(150);
-      star.color = Colors.white.withAlpha(a);
+      star.color = dark ? Colors.white.withAlpha(a) : const Color(0xFF2F5BBF).withAlpha(a ~/ 4);
       canvas.drawCircle(p, rnd.nextDouble() * 1.2 + 0.3, star);
     }
   }
 
   @override
-  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+  bool shouldRepaint(covariant _CosmosPainter oldDelegate) => oldDelegate.dark != dark;
 }

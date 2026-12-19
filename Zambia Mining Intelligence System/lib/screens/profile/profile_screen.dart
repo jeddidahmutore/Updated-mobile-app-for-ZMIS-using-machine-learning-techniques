@@ -227,7 +227,7 @@ class ProfileScreen extends StatelessWidget {
           ),
           const Divider(height: 1),
           ListTile(
-            leading: const Icon(Icons.notifications, color: AppColors.info),
+            leading: Icon(Icons.notifications, color: AppColors.info),
             title: const Text('Notifications'),
             trailing: const Icon(Icons.chevron_right),
             onTap: () {
@@ -238,7 +238,7 @@ class ProfileScreen extends StatelessWidget {
           ),
           const Divider(height: 1),
           ListTile(
-            leading: const Icon(Icons.help_outline, color: AppColors.success),
+            leading: Icon(Icons.help_outline, color: AppColors.success),
             title: const Text('Help & Support'),
             trailing: const Icon(Icons.chevron_right),
             onTap: () {
@@ -259,7 +259,7 @@ class ProfileScreen extends StatelessWidget {
       child: Column(
         children: [
           ListTile(
-            leading: const Icon(Icons.lock, color: AppColors.warning),
+            leading: Icon(Icons.lock, color: AppColors.warning),
             title: const Text('Change Password'),
             trailing: const Icon(Icons.chevron_right),
             onTap: () {
@@ -268,7 +268,7 @@ class ProfileScreen extends StatelessWidget {
           ),
           const Divider(height: 1),
           ListTile(
-            leading: const Icon(Icons.security, color: AppColors.error),
+            leading: Icon(Icons.security, color: AppColors.error),
             title: const Text('Two-Factor Authentication'),
             trailing: Switch(
               value: false,
@@ -292,9 +292,9 @@ class ProfileScreen extends StatelessWidget {
           ),
           const Divider(height: 1),
           ListTile(
-            leading: const Icon(Icons.delete_forever, color: AppColors.error),
-            title: const Text('Delete Account', style: TextStyle(color: AppColors.error)),
-            trailing: const Icon(Icons.chevron_right, color: AppColors.error),
+            leading: Icon(Icons.delete_forever, color: AppColors.error),
+            title: Text('Delete Account', style: TextStyle(color: AppColors.error)),
+            trailing: Icon(Icons.chevron_right, color: AppColors.error),
             onTap: () => _showDeleteAccountDialog(context),
           ),
         ],
@@ -307,7 +307,7 @@ class ProfileScreen extends StatelessWidget {
       context: context,
       builder: (BuildContext dialogContext) {
         return AlertDialog(
-          title: const Row(
+          title: Row(
             children: [
               Icon(Icons.warning_amber_rounded, color: AppColors.error, size: 28),
               SizedBox(width: 12),
@@ -407,7 +407,7 @@ class ProfileScreen extends StatelessWidget {
                   await _deleteAccount(context);
                 } else {
                   ScaffoldMessenger.of(context).showSnackBar(
-                    const SnackBar(
+                    SnackBar(
                       content: Text('Please type DELETE exactly to confirm'),
                       backgroundColor: AppColors.warning,
                     ),
@@ -466,7 +466,7 @@ class ProfileScreen extends StatelessWidget {
       );
 
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
+        SnackBar(
           content: Text('Account deleted successfully'),
           backgroundColor: AppColors.success,
         ),
