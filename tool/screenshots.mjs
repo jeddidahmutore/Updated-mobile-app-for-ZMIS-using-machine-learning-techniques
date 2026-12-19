@@ -39,11 +39,33 @@ async function tap(page, pattern) {
   return false;
 }
 
-async function type(page, label, value) {
-  const candidates = [page.getByRole("textbox", { name: label }), page.getByLabel(label)];
+async function dumpInputs(page, tag) {
+  const info = await page.evaluate(() =>
+    [...document.querySelectorAll("input, textarea, [role=textbox]")].map((e) =>
+      [e.tagName, e.getAttribute("aria-label"), e.getAttribute("placeholder"), e.type, e.closest("[aria-label]")?.getAttribute("aria-label")].join("|"),
+    ),
+  );
+  console.log(`inputs at ${tag}:`, JSON.stringify(info));
+  const labels = await page.evaluate(() =>
+    [...document.querySelectorAll("flt-semantics [aria-label], flt-semantics span, flt-semantics [role]")]
+      .slice(0, 60)
+      .map((e) => `${e.getAttribute("role") || e.tagName}:${(e.getAttribute("aria-label") || e.textContent || "").slice(0, 40)}`),
+  );
+  console.log(`semantics at ${tag}:`, JSON.stringify(labels));
+}
+
+// Types into the n-th text field when no field matches the label.
+async function type(page, label, value, index) {
+  const candidates = [
+    page.getByRole("textbox", { name: label }),
+    page.getByLabel(label),
+    page.locator("flt-semantics").filter({ hasText: label }).locator("input, textarea"),
+  ];
+  if (index !== undefined) candidates.push(page.locator("input, textarea").nth(index));
   for (const c of candidates) {
     if ((await c.count()) > 0) {
       await c.first().click({ force: true });
+      await c.first().focus().catch(() => {});
       await wait(300);
       await page.keyboard.press("Control+A");
       await page.keyboard.type(value, { delay: 15 });
@@ -70,9 +92,12 @@ async function login(context, email, loginShot) {
   await page.goto(base, { waitUntil: "networkidle" });
   await wait(5000);
   await enableSemantics(page);
-  if (loginShot) await shot(page, loginShot);
-  await type(page, /Email or Username/, email);
-  await type(page, /Password/, password);
+  if (loginShot) {
+    await shot(page, loginShot);
+    await dumpInputs(page, "login");
+  }
+  await type(page, /Email or Username/, email, 0);
+  await type(page, /Password/, password, 1);
   await tap(page, /^Login$/);
   await wait(4000);
   await enableSemantics(page);
@@ -118,6 +143,7 @@ await step("drawer", async () => {
 await step("companies", async () => {
   await go(page, "/companies");
   await shot(page, "05_companies");
+  await dumpInputs(page, "companies");
   await tap(page, /Copperbelt Ridge Mining/);
   await shot(page, "06_company_detail");
 });
@@ -142,9 +168,10 @@ await step("create report", async () => {
 
 await step("revenue prediction", async () => {
   await go(page, "/predictions/revenue");
-  await type(page, /Company Name/, "Copperbelt Ridge Mining Ltd");
-  await type(page, /Quantity Produced/, "3200");
-  await type(page, /Market Price/, "9100");
+  await dumpInputs(page, "revenue");
+  await type(page, /Company Name/, "Copperbelt Ridge Mining Ltd", 0);
+  await type(page, /Quantity Produced/, "3200", 1);
+  await type(page, /Market Price/, "9100", 2);
   await shot(page, "11_revenue_prediction_form");
   await tap(page, /Run Prediction/);
   await wait(2500);
@@ -153,12 +180,12 @@ await step("revenue prediction", async () => {
 
 await step("fraud detection", async () => {
   await go(page, "/predictions/fraud");
-  await type(page, /Company Name/, "Solwezi Cobalt Ltd");
-  await type(page, /Quantity Produced/, "180");
-  await type(page, /Market Price/, "36000");
-  await type(page, /Total Value/, "6480000");
-  await type(page, /Expected Royalty/, "518400");
-  await type(page, /Actual Royalty/, "310000");
+  await type(page, /Company Name/, "Solwezi Cobalt Ltd", 0);
+  await type(page, /Quantity Produced/, "180", 1);
+  await type(page, /Market Price/, "36000", 2);
+  await type(page, /Total Value/, "6480000", 3);
+  await type(page, /Expected Royalty/, "518400", 4);
+  await type(page, /Actual Royalty/, "310000", 5);
   await tap(page, /Analyze for Fraud/);
   await wait(2500);
   await shot(page, "13_fraud_detection_result");
