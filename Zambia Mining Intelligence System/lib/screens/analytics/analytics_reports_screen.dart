@@ -56,7 +56,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
           controller: _tabController,
           indicatorColor: AppColors.accent,
           labelColor: AppColors.accent,
-          unselectedLabelColor: Colors.white70,
+          unselectedLabelColor: AppColors.textSecondary,
           tabs: const [
             Tab(icon: Icon(Icons.attach_money), text: 'Royalties'),
             Tab(icon: Icon(Icons.trending_up), text: 'Revenue'),
