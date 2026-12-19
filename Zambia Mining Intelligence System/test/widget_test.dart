@@ -1,34 +1,30 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
+// Smoke tests for ZMIS pure logic that runs without the backend.
 
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:zmis/main.dart';
-import 'package:zmis/providers/theme_provider.dart';
+import 'package:zmis/constants/roles.dart';
+import 'package:zmis/utils/validators.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Create ThemeProvider instance for testing
-    final themeProvider = ThemeProvider();
+  group('Validators', () {
+    test('email rejects empty and malformed input', () {
+      expect(Validators.email(''), isNotNull);
+      expect(Validators.email('not-an-email'), isNotNull);
+      expect(Validators.email('inspector@zmis.gov.zm'), isNull);
+    });
 
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(MyApp(themeProvider: themeProvider));
+    test('password requires at least 8 characters', () {
+      expect(Validators.password('short'), isNotNull);
+      expect(Validators.password('longenough'), isNull);
+    });
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+    test('confirm password must match', () {
+      expect(Validators.confirmPassword('abcdefgh', 'abcdefgi'), isNotNull);
+      expect(Validators.confirmPassword('abcdefgh', 'abcdefgh'), isNull);
+    });
+  });
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
-
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+  test('all four dashboard roles are defined', () {
+    expect(UserRoles.allRoles, ['admin', 'regulator', 'analyst', 'inspector']);
   });
 }

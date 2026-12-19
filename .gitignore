@@ -1,1 +1,19 @@
+# Trained model binaries (regenerate with the training scripts)
 *.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Local tools and secrets
+ngrok.exe
+*credentials*.txt
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
