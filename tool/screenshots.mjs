@@ -54,27 +54,29 @@ async function dumpInputs(page, tag) {
   console.log(`semantics at ${tag}:`, JSON.stringify(labels));
 }
 
-// Types into the n-th text field when no field matches the label.
+// Focuses the text field whose accessibility label is `label` (falls back to the
+// n-th field on the page), then types `value` into it.
 async function type(page, label, value, index) {
-  const candidates = [
-    page.getByRole("textbox", { name: label }),
-    page.getByLabel(label),
-    page.locator("flt-semantics").filter({ hasText: label }).locator("input, textarea"),
-  ];
-  if (index !== undefined) candidates.push(page.locator("input, textarea").nth(index));
-  for (const c of candidates) {
-    if ((await c.count()) > 0) {
-      await c.first().click({ force: true });
-      await c.first().focus().catch(() => {});
-      await wait(300);
-      await page.keyboard.press("Control+A");
-      await page.keyboard.type(value, { delay: 15 });
-      await wait(300);
-      return true;
-    }
+  let field = page.locator(`input[aria-label="${label}"], textarea[aria-label="${label}"]`);
+  if ((await field.count()) === 0 && index !== undefined) field = page.locator("input, textarea").nth(index);
+  if ((await field.count()) === 0) {
+    console.log("field not found:", label);
+    return false;
   }
-  console.log("field not found:", label);
-  return false;
+  field = field.first();
+  await field.click({ force: true });
+  await wait(400);
+  let focused = await field.evaluate((el) => document.activeElement === el);
+  if (!focused) {
+    await field.focus();
+    await wait(400);
+    focused = await field.evaluate((el) => document.activeElement === el);
+  }
+  await page.keyboard.press("Control+A");
+  await page.keyboard.type(value, { delay: 20 });
+  await wait(400);
+  console.log(`typed into "${label}" focused=${focused}`);
+  return true;
 }
 
 // Pushes a named route the same way a deep link would.
@@ -96,11 +98,12 @@ async function login(context, email, loginShot) {
     await shot(page, loginShot);
     await dumpInputs(page, "login");
   }
-  await type(page, /Email or Username/, email, 0);
-  await type(page, /Password/, password, 1);
+  await type(page, "Enter your email or username", email, 0);
+  await type(page, "Enter your password", password, 1);
   await tap(page, /^Login$/);
   await wait(4000);
   await enableSemantics(page);
+  console.log("after login url:", page.url());
   return page;
 }
 
@@ -134,7 +137,7 @@ const page = await login(adminCtx, "demo.admin@zmis.test", "01_login");
 await step("admin dashboard", async () => shot(page, "03_admin_dashboard"));
 
 await step("drawer", async () => {
-  await tap(page, /Open navigation menu/);
+  (await tap(page, /Open navigation menu/)) || (await page.mouse.click(28, 28), await wait(1500));
   await shot(page, "04_navigation_drawer");
   await page.keyboard.press("Escape");
   await wait(800);
@@ -169,9 +172,9 @@ await step("create report", async () => {
 await step("revenue prediction", async () => {
   await go(page, "/predictions/revenue");
   await dumpInputs(page, "revenue");
-  await type(page, /Company Name/, "Copperbelt Ridge Mining Ltd", 0);
-  await type(page, /Quantity Produced/, "3200", 1);
-  await type(page, /Market Price/, "9100", 2);
+  await type(page, "e.g., Kansanshi Mining", "Copperbelt Ridge Mining Ltd", 0);
+  await type(page, "e.g., 250.5", "3200", 1);
+  await type(page, "e.g., 8500", "9100", 2);
   await shot(page, "11_revenue_prediction_form");
   await tap(page, /Run Prediction/);
   await wait(2500);
@@ -180,54 +183,55 @@ await step("revenue prediction", async () => {
 
 await step("fraud detection", async () => {
   await go(page, "/predictions/fraud");
-  await type(page, /Company Name/, "Solwezi Cobalt Ltd", 0);
-  await type(page, /Quantity Produced/, "180", 1);
-  await type(page, /Market Price/, "36000", 2);
-  await type(page, /Total Value/, "6480000", 3);
-  await type(page, /Expected Royalty/, "518400", 4);
-  await type(page, /Actual Royalty/, "310000", 5);
+  await dumpInputs(page, "fraud");
+  await type(page, "e.g., Kansanshi Mining", "Solwezi Cobalt Ltd", 0);
+  await type(page, "e.g., 120.5", "180", 1);
+  await type(page, "e.g., 8500", "36000", 2);
+  await type(page, "Enter amount paid", "310000", 5);
+  await wait(800);
+  await shot(page, "13_fraud_detection_form");
   await tap(page, /Analyze for Fraud/);
   await wait(2500);
-  await shot(page, "13_fraud_detection_result");
+  await shot(page, "14_fraud_detection_result");
 });
 
 await step("forecast", async () => {
   await go(page, "/forecast");
-  await shot(page, "14_forecast_form");
+  await shot(page, "15_forecast_form");
   await tap(page, /Generate|Run|Forecast/);
   await wait(3000);
-  await shot(page, "15_forecast_result");
+  await shot(page, "16_forecast_result");
 });
 
 await step("analytics", async () => {
   await go(page, "/analytics/reports");
   await wait(1500);
-  await shot(page, "16_analytics_royalties");
+  await shot(page, "17_analytics_royalties");
   await tap(page, /^Revenue/);
-  await shot(page, "17_analytics_revenue");
+  await shot(page, "18_analytics_revenue");
   await tap(page, /^Fraud Detection/);
-  await shot(page, "18_analytics_fraud");
+  await shot(page, "19_analytics_fraud");
 });
 
 await step("users", async () => {
   await go(page, "/admin/users");
-  await shot(page, "19_user_management");
+  await shot(page, "20_user_management");
 });
 
 await step("profile", async () => {
   await go(page, "/profile");
-  await shot(page, "20_profile");
+  await shot(page, "21_profile");
 });
 
 await step("settings", async () => {
   await go(page, "/settings");
-  await shot(page, "21_settings");
+  await shot(page, "22_settings");
 });
 
 await adminCtx.close();
 
 // The other three roles each get their own dashboard
-for (const [role, n] of [["regulator", 22], ["analyst", 23], ["inspector", 24]]) {
+for (const [role, n] of [["regulator", 23], ["analyst", 24], ["inspector", 25]]) {
   await step(role, async () => {
     const ctx = await phone();
     const p = await login(ctx, `demo.${role}@zmis.test`);

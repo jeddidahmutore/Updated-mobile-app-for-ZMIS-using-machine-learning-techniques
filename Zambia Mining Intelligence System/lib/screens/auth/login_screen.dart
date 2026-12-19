@@ -217,40 +217,6 @@ class _LoginScreenState extends State<LoginScreen> {
                       ],
                     ),
 
-                    // Test Credentials Hint
-                    const SizedBox(height: 24),
-                    Container(
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: AppColors.info.withAlpha(26),
-                        borderRadius: BorderRadius.circular(8),
-                        border: Border.all(color: AppColors.info.withAlpha(77)),
-                      ),
-                      child: Column(
-                        children: [
-                          Icon(Icons.info_outline, color: AppColors.info, size: 20),
-                          const SizedBox(height: 8),
-                          Text(
-                            'Test Credentials (if available)',
-                            style: TextStyle(
-                              color: AppColors.info,
-                              fontWeight: FontWeight.bold,
-                              fontSize: 12,
-                            ),
-                          ),
-                          const SizedBox(height: 4),
-                          Text(
-                            'Email: admin@zmis.gov.zm\nPassword: Admin123!',
-                            style: TextStyle(
-                              color: AppColors.info,
-                              fontSize: 11,
-                              fontFamily: 'monospace',
-                            ),
-                            textAlign: TextAlign.center,
-                          ),
-                        ],
-                      ),
-                    ),
                   ],
                 ),
               ),
