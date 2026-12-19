@@ -279,7 +279,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.show_chart, size: 48, color: AppAppColors.textSecondary),
+                Icon(Icons.show_chart, size: 48, color: AppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No revenue trend data available'),
               ],
@@ -309,7 +309,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
+                Icon(Icons.info_outline, size: 48, color: AppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No revenue data recorded yet'),
               ],
@@ -338,7 +338,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.bar_chart, size: 48, color: AppAppColors.textSecondary),
+                Icon(Icons.bar_chart, size: 48, color: AppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No company production data available'),
               ],
@@ -372,7 +372,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
+                Icon(Icons.info_outline, size: 48, color: AppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No company production recorded yet'),
               ],
@@ -401,7 +401,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.pie_chart, size: 48, color: AppAppColors.textSecondary),
+                Icon(Icons.pie_chart, size: 48, color: AppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No mineral distribution data available'),
               ],
@@ -431,7 +431,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
+                Icon(Icons.info_outline, size: 48, color: AppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No mineral distribution recorded yet'),
               ],

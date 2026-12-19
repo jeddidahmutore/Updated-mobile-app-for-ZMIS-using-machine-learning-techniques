@@ -169,7 +169,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                             'Role',
                             style: TextStyle(
                               fontSize: 12,
-                              color: AppAppColors.textSecondary,
+                              color: AppColors.textSecondary,
                             ),
                           ),
                           Text(
