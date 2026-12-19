@@ -79,8 +79,6 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
       appBar: AppBar(
         title: const Text('Revenue Prediction'),
         centerTitle: true,
-        backgroundColor: AppColors.primary,
-        foregroundColor: Colors.white,
         actions: [
           if (_predictionResult != null)
             IconButton(
@@ -169,7 +167,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
                     style: TextStyle(
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
-                      color: Colors.black87,
+                      color: AppColors.textPrimary,
                     ),
                   ),
                   const SizedBox(height: 4),
@@ -177,7 +175,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
                   //   'Accuracy: 99.9993% | Error: \$523',
                   //   style: TextStyle(
                   //     fontSize: 12,
-                  //     color: Colors.grey.shade700,
+                  //     color: AppColors.textSecondary,
                   //   ),
                   // ),
                 ],
@@ -200,7 +198,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
             style: TextStyle(
               fontSize: 18,
               fontWeight: FontWeight.bold,
-              color: Colors.black87,
+              color: AppColors.textPrimary,
             ),
           ),
           const SizedBox(height: 20),
@@ -318,7 +316,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
           style: TextStyle(
             fontSize: 14,
             fontWeight: FontWeight.w600,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         const SizedBox(height: 8),
@@ -327,10 +325,10 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
           decoration: InputDecoration(
             prefixIcon: const Icon(Icons.diamond, color: AppColors.primary),
             filled: true,
-            fillColor: Colors.grey[50],
+            fillColor: AppColors.surfaceAlt,
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(8),
-              borderSide: BorderSide(color: Colors.grey[300]!),
+              borderSide: BorderSide(color: AppColors.border),
             ),
             contentPadding: const EdgeInsets.symmetric(
               horizontal: 16,
@@ -367,7 +365,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
           style: TextStyle(
             fontSize: 18,
             fontWeight: FontWeight.bold,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         const SizedBox(height: 16),
@@ -387,7 +385,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
                 const SizedBox(height: 12),
                 const Text(
                   'Predicted Total Revenue',
-                  style: TextStyle(fontSize: 14, color: Colors.black54),
+                  style: TextStyle(fontSize: 14, color: AppColors.textSecondary),
                 ),
                 const SizedBox(height: 8),
                 Text(
@@ -401,7 +399,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
                 const SizedBox(height: 8),
                 Text(
                   'For ${input?['prediction_period_days'] ?? 30} days',
-                  style: TextStyle(fontSize: 12, color: Colors.grey.shade600),
+                  style: TextStyle(fontSize: 12, color: AppColors.textSecondary),
                 ),
               ],
             ),
@@ -426,7 +424,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
                   style: TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.bold,
-                    color: Colors.black87,
+                    color: AppColors.textPrimary,
                   ),
                 ),
                 const SizedBox(height: 16),
@@ -476,7 +474,7 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
                       style: TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.bold,
-                        color: Colors.black87,
+                        color: AppColors.textPrimary,
                       ),
                     ),
                   ],
@@ -509,14 +507,14 @@ class _RevenuePredictionScreenState extends State<RevenuePredictionScreen> {
         children: [
           Text(
             label,
-            style: const TextStyle(fontSize: 14, color: Colors.black54),
+            style: const TextStyle(fontSize: 14, color: AppColors.textSecondary),
           ),
           Text(
             value,
             style: const TextStyle(
               fontSize: 14,
               fontWeight: FontWeight.w600,
-              color: Colors.black87,
+              color: AppColors.textPrimary,
             ),
           ),
         ],

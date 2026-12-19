@@ -88,8 +88,6 @@ class _CreateCompanyScreenState extends State<CreateCompanyScreen> {
       appBar: AppBar(
         title: const Text('Add New Company'),
         centerTitle: true,
-        backgroundColor: AppColors.primary,
-        foregroundColor: Colors.white,
       ),
       body: Consumer<CompanyProvider>(
         builder: (context, provider, child) {
@@ -230,7 +228,7 @@ class _CreateCompanyScreenState extends State<CreateCompanyScreen> {
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(8),
-          borderSide: BorderSide(color: Colors.grey.shade300),
+          borderSide: BorderSide(color: AppColors.border),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(8),

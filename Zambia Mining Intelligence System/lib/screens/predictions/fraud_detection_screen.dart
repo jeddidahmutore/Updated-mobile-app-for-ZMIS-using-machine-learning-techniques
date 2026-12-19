@@ -105,8 +105,6 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
       appBar: AppBar(
         title: const Text('Fraud Detection'),
         centerTitle: true,
-        backgroundColor: AppColors.warning,
-        foregroundColor: Colors.white,
         actions: [
           if (_fraudResult != null)
             IconButton(
@@ -180,7 +178,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                     style: TextStyle(
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
-                      color: Colors.black87,
+                      color: AppColors.textPrimary,
                     ),
                   ),
                   const SizedBox(height: 4),
@@ -188,7 +186,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                   //   'Accuracy: 99.99% | Recall: 100%',
                   //   style: TextStyle(
                   //     fontSize: 12,
-                  //     color: Colors.grey.shade700,
+                  //     color: AppColors.textSecondary,
                   //   ),
                   // ),
                 ],
@@ -211,7 +209,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
             style: TextStyle(
               fontSize: 18,
               fontWeight: FontWeight.bold,
-              color: Colors.black87,
+              color: AppColors.textPrimary,
             ),
           ),
           const SizedBox(height: 20),
@@ -368,7 +366,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
           style: TextStyle(
             fontSize: 14,
             fontWeight: FontWeight.w600,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         const SizedBox(height: 8),
@@ -377,10 +375,10 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
           decoration: InputDecoration(
             prefixIcon: const Icon(Icons.diamond, color: AppColors.warning),
             filled: true,
-            fillColor: Colors.grey[50],
+            fillColor: AppColors.surfaceAlt,
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(8),
-              borderSide: BorderSide(color: Colors.grey[300]!),
+              borderSide: BorderSide(color: AppColors.border),
             ),
             contentPadding: const EdgeInsets.symmetric(
               horizontal: 16,
@@ -422,7 +420,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
           style: TextStyle(
             fontSize: 18,
             fontWeight: FontWeight.bold,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         const SizedBox(height: 16),
@@ -479,7 +477,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                 const SizedBox(height: 12),
                 Text(
                   'Fraud Probability: ${(fraudProbability * 100).toStringAsFixed(2)}%',
-                  style: TextStyle(fontSize: 16, color: Colors.grey.shade700),
+                  style: TextStyle(fontSize: 16, color: AppColors.textSecondary),
                 ),
               ],
             ),
@@ -509,7 +507,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                       style: TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.bold,
-                        color: Colors.black87,
+                        color: AppColors.textPrimary,
                       ),
                     ),
                   ],
@@ -517,7 +515,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                 const SizedBox(height: 12),
                 Text(
                   fraudAnalysis?['recommendation'] ?? 'Review manually',
-                  style: const TextStyle(fontSize: 14, color: Colors.black87),
+                  style: const TextStyle(fontSize: 14, color: AppColors.textPrimary),
                 ),
               ],
             ),
@@ -546,7 +544,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                       style: TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.bold,
-                        color: Colors.black87,
+                        color: AppColors.textPrimary,
                       ),
                     ),
                   ],
@@ -563,7 +561,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                         const Icon(
                           Icons.arrow_right,
                           size: 20,
-                          color: Colors.black54,
+                          color: AppColors.textSecondary,
                         ),
                         const SizedBox(width: 8),
                         Expanded(
@@ -571,7 +569,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                             factor.toString(),
                             style: const TextStyle(
                               fontSize: 14,
-                              color: Colors.black87,
+                              color: AppColors.textPrimary,
                             ),
                           ),
                         ),
@@ -607,7 +605,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                         style: TextStyle(
                           fontSize: 16,
                           fontWeight: FontWeight.bold,
-                          color: Colors.black87,
+                          color: AppColors.textPrimary,
                         ),
                       ),
                     ],
@@ -662,7 +660,7 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
                       style: TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.bold,
-                        color: Colors.black87,
+                        color: AppColors.textPrimary,
                       ),
                     ),
                   ],
@@ -692,14 +690,14 @@ class _FraudDetectionScreenState extends State<FraudDetectionScreen> {
         children: [
           Text(
             label,
-            style: const TextStyle(fontSize: 14, color: Colors.black54),
+            style: const TextStyle(fontSize: 14, color: AppColors.textSecondary),
           ),
           Text(
             value,
             style: TextStyle(
               fontSize: 14,
               fontWeight: FontWeight.w600,
-              color: valueColor ?? Colors.black87,
+              color: valueColor ?? AppColors.textPrimary,
             ),
           ),
         ],

@@ -261,8 +261,6 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
       appBar: AppBar(
         title: const Text('Create Production Report'),
         centerTitle: true,
-        backgroundColor: AppColors.primary,
-        foregroundColor: Colors.white,
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20),
@@ -307,7 +305,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
                         style: TextStyle(
                           fontSize: 11,
                           fontFamily: 'monospace',
-                          color: Colors.black87,
+                          color: AppColors.textPrimary,
                         ),
                       ),
                       const SizedBox(height: 16),
@@ -336,7 +334,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
                       style: TextStyle(
                         fontSize: 14,
                         fontWeight: FontWeight.w600,
-                        color: Colors.grey,
+                        color: AppColors.textSecondary,
                       ),
                     ),
                   ),
@@ -503,7 +501,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
               style: TextStyle(
                 fontSize: 14,
                 fontWeight: FontWeight.w600,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 8),
@@ -513,14 +511,14 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
                 hintText: 'Select company',
                 prefixIcon: const Icon(Icons.business, color: AppColors.primary),
                 filled: true,
-                fillColor: Colors.grey[50],
+                fillColor: AppColors.surfaceAlt,
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(8),
-                  borderSide: BorderSide(color: Colors.grey[300]!),
+                  borderSide: BorderSide(color: AppColors.border),
                 ),
                 enabledBorder: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(8),
-                  borderSide: BorderSide(color: Colors.grey[300]!),
+                  borderSide: BorderSide(color: AppColors.border),
                 ),
                 focusedBorder: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(8),
@@ -554,7 +552,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
                 padding: EdgeInsets.only(top: 8),
                 child: Text(
                   'Loading companies...',
-                  style: TextStyle(fontSize: 12, color: Colors.grey),
+                  style: TextStyle(fontSize: 12, color: AppColors.textSecondary),
                 ),
               ),
           ],
@@ -578,7 +576,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
           style: const TextStyle(
             fontSize: 14,
             fontWeight: FontWeight.w600,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         const SizedBox(height: 8),
@@ -587,14 +585,14 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
           decoration: InputDecoration(
             prefixIcon: icon != null ? Icon(icon, color: AppColors.primary) : null,
             filled: true,
-            fillColor: Colors.grey[50],
+            fillColor: AppColors.surfaceAlt,
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(8),
-              borderSide: BorderSide(color: Colors.grey[300]!),
+              borderSide: BorderSide(color: AppColors.border),
             ),
             enabledBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(8),
-              borderSide: BorderSide(color: Colors.grey[300]!),
+              borderSide: BorderSide(color: AppColors.border),
             ),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(8),
@@ -626,7 +624,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
           style: TextStyle(
             fontSize: 14,
             fontWeight: FontWeight.w600,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         const SizedBox(height: 8),
@@ -635,8 +633,8 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
             decoration: BoxDecoration(
-              color: Colors.grey[50],
-              border: Border.all(color: Colors.grey[300]!),
+              color: AppColors.surfaceAlt,
+              border: Border.all(color: AppColors.border),
               borderRadius: BorderRadius.circular(8),
             ),
             child: Row(
@@ -647,7 +645,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
                   DateFormat('MMMM dd, yyyy').format(_selectedDate),
                   style: const TextStyle(
                     fontSize: 14,
-                    color: Colors.black87,
+                    color: AppColors.textPrimary,
                   ),
                 ),
               ],
@@ -679,7 +677,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
                   style: TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.bold,
-                    color: Colors.black87,
+                    color: AppColors.textPrimary,
                   ),
                 ),
               ],
@@ -739,7 +737,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
           style: TextStyle(
             fontSize: isTotal ? 16 : 14,
             fontWeight: isTotal ? FontWeight.bold : FontWeight.w500,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         Text(
@@ -747,7 +745,7 @@ class _CreateReportScreenState extends State<CreateReportScreen> {
           style: TextStyle(
             fontSize: isTotal ? 18 : 14,
             fontWeight: FontWeight.bold,
-            color: isTotal ? AppColors.success : Colors.black87,
+            color: isTotal ? AppColors.success : AppColors.textPrimary,
           ),
         ),
       ],

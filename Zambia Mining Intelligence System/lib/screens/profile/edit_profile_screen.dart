@@ -99,8 +99,6 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
       appBar: AppBar(
         title: const Text('Edit Profile'),
         centerTitle: true,
-        backgroundColor: AppColors.primary,
-        foregroundColor: Colors.white,
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20),
@@ -171,7 +169,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                             'Role',
                             style: TextStyle(
                               fontSize: 12,
-                              color: AppColors.grey,
+                              color: AppAppColors.textSecondary,
                             ),
                           ),
                           Text(

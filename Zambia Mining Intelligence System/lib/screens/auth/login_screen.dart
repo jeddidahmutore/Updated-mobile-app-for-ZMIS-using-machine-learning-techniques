@@ -6,6 +6,9 @@ import '../../widgets/common/custom_text_field.dart';
 import '../../constants/app_colors.dart';
 import '../../utils/validators.dart';
 import '../../config/routes.dart';
+import 'package:google_fonts/google_fonts.dart';
+import '../../widgets/futuristic/glass.dart';
+import '../../widgets/futuristic/holo_emblem.dart';
 
 /// Login Screen
 /// User authentication via email/username and password
@@ -76,36 +79,38 @@ class _LoginScreenState extends State<LoginScreen> {
                   mainAxisAlignment: MainAxisAlignment.center,
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    // Logo/Icon
-                    Icon(
-                      Icons.diamond_outlined,
-                      size: 80,
-                      color: AppColors.primary,
+                    // Holographic emblem and title
+                    const Center(child: HoloEmblem(size: 150)),
+                    const SizedBox(height: 18),
+                    Center(
+                      child: NeonText(
+                        'ZMIS',
+                        style: GoogleFonts.orbitron(fontSize: 42, fontWeight: FontWeight.w900, letterSpacing: 10),
+                      ),
                     ),
-                    const SizedBox(height: 24),
-
-                    // Title
-                    const Text(
+                    const SizedBox(height: 6),
+                    Text(
+                      'ZAMBIA MINING INTELLIGENCE SYSTEM',
+                      style: GoogleFonts.spaceGrotesk(fontSize: 11.5, color: AppColors.textSecondary, letterSpacing: 2.6, fontWeight: FontWeight.w600),
+                      textAlign: TextAlign.center,
+                    ),
+                    const SizedBox(height: 28),
+                    GlassPanel(
+                      padding: const EdgeInsets.fromLTRB(20, 22, 20, 22),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                    Row(children: [
+                      const HudLabel('Secure access'),
+                      const Spacer(),
+                      Icon(Icons.verified_user_outlined, size: 16, color: AppColors.success.withAlpha(200)),
+                    ]),
+                    const SizedBox(height: 6),
+                    Text(
                       'Welcome Back',
-                      style: TextStyle(
-                        fontSize: 28,
-                        fontWeight: FontWeight.bold,
-                        color: Colors.black87,
-                      ),
-                      textAlign: TextAlign.center,
+                      style: GoogleFonts.orbitron(fontSize: 22, fontWeight: FontWeight.w700, color: Colors.white),
                     ),
-                    const SizedBox(height: 8),
-
-                    // Subtitle
-                    const Text(
-                      'Zambia Mining Intelligence System',
-                      style: TextStyle(
-                        fontSize: 16,
-                        color: Colors.black54,
-                      ),
-                      textAlign: TextAlign.center,
-                    ),
-                    const SizedBox(height: 40),
+                    const SizedBox(height: 20),
 
                     // Username/Email Field
                     CustomTextField(
@@ -177,21 +182,26 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                     const SizedBox(height: 16),
 
+                        ],
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+
                     // Divider
                     Row(
                       children: [
-                        Expanded(child: Divider(color: Colors.grey[300])),
+                        Expanded(child: Divider(color: AppColors.border)),
                         Padding(
                           padding: const EdgeInsets.symmetric(horizontal: 16),
                           child: Text(
                             'OR',
                             style: TextStyle(
-                              color: Colors.grey[600],
+                              color: AppColors.textSecondary,
                               fontWeight: FontWeight.w600,
                             ),
                           ),
                         ),
-                        Expanded(child: Divider(color: Colors.grey[300])),
+                        Expanded(child: Divider(color: AppColors.border)),
                       ],
                     ),
                     const SizedBox(height: 16),
@@ -202,7 +212,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       children: [
                         const Text(
                           "Don't have an account? ",
-                          style: TextStyle(color: Colors.black54),
+                          style: TextStyle(color: AppColors.textSecondary),
                         ),
                         TextButton(
                           onPressed: _navigateToRegister,
@@ -216,7 +226,17 @@ class _LoginScreenState extends State<LoginScreen> {
                         ),
                       ],
                     ),
-
+                    const SizedBox(height: 18),
+                    Wrap(
+                      alignment: WrapAlignment.center,
+                      spacing: 14,
+                      runSpacing: 8,
+                      children: const [
+                        _StatusDot('Encrypted session', AppColors.success),
+                        _StatusDot('AI fraud engine online', AppColors.accent),
+                        _StatusDot('Live data link', AppColors.accentViolet),
+                      ],
+                    ),
                   ],
                 ),
               ),
@@ -226,4 +246,17 @@ class _LoginScreenState extends State<LoginScreen> {
       ),
     );
   }
+}
+
+class _StatusDot extends StatelessWidget {
+  const _StatusDot(this.text, this.color);
+  final String text;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) => Row(mainAxisSize: MainAxisSize.min, children: [
+        Container(width: 6, height: 6, decoration: BoxDecoration(color: color, shape: BoxShape.circle, boxShadow: [BoxShadow(color: color, blurRadius: 6)])),
+        const SizedBox(width: 6),
+        Text(text, style: TextStyle(color: AppColors.textSecondary, fontSize: 11, letterSpacing: 0.6)),
+      ]);
 }

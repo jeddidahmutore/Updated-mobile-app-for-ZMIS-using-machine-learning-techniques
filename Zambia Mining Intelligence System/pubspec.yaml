@@ -58,6 +58,7 @@ dependencies:
 
   # Date & Time
   intl: ^0.18.1
+  google_fonts: ^6.2.1
 
   # Navigation
   go_router: ^12.1.1

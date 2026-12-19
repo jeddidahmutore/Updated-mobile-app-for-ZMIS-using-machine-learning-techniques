@@ -45,8 +45,6 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
       appBar: AppBar(
         title: const Text('Analytics & Reports'),
         centerTitle: true,
-        backgroundColor: AppColors.primary,
-        foregroundColor: Colors.white,
         actions: [
           IconButton(
             icon: const Icon(Icons.download),
@@ -56,8 +54,8 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
         ],
         bottom: TabBar(
           controller: _tabController,
-          indicatorColor: Colors.white,
-          labelColor: Colors.white,
+          indicatorColor: AppColors.accent,
+          labelColor: AppColors.accent,
           unselectedLabelColor: Colors.white70,
           tabs: const [
             Tab(icon: Icon(Icons.attach_money), text: 'Royalties'),
@@ -408,7 +406,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
               title,
               style: const TextStyle(
                 fontSize: 12,
-                color: AppColors.grey,
+                color: AppAppColors.textSecondary,
               ),
             ),
             const SizedBox(height: 4),
@@ -454,7 +452,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                       Text(
                         highRiskCount > 0 ? 'Requires immediate investigation' : 'No issues found',
                         style: TextStyle(
-                          color: Colors.grey[700],
+                          color: AppColors.textSecondary,
                           fontSize: 14,
                         ),
                       ),
@@ -526,7 +524,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                    Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                     SizedBox(height: 16),
                     Text('No royalties data recorded yet'),
                   ],
@@ -569,7 +567,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                    Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                     SizedBox(height: 16),
                     Text('No mineral data available'),
                   ],
@@ -601,7 +599,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                    Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                     SizedBox(height: 16),
                     Text('No royalties by mineral recorded yet'),
                   ],
@@ -643,7 +641,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                    Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                     SizedBox(height: 16),
                     Text('No company data available'),
                   ],
@@ -670,7 +668,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                    Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                     SizedBox(height: 16),
                     Text('No company royalties recorded yet'),
                   ],
@@ -713,7 +711,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                    Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                     SizedBox(height: 16),
                     Text('No revenue trend data available'),
                   ],
@@ -741,7 +739,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                    Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                     SizedBox(height: 16),
                     Text('No revenue data recorded yet'),
                   ],
@@ -784,7 +782,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                    Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                     SizedBox(height: 16),
                     Text('No mineral revenue data available'),
                   ],
@@ -816,7 +814,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                    Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                     SizedBox(height: 16),
                     Text('No revenue by mineral recorded yet'),
                   ],
@@ -859,7 +857,7 @@ class _AnalyticsReportsScreenState extends State<AnalyticsReportsScreen> with Si
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                    Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                     SizedBox(height: 16),
                     Text('No fraud detection trend data available'),
                   ],

@@ -51,9 +51,6 @@ class _AppNavigationShellState extends State<AppNavigationShell> {
       appBar: AppBar(
         title: Text(widget.title),
         centerTitle: true,
-        backgroundColor: AppColors.getRoleColor(user.role),
-        foregroundColor: Colors.white,
-        elevation: 2,
         actions: widget.actions ??
             [
               IconButton(
@@ -122,7 +119,7 @@ class _AppNavigationShellState extends State<AppNavigationShell> {
               ],
             ),
             currentAccountPicture: CircleAvatar(
-              backgroundColor: Colors.white,
+              backgroundColor: AppColors.surface,
               child: Icon(
                 _getRoleIcon(user.role),
                 color: AppColors.getRoleColor(user.role),
@@ -221,7 +218,7 @@ class _AppNavigationShellState extends State<AppNavigationShell> {
         },
         type: BottomNavigationBarType.fixed,
         selectedItemColor: AppColors.getRoleColor(role),
-        unselectedItemColor: Colors.grey,
+        unselectedItemColor: AppColors.textSecondary,
         showUnselectedLabels: true,
         elevation: 8,
         items: items.map((item) {

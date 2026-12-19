@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 import '../../constants/app_colors.dart';
 
 /// Custom Button Widget
-/// Reusable button with consistent styling
+/// Neon gradient button with a soft glow (2050 style). Outlined buttons are glass with a neon edge.
 class CustomButton extends StatelessWidget {
   final String text;
   final VoidCallback? onPressed;
@@ -25,47 +26,45 @@ class CustomButton extends StatelessWidget {
     this.textColor,
     this.icon,
     this.width,
-    this.height = 50.0,
-    this.borderRadius = 8.0,
+    this.height = 52.0,
+    this.borderRadius = 16.0,
   });
 
   @override
   Widget build(BuildContext context) {
-    final buttonColor = color ?? AppColors.primary;
-    final effectiveTextColor = textColor ?? (isOutlined ? buttonColor : Colors.white);
-
-    if (isOutlined) {
-      return SizedBox(
-        width: width,
-        height: height,
-        child: OutlinedButton(
-          onPressed: isLoading ? null : onPressed,
-          style: OutlinedButton.styleFrom(
-            foregroundColor: buttonColor,
-            side: BorderSide(color: buttonColor, width: 2),
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(borderRadius),
-            ),
-          ),
-          child: _buildButtonContent(effectiveTextColor),
-        ),
-      );
-    }
+    final base = color ?? AppColors.primary;
+    final gradient = color == null
+        ? AppColors.primaryGradient
+        : [Color.lerp(base, Colors.white, 0.18)!, base, Color.lerp(base, AppColors.accentViolet, 0.35)!];
+    final enabled = onPressed != null && !isLoading;
+    final fg = textColor ?? (isOutlined ? (color ?? AppColors.accent) : Colors.white);
 
     return SizedBox(
       width: width,
       height: height,
-      child: ElevatedButton(
-        onPressed: isLoading ? null : onPressed,
-        style: ElevatedButton.styleFrom(
-          backgroundColor: buttonColor,
-          foregroundColor: effectiveTextColor,
-          shape: RoundedRectangleBorder(
+      child: Opacity(
+        opacity: enabled || isLoading ? 1 : 0.5,
+        child: DecoratedBox(
+          decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(borderRadius),
+            gradient: isOutlined ? null : LinearGradient(colors: gradient),
+            color: isOutlined ? fg.withAlpha(18) : null,
+            border: Border.all(color: isOutlined ? fg.withAlpha(150) : Colors.white.withAlpha(50), width: isOutlined ? 1.4 : 1),
+            boxShadow: isOutlined ? null : [BoxShadow(color: gradient.first.withAlpha(110), blurRadius: 22, spreadRadius: -4, offset: const Offset(0, 6))],
           ),
-          elevation: 2,
+          child: Semantics(
+            button: true,
+            enabled: enabled,
+            child: Material(
+            type: MaterialType.transparency,
+            child: InkWell(
+              borderRadius: BorderRadius.circular(borderRadius),
+              onTap: enabled ? onPressed : null,
+              child: Center(child: _buildButtonContent(fg)),
+            ),
+          ),
+          ),
         ),
-        child: _buildButtonContent(effectiveTextColor),
       ),
     );
   }
@@ -75,38 +74,17 @@ class CustomButton extends StatelessWidget {
       return SizedBox(
         height: 20,
         width: 20,
-        child: CircularProgressIndicator(
-          strokeWidth: 2,
-          valueColor: AlwaysStoppedAnimation<Color>(textColor),
-        ),
+        child: CircularProgressIndicator(strokeWidth: 2, valueColor: AlwaysStoppedAnimation<Color>(textColor)),
       );
     }
-
-    if (icon != null) {
-      return Row(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Icon(icon, size: 20, color: textColor),
-          const SizedBox(width: 8),
-          Text(
-            text,
-            style: TextStyle(
-              fontSize: 16,
-              fontWeight: FontWeight.w600,
-              color: textColor,
-            ),
-          ),
-        ],
-      );
-    }
-
-    return Text(
+    final label = Text(
       text,
-      style: TextStyle(
-        fontSize: 16,
-        fontWeight: FontWeight.w600,
-        color: textColor,
-      ),
+      style: GoogleFonts.spaceGrotesk(fontSize: 16, fontWeight: FontWeight.w700, letterSpacing: 0.8, color: textColor),
+    );
+    if (icon == null) return label;
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [Icon(icon, size: 20, color: textColor), const SizedBox(width: 10), label],
     );
   }
 }

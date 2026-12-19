@@ -20,8 +20,6 @@ class ReportDetailScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Report Details'),
         centerTitle: true,
-        backgroundColor: AppColors.primary,
-        foregroundColor: Colors.white,
         actions: [
           if (report != null && _canApprove(context) && report.isPending)
             PopupMenuButton<String>(
@@ -342,7 +340,7 @@ class ReportDetailScreen extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.bold,
-                    color: Colors.black87,
+                    color: AppColors.textPrimary,
                   ),
                 ),
               ],
@@ -404,7 +402,7 @@ class ReportDetailScreen extends StatelessWidget {
             report.notes!,
             style: const TextStyle(
               fontSize: 14,
-              color: Colors.black87,
+              color: AppColors.textPrimary,
               height: 1.5,
             ),
           ),
@@ -483,7 +481,7 @@ class ReportDetailScreen extends StatelessWidget {
                   style: const TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.bold,
-                    color: Colors.black87,
+                    color: AppColors.textPrimary,
                   ),
                 ),
               ],
@@ -523,7 +521,7 @@ class ReportDetailScreen extends StatelessWidget {
                   style: const TextStyle(
                     fontSize: 12,
                     fontWeight: FontWeight.w500,
-                    color: Colors.black54,
+                    color: AppColors.textSecondary,
                   ),
                 ),
                 const SizedBox(height: 4),
@@ -531,7 +529,7 @@ class ReportDetailScreen extends StatelessWidget {
                   value,
                   style: TextStyle(
                     fontSize: 14,
-                    color: valueColor ?? Colors.black87,
+                    color: valueColor ?? AppColors.textPrimary,
                     fontWeight: valueColor != null ? FontWeight.w600 : FontWeight.normal,
                   ),
                   maxLines: maxLines,
@@ -554,7 +552,7 @@ class ReportDetailScreen extends StatelessWidget {
           style: TextStyle(
             fontSize: isTotal ? 16 : 14,
             fontWeight: isTotal ? FontWeight.bold : FontWeight.w500,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         Text(
@@ -562,7 +560,7 @@ class ReportDetailScreen extends StatelessWidget {
           style: TextStyle(
             fontSize: isTotal ? 18 : 14,
             fontWeight: FontWeight.bold,
-            color: isTotal ? AppColors.success : Colors.black87,
+            color: isTotal ? AppColors.success : AppColors.textPrimary,
           ),
         ),
       ],
@@ -579,7 +577,7 @@ class ReportDetailScreen extends StatelessWidget {
             Icon(
               Icons.description_outlined,
               size: 64,
-              color: Colors.grey.shade400,
+              color: AppColors.textHint,
             ),
             const SizedBox(height: 16),
             const Text(
@@ -587,7 +585,7 @@ class ReportDetailScreen extends StatelessWidget {
               style: TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 24),

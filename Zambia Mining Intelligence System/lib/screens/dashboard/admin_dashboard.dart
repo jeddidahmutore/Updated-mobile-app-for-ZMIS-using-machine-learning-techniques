@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../widgets/futuristic/command_header.dart';
 import 'package:provider/provider.dart';
 import '../../providers/auth_provider.dart';
 import '../../providers/analytics_provider.dart';
@@ -56,8 +57,6 @@ class _AdminDashboardState extends State<AdminDashboard> {
       appBar: AppBar(
         title: const Text('Admin Dashboard'),
         centerTitle: true,
-        backgroundColor: AppColors.getRoleColor('admin'),
-        foregroundColor: Colors.white,
         actions: [
           IconButton(
             icon: const Icon(Icons.refresh),
@@ -84,21 +83,11 @@ class _AdminDashboardState extends State<AdminDashboard> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     // Welcome Section
-                    Text(
-                      'Welcome back, ${user.fullName}',
-                      style: const TextStyle(
-                        fontSize: 24,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      'System Administrator',
-                      style: TextStyle(
-                        fontSize: 16,
-                        color: AppColors.getRoleColor('admin'),
-                        fontWeight: FontWeight.w600,
-                      ),
+                    CommandHeader(
+                      name: user.fullName,
+                      role: 'System Administrator',
+                      color: AppColors.getRoleColor('admin'),
+                      icon: Icons.admin_panel_settings,
                     ),
                     const SizedBox(height: 24),
 
@@ -112,7 +101,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
                           physics: const NeverScrollableScrollPhysics(),
                           crossAxisSpacing: 16,
                           mainAxisSpacing: 16,
-                          childAspectRatio: 0.85,
+                          childAspectRatio: 1.0,
                           children: [
                             StatsCard(
                               title: 'Total Users',
@@ -290,7 +279,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.show_chart, size: 48, color: AppColors.grey),
+                Icon(Icons.show_chart, size: 48, color: AppAppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No revenue trend data available'),
               ],
@@ -320,7 +309,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No revenue data recorded yet'),
               ],
@@ -349,7 +338,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.bar_chart, size: 48, color: AppColors.grey),
+                Icon(Icons.bar_chart, size: 48, color: AppAppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No company production data available'),
               ],
@@ -383,7 +372,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No company production recorded yet'),
               ],
@@ -412,7 +401,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.pie_chart, size: 48, color: AppColors.grey),
+                Icon(Icons.pie_chart, size: 48, color: AppAppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No mineral distribution data available'),
               ],
@@ -442,7 +431,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.info_outline, size: 48, color: AppColors.grey),
+                Icon(Icons.info_outline, size: 48, color: AppAppColors.textSecondary),
                 SizedBox(height: 16),
                 Text('No mineral distribution recorded yet'),
               ],
@@ -476,7 +465,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
           title,
           style: const TextStyle(
             fontSize: 12,
-            color: Colors.black54,
+            color: AppColors.textSecondary,
           ),
           textAlign: TextAlign.center,
         ),
@@ -491,12 +480,17 @@ class _AdminDashboardState extends State<AdminDashboard> {
         children: [
           UserAccountsDrawerHeader(
             decoration: BoxDecoration(
-              color: AppColors.getRoleColor('admin'),
+              gradient: LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: [AppColors.getRoleColor('admin').withAlpha(150), const Color(0xFF0A1030)],
+              ),
+              border: Border(bottom: BorderSide(color: AppColors.getRoleColor('admin').withAlpha(120))),
             ),
             accountName: Text(user.fullName),
             accountEmail: Text(user.email),
             currentAccountPicture: CircleAvatar(
-              backgroundColor: Colors.white,
+              backgroundColor: AppColors.surface,
               child: Icon(
                 Icons.admin_panel_settings,
                 color: AppColors.getRoleColor('admin'),
@@ -622,7 +616,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
                 Text(
                   subtitle,
                   style: const TextStyle(
-                    color: Colors.black54,
+                    color: AppColors.textSecondary,
                     fontSize: 12,
                   ),
                 ),
@@ -632,7 +626,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
           Text(
             time,
             style: const TextStyle(
-              color: Colors.black45,
+              color: AppColors.textSecondary,
               fontSize: 11,
             ),
           ),

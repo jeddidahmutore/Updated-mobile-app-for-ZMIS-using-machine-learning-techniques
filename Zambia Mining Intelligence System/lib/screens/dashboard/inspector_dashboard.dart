@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../widgets/futuristic/command_header.dart';
 import 'package:provider/provider.dart';
 import '../../providers/auth_provider.dart';
 import '../../providers/analytics_provider.dart';
@@ -44,8 +45,6 @@ class _InspectorDashboardState extends State<InspectorDashboard> {
       appBar: AppBar(
         title: const Text('Inspector Dashboard'),
         centerTitle: true,
-        backgroundColor: AppColors.getRoleColor('inspector'),
-        foregroundColor: Colors.white,
         actions: [
           IconButton(
             icon: const Icon(Icons.refresh),
@@ -72,21 +71,11 @@ class _InspectorDashboardState extends State<InspectorDashboard> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     // Welcome Section
-                    Text(
-                      'Welcome back, ${user.fullName}',
-                      style: const TextStyle(
-                        fontSize: 24,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      'Field Inspector',
-                      style: TextStyle(
-                        fontSize: 16,
-                        color: AppColors.getRoleColor('inspector'),
-                        fontWeight: FontWeight.w600,
-                      ),
+                    CommandHeader(
+                      name: user.fullName,
+                      role: 'Field Inspector',
+                      color: AppColors.getRoleColor('inspector'),
+                      icon: Icons.engineering_rounded,
                     ),
                     const SizedBox(height: 24),
 
@@ -100,7 +89,7 @@ class _InspectorDashboardState extends State<InspectorDashboard> {
                           physics: const NeverScrollableScrollPhysics(),
                           crossAxisSpacing: 16,
                           mainAxisSpacing: 16,
-                          childAspectRatio: 0.85,
+                          childAspectRatio: 1.0,
                           children: [
                             StatsCard(
                               title: 'Total Reports',
@@ -320,12 +309,17 @@ class _InspectorDashboardState extends State<InspectorDashboard> {
         children: [
           UserAccountsDrawerHeader(
             decoration: BoxDecoration(
-              color: AppColors.getRoleColor('inspector'),
+              gradient: LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: [AppColors.getRoleColor('inspector').withAlpha(150), const Color(0xFF0A1030)],
+              ),
+              border: Border(bottom: BorderSide(color: AppColors.getRoleColor('inspector').withAlpha(120))),
             ),
             accountName: Text(user.fullName),
             accountEmail: Text(user.email),
             currentAccountPicture: CircleAvatar(
-              backgroundColor: Colors.white,
+              backgroundColor: AppColors.surface,
               child: Icon(
                 Icons.search,
                 color: AppColors.getRoleColor('inspector'),

@@ -79,8 +79,6 @@ class _ChangePasswordScreenState extends State<ChangePasswordScreen> {
       appBar: AppBar(
         title: const Text('Change Password'),
         centerTitle: true,
-        backgroundColor: AppColors.warning,
-        foregroundColor: Colors.white,
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20),
@@ -116,7 +114,7 @@ class _ChangePasswordScreenState extends State<ChangePasswordScreen> {
                             'Choose a strong password with at least 8 characters, including uppercase, lowercase, numbers, and symbols.',
                             style: TextStyle(
                               fontSize: 12,
-                              color: Colors.grey.shade700,
+                              color: AppColors.textSecondary,
                             ),
                           ),
                         ],
@@ -317,7 +315,7 @@ class _ChangePasswordScreenState extends State<ChangePasswordScreen> {
             Expanded(
               child: LinearProgressIndicator(
                 value: strength / 5,
-                backgroundColor: Colors.grey.shade300,
+                backgroundColor: AppColors.border,
                 color: color,
                 minHeight: 6,
                 borderRadius: BorderRadius.circular(3),
@@ -390,14 +388,14 @@ class _ChangePasswordScreenState extends State<ChangePasswordScreen> {
           Icon(
             met ? Icons.check_circle : Icons.circle_outlined,
             size: 18,
-            color: met ? AppColors.success : Colors.grey.shade400,
+            color: met ? AppColors.success : AppColors.textHint,
           ),
           const SizedBox(width: 8),
           Text(
             text,
             style: TextStyle(
               fontSize: 12,
-              color: met ? AppColors.success : Colors.grey.shade600,
+              color: met ? AppColors.success : AppColors.textSecondary,
             ),
           ),
         ],

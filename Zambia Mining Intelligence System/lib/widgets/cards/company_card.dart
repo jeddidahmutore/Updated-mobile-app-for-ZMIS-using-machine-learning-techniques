@@ -40,7 +40,7 @@ class CompanyCard extends StatelessWidget {
                       style: const TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.bold,
-                        color: Colors.black87,
+                        color: AppColors.textPrimary,
                       ),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
@@ -162,7 +162,7 @@ class CompanyCard extends StatelessWidget {
         Icon(
           icon,
           size: 16,
-          color: Colors.black45,
+          color: AppColors.textSecondary,
         ),
         const SizedBox(width: 8),
         Expanded(
@@ -172,20 +172,20 @@ class CompanyCard extends StatelessWidget {
             text: TextSpan(
               style: const TextStyle(
                 fontSize: 13,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
               children: [
                 TextSpan(
                   text: '$label: ',
                   style: const TextStyle(
                     fontWeight: FontWeight.w500,
-                    color: Colors.black54,
+                    color: AppColors.textSecondary,
                   ),
                 ),
                 TextSpan(
                   text: value,
                   style: const TextStyle(
-                    color: Colors.black87,
+                    color: AppColors.textPrimary,
                   ),
                 ),
               ],

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../constants/app_colors.dart';
 
 /// Fade In Widget
 /// Animates child with fade and optional slide effect
@@ -265,7 +266,7 @@ class AnimatedProgress extends StatelessWidget {
     super.key,
     required this.value,
     this.color = Colors.blue,
-    this.backgroundColor = Colors.grey,
+    this.backgroundColor = AppColors.textSecondary,
     this.height = 8,
     this.duration = const Duration(milliseconds: 800),
     this.borderRadius,

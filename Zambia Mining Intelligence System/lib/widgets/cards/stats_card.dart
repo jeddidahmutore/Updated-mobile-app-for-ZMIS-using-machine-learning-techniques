@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 import '../../constants/app_colors.dart';
+import '../futuristic/glass.dart';
 
 /// Stats Card Widget
-/// Displays a statistic with icon, title, value, and optional trend
+/// Neon glass tile: glowing icon, uppercase label, large Orbitron value, optional trend.
 class StatsCard extends StatelessWidget {
   final String title;
   final String value;
@@ -25,126 +27,87 @@ class StatsCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final cardColor = color ?? AppColors.primary;
+    final c = color ?? AppColors.accent;
+    final trendColor = isTrendPositive ? AppColors.success : AppColors.error;
 
-    return Card(
-      elevation: 2,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(12),
-      ),
-      child: Container(
-        padding: const EdgeInsets.all(16),
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(12),
-          gradient: LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: [
-              cardColor.withAlpha(26), // 0.1 opacity
-              cardColor.withAlpha(13), // 0.05 opacity
-            ],
-          ),
+    return GlassPanel(
+      glow: c,
+      radius: 18,
+      padding: const EdgeInsets.all(14),
+      child: Stack(children: [
+        // corner accent
+        Positioned(
+          right: -4,
+          top: -4,
+          child: Icon(icon, size: 64, color: c.withAlpha(22)),
         ),
-        child: Column(
+        Column(
           crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisSize: MainAxisSize.min,
           children: [
-            Row(
-              children: [
-                Container(
-                  padding: const EdgeInsets.all(10),
-                  decoration: BoxDecoration(
-                    color: cardColor.withAlpha(51), // 0.2 opacity
-                    borderRadius: BorderRadius.circular(8),
-                  ),
-                  child: Icon(
-                    icon,
-                    color: cardColor,
-                    size: 20,
-                  ),
-                ),
-                const Spacer(),
-                if (trend != null)
-                  Flexible(
-                    child: Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 6,
-                        vertical: 3,
-                      ),
-                      decoration: BoxDecoration(
-                        color: isTrendPositive
-                            ? AppColors.success.withAlpha(51)
-                            : AppColors.error.withAlpha(51),
-                        borderRadius: BorderRadius.circular(12),
-                      ),
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Icon(
-                            isTrendPositive
-                                ? Icons.arrow_upward
-                                : Icons.arrow_downward,
-                            size: 10,
-                            color: isTrendPositive
-                                ? AppColors.success
-                                : AppColors.error,
-                          ),
-                          const SizedBox(width: 2),
-                          Flexible(
-                            child: Text(
-                              trend!,
-                              style: TextStyle(
-                                fontSize: 10,
-                                fontWeight: FontWeight.bold,
-                                color: isTrendPositive
-                                    ? AppColors.success
-                                    : AppColors.error,
-                              ),
-                              overflow: TextOverflow.ellipsis,
-                            ),
-                          ),
-                        ],
-                      ),
+            Row(children: [
+              GlowIcon(icon, color: c, box: 36, size: 18),
+              const Spacer(),
+              if (trend != null)
+                Flexible(
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 3),
+                    decoration: BoxDecoration(
+                      color: trendColor.withAlpha(30),
+                      borderRadius: BorderRadius.circular(12),
+                      border: Border.all(color: trendColor.withAlpha(100)),
+                    ),
+                    child: Text(
+                      '${isTrendPositive ? '▲' : '▼'} $trend',
+                      style: TextStyle(fontSize: 10, fontWeight: FontWeight.bold, color: trendColor),
+                      overflow: TextOverflow.ellipsis,
                     ),
                   ),
-              ],
-            ),
+                ),
+            ]),
             const SizedBox(height: 12),
             Text(
-              title,
-              style: const TextStyle(
-                fontSize: 12,
-                color: Colors.black54,
-                fontWeight: FontWeight.w500,
-              ),
+              title.toUpperCase(),
+              style: GoogleFonts.spaceGrotesk(fontSize: 10.5, color: AppColors.textSecondary, fontWeight: FontWeight.w700, letterSpacing: 1.4),
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
             ),
             const SizedBox(height: 4),
-            Text(
-              value,
-              style: TextStyle(
-                fontSize: 24,
-                fontWeight: FontWeight.bold,
-                color: cardColor,
+            FittedBox(
+              fit: BoxFit.scaleDown,
+              alignment: Alignment.centerLeft,
+              child: Text(
+                value,
+                style: GoogleFonts.orbitron(
+                  fontSize: 24,
+                  fontWeight: FontWeight.w800,
+                  color: Colors.white,
+                  shadows: [Shadow(color: c, blurRadius: 14)],
+                ),
+                maxLines: 1,
               ),
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
             ),
             if (subtitle != null) ...[
-              const SizedBox(height: 2),
+              const SizedBox(height: 4),
               Text(
                 subtitle!,
-                style: const TextStyle(
-                  fontSize: 10,
-                  color: Colors.black45,
-                ),
+                style: TextStyle(fontSize: 10.5, color: c.withAlpha(220)),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
               ),
             ],
+            const SizedBox(height: 8),
+            // progress style underline
+            Container(
+              height: 3,
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(3),
+                gradient: LinearGradient(colors: [c, c.withAlpha(0)]),
+              ),
+            ),
           ],
         ),
-      ),
+      ]),
     );
   }
 }

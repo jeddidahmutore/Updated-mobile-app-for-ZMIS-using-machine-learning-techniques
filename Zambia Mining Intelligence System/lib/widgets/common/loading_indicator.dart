@@ -37,7 +37,7 @@ class LoadingIndicator extends StatelessWidget {
               message!,
               style: const TextStyle(
                 fontSize: 14,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
                 fontWeight: FontWeight.w500,
               ),
               textAlign: TextAlign.center,

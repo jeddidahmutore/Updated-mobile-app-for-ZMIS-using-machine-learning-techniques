@@ -39,7 +39,7 @@ class ProductionBarChart extends StatelessWidget {
               style: const TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 20),
@@ -58,7 +58,7 @@ class ProductionBarChart extends StatelessWidget {
                     horizontalInterval: _calculateMaxY() / 5,
                     getDrawingHorizontalLine: (value) {
                       return FlLine(
-                        color: Colors.grey.shade200,
+                        color: AppColors.border,
                         strokeWidth: 1,
                       );
                     },
@@ -87,13 +87,13 @@ class ProductionBarChart extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(Icons.bar_chart, size: 48, color: Colors.grey.shade400),
+            Icon(Icons.bar_chart, size: 48, color: AppColors.textHint),
             const SizedBox(height: 12),
             Text(
               'No data available',
               style: TextStyle(
                 fontSize: 14,
-                color: Colors.grey.shade600,
+                color: AppColors.textSecondary,
               ),
             ),
           ],
@@ -120,7 +120,7 @@ class ProductionBarChart extends StatelessWidget {
                     _truncateLabel(data[index].label),
                     style: const TextStyle(
                       fontSize: 10,
-                      color: Colors.black54,
+                      color: AppColors.textSecondary,
                     ),
                     textAlign: TextAlign.center,
                   ),
@@ -140,7 +140,7 @@ class ProductionBarChart extends StatelessWidget {
               _formatValue(value),
               style: const TextStyle(
                 fontSize: 10,
-                color: Colors.black54,
+                color: AppColors.textSecondary,
               ),
             );
           },
@@ -196,7 +196,7 @@ class ProductionBarChart extends StatelessWidget {
               backDrawRodData: BackgroundBarChartRodData(
                 show: true,
                 toY: _calculateMaxY(),
-                color: Colors.grey.shade100,
+                color: AppColors.surfaceAlt,
               ),
             ),
           ],

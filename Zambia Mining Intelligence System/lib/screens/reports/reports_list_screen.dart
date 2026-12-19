@@ -148,8 +148,6 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
       appBar: AppBar(
         title: const Text('Production Reports'),
         centerTitle: true,
-        backgroundColor: AppColors.primary,
-        foregroundColor: Colors.white,
         actions: [
           IconButton(
             icon: const Icon(Icons.filter_list_off),
@@ -226,7 +224,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
   Widget _buildSearchBar() {
     return Container(
       padding: const EdgeInsets.all(16),
-      color: Colors.white,
+      color: AppColors.card,
       child: TextField(
         controller: _searchController,
         decoration: InputDecoration(
@@ -243,18 +241,18 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
               : null,
           border: OutlineInputBorder(
             borderRadius: BorderRadius.circular(12),
-            borderSide: BorderSide(color: Colors.grey.shade300),
+            borderSide: BorderSide(color: AppColors.border),
           ),
           enabledBorder: OutlineInputBorder(
             borderRadius: BorderRadius.circular(12),
-            borderSide: BorderSide(color: Colors.grey.shade300),
+            borderSide: BorderSide(color: AppColors.border),
           ),
           focusedBorder: OutlineInputBorder(
             borderRadius: BorderRadius.circular(12),
             borderSide: const BorderSide(color: AppColors.primary, width: 2),
           ),
           filled: true,
-          fillColor: Colors.grey.shade50,
+          fillColor: AppColors.surfaceAlt,
           contentPadding: const EdgeInsets.symmetric(vertical: 12),
         ),
         onChanged: _onSearch,
@@ -265,7 +263,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
   Widget _buildFiltersRow() {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-      color: Colors.white,
+      color: AppColors.card,
       child: SingleChildScrollView(
         scrollDirection: Axis.horizontal,
         child: Row(
@@ -323,7 +321,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
           style: const TextStyle(
             fontSize: 12,
             fontWeight: FontWeight.w500,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         const SizedBox(width: 8),
@@ -343,7 +341,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
               selectedColor: AppColors.primary.withAlpha(51),
               checkmarkColor: AppColors.primary,
               labelStyle: TextStyle(
-                color: isSelected ? AppColors.primary : Colors.black87,
+                color: isSelected ? AppColors.primary : AppColors.textPrimary,
                 fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
                 fontSize: 11,
               ),
@@ -372,7 +370,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
                 style: TextStyle(
                   fontSize: 11,
                   fontWeight: hasDateRange ? FontWeight.bold : FontWeight.normal,
-                  color: hasDateRange ? AppColors.primary : Colors.black87,
+                  color: hasDateRange ? AppColors.primary : AppColors.textPrimary,
                 ),
               ),
             ],
@@ -380,7 +378,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
           onPressed: _selectDateRange,
           backgroundColor: hasDateRange
               ? AppColors.primary.withAlpha(51)
-              : Colors.grey.shade200,
+              : AppColors.border,
         ),
         if (hasDateRange) ...[
           const SizedBox(width: 4),
@@ -414,7 +412,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
               style: TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 8),
@@ -423,7 +421,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
               textAlign: TextAlign.center,
               style: const TextStyle(
                 fontSize: 14,
-                color: Colors.black54,
+                color: AppColors.textSecondary,
               ),
             ),
             const SizedBox(height: 24),
@@ -452,7 +450,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
             Icon(
               Icons.description_outlined,
               size: 64,
-              color: Colors.grey.shade400,
+              color: AppColors.textHint,
             ),
             const SizedBox(height: 16),
             const Text(
@@ -460,7 +458,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
               style: TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 8),
@@ -474,7 +472,7 @@ class _ReportsListScreenState extends State<ReportsListScreen> {
               textAlign: TextAlign.center,
               style: const TextStyle(
                 fontSize: 14,
-                color: Colors.black54,
+                color: AppColors.textSecondary,
               ),
             ),
             if (_canCreateReport()) ...[

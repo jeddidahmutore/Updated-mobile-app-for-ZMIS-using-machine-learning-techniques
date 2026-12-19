@@ -46,7 +46,7 @@ class _MineralPieChartState extends State<MineralPieChart> {
               style: const TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 20),
@@ -102,13 +102,13 @@ class _MineralPieChartState extends State<MineralPieChart> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(Icons.pie_chart, size: 48, color: Colors.grey.shade400),
+            Icon(Icons.pie_chart, size: 48, color: AppColors.textHint),
             const SizedBox(height: 12),
             Text(
               'No data available',
               style: TextStyle(
                 fontSize: 14,
-                color: Colors.grey.shade600,
+                color: AppColors.textSecondary,
               ),
             ),
           ],
@@ -140,7 +140,7 @@ class _MineralPieChartState extends State<MineralPieChart> {
           color: Colors.white,
           shadows: const [
             Shadow(
-              color: Colors.black26,
+              color: AppColors.textHint,
               blurRadius: 2,
             ),
           ],
@@ -155,7 +155,7 @@ class _MineralPieChartState extends State<MineralPieChart> {
     return Container(
       padding: const EdgeInsets.all(4),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: AppColors.card,
         borderRadius: BorderRadius.circular(4),
         boxShadow: [
           BoxShadow(

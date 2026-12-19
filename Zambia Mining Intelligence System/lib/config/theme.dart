@@ -1,352 +1,162 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
-/// App Theme Configuration
-/// Centralized theme for consistent UI across the app
+import '../constants/app_colors.dart';
+
+/// ZMIS 2050 theme: a dark control room interface with glass surfaces,
+/// neon accents, Orbitron headings and Space Grotesk body text.
 class AppTheme {
-  // Primary Colors
-  static const Color primaryColor = Color(0xFF1976D2); // Blue
-  static const Color primaryDark = Color(0xFF115293);
-  static const Color primaryLight = Color(0xFF4791DB);
+  static const Color primaryColor = AppColors.primary;
+  static const Color secondaryColor = AppColors.secondary;
+  static const Color successColor = AppColors.success;
+  static const Color warningColor = AppColors.warning;
+  static const Color errorColor = AppColors.error;
+  static const Color infoColor = AppColors.info;
+  static const Color backgroundColor = AppColors.background;
+  static const Color surfaceColor = AppColors.surface;
+  static const Color cardColor = AppColors.card;
+  static const Color textPrimary = AppColors.textPrimary;
+  static const Color textSecondary = AppColors.textSecondary;
+  static const Color textHint = AppColors.textHint;
+  static const Color adminColor = AppColors.adminColor;
+  static const Color regulatorColor = AppColors.regulatorColor;
+  static const Color analystColor = AppColors.analystColor;
+  static const Color inspectorColor = AppColors.inspectorColor;
 
-  // Secondary Colors
-  static const Color secondaryColor = Color(0xFF388E3C); // Green
-  static const Color secondaryDark = Color(0xFF00600F);
-  static const Color secondaryLight = Color(0xFF6ABF69);
+  static OutlineInputBorder _border(Color c, [double w = 1]) => OutlineInputBorder(
+        borderRadius: BorderRadius.circular(14),
+        borderSide: BorderSide(color: c, width: w),
+      );
 
-  // Status Colors
-  static const Color successColor = Color(0xFF4CAF50);
-  static const Color warningColor = Color(0xFFFFA000);
-  static const Color errorColor = Color(0xFFF44336);
-  static const Color infoColor = Color(0xFF2196F3);
+  static ThemeData _build() {
+    final base = ThemeData(useMaterial3: true, brightness: Brightness.dark);
+    final body = GoogleFonts.spaceGroteskTextTheme(base.textTheme).apply(
+      bodyColor: AppColors.textPrimary,
+      displayColor: AppColors.textPrimary,
+    );
+    final display = GoogleFonts.orbitronTextTheme(base.textTheme).apply(displayColor: AppColors.textPrimary);
 
-  // Neutral Colors
-  static const Color white = Color(0xFFFFFFFF);
-  static const Color black = Color(0xFF000000);
-  static const Color grey = Color(0xFF9E9E9E);
-  static const Color greyLight = Color(0xFFE0E0E0);
-  static const Color greyDark = Color(0xFF616161);
-
-  // Background Colors
-  static const Color backgroundColor = Color(0xFFF5F5F5);
-  static const Color surfaceColor = Color(0xFFFFFFFF);
-  static const Color cardColor = Color(0xFFFFFFFF);
-
-  // Text Colors
-  static const Color textPrimary = Color(0xFF212121);
-  static const Color textSecondary = Color(0xFF757575);
-  static const Color textHint = Color(0xFFBDBDBD);
-
-  // Role-specific colors (for dashboards)
-  static const Color adminColor = Color(0xFF9C27B0); // Purple
-  static const Color regulatorColor = Color(0xFF3F51B5); // Indigo
-  static const Color analystColor = Color(0xFF00BCD4); // Cyan
-  static const Color inspectorColor = Color(0xFF4CAF50); // Green
-
-  // Light Theme
-  static ThemeData lightTheme = ThemeData(
-    useMaterial3: true,
-    brightness: Brightness.light,
-    primaryColor: primaryColor,
-    scaffoldBackgroundColor: backgroundColor,
-
-    colorScheme: const ColorScheme.light(
-      primary: primaryColor,
-      secondary: secondaryColor,
-      error: errorColor,
-      surface: surfaceColor,
-      onPrimary: white,
-      onSecondary: white,
-      onError: white,
-      onSurface: textPrimary,
-    ),
-
-    // AppBar Theme
-    appBarTheme: const AppBarTheme(
-      backgroundColor: primaryColor,
-      foregroundColor: white,
-      elevation: 0,
-      centerTitle: true,
-      titleTextStyle: TextStyle(
-        color: white,
-        fontSize: 20,
-        fontWeight: FontWeight.w600,
+    return base.copyWith(
+      brightness: Brightness.dark,
+      primaryColor: AppColors.primary,
+      scaffoldBackgroundColor: Colors.transparent,
+      canvasColor: AppColors.surface,
+      colorScheme: const ColorScheme.dark(
+        primary: AppColors.primary,
+        secondary: AppColors.accent,
+        tertiary: AppColors.accentViolet,
+        error: AppColors.error,
+        surface: AppColors.surface,
+        onPrimary: Colors.white,
+        onSecondary: Color(0xFF02101A),
+        onSurface: AppColors.textPrimary,
+        outline: AppColors.border,
       ),
-    ),
-
-    // Card Theme
-    cardTheme: CardThemeData(
-      color: cardColor,
-      elevation: 2,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(8),
+      textTheme: body.copyWith(
+        displayLarge: display.displayLarge,
+        displayMedium: display.displayMedium,
+        displaySmall: display.displaySmall,
+        headlineLarge: display.headlineLarge?.copyWith(fontSize: 24),
       ),
-    ),
-
-    // Elevated Button Theme
-    elevatedButtonTheme: ElevatedButtonThemeData(
-      style: ElevatedButton.styleFrom(
-        backgroundColor: primaryColor,
-        foregroundColor: white,
-        padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 16),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(8),
-        ),
-        elevation: 2,
-      ),
-    ),
-
-    // Text Button Theme
-    textButtonTheme: TextButtonThemeData(
-      style: TextButton.styleFrom(
-        foregroundColor: primaryColor,
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-      ),
-    ),
-
-    // Outlined Button Theme
-    outlinedButtonTheme: OutlinedButtonThemeData(
-      style: OutlinedButton.styleFrom(
-        foregroundColor: primaryColor,
-        side: const BorderSide(color: primaryColor),
-        padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 16),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(8),
+      appBarTheme: AppBarTheme(
+        backgroundColor: Colors.transparent,
+        surfaceTintColor: Colors.transparent,
+        foregroundColor: AppColors.textPrimary,
+        elevation: 0,
+        scrolledUnderElevation: 0,
+        centerTitle: true,
+        iconTheme: const IconThemeData(color: AppColors.accent),
+        actionsIconTheme: const IconThemeData(color: AppColors.accent),
+        titleTextStyle: GoogleFonts.orbitron(
+          color: AppColors.textPrimary,
+          fontSize: 17,
+          fontWeight: FontWeight.w700,
+          letterSpacing: 1.6,
         ),
       ),
-    ),
-
-    // Input Decoration Theme
-    inputDecorationTheme: InputDecorationTheme(
-      filled: true,
-      fillColor: white,
-      border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(8),
-        borderSide: const BorderSide(color: greyLight),
+      cardTheme: CardThemeData(
+        color: AppColors.card,
+        surfaceTintColor: Colors.transparent,
+        elevation: 0,
+        shadowColor: AppColors.accent.withAlpha(60),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(18),
+          side: const BorderSide(color: AppColors.border),
+        ),
       ),
-      enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(8),
-        borderSide: const BorderSide(color: greyLight),
+      elevatedButtonTheme: ElevatedButtonThemeData(
+        style: ElevatedButton.styleFrom(
+          backgroundColor: AppColors.primary,
+          foregroundColor: Colors.white,
+          padding: const EdgeInsets.symmetric(horizontal: 28, vertical: 16),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+          elevation: 0,
+          textStyle: GoogleFonts.spaceGrotesk(fontWeight: FontWeight.w700, letterSpacing: 0.6),
+        ),
       ),
-      focusedBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(8),
-        borderSide: const BorderSide(color: primaryColor, width: 2),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          foregroundColor: AppColors.accent,
+          side: const BorderSide(color: AppColors.borderStrong),
+          padding: const EdgeInsets.symmetric(horizontal: 28, vertical: 16),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+        ),
       ),
-      errorBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(8),
-        borderSide: const BorderSide(color: errorColor),
+      textButtonTheme: TextButtonThemeData(
+        style: TextButton.styleFrom(foregroundColor: AppColors.accent),
       ),
-      focusedErrorBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(8),
-        borderSide: const BorderSide(color: errorColor, width: 2),
-      ),
-      contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
-      hintStyle: const TextStyle(color: textHint),
-    ),
-
-    // Icon Theme
-    iconTheme: const IconThemeData(
-      color: textPrimary,
-      size: 24,
-    ),
-
-    // Text Theme
-    textTheme: const TextTheme(
-      displayLarge: TextStyle(
-        fontSize: 32,
-        fontWeight: FontWeight.bold,
-        color: textPrimary,
-      ),
-      displayMedium: TextStyle(
-        fontSize: 28,
-        fontWeight: FontWeight.bold,
-        color: textPrimary,
-      ),
-      displaySmall: TextStyle(
-        fontSize: 24,
-        fontWeight: FontWeight.bold,
-        color: textPrimary,
-      ),
-      headlineMedium: TextStyle(
-        fontSize: 20,
-        fontWeight: FontWeight.w600,
-        color: textPrimary,
-      ),
-      headlineSmall: TextStyle(
-        fontSize: 18,
-        fontWeight: FontWeight.w600,
-        color: textPrimary,
-      ),
-      titleLarge: TextStyle(
-        fontSize: 16,
-        fontWeight: FontWeight.w600,
-        color: textPrimary,
-      ),
-      bodyLarge: TextStyle(
-        fontSize: 16,
-        color: textPrimary,
-      ),
-      bodyMedium: TextStyle(
-        fontSize: 14,
-        color: textPrimary,
-      ),
-      bodySmall: TextStyle(
-        fontSize: 12,
-        color: textSecondary,
-      ),
-    ),
-
-    // Divider Theme
-    dividerTheme: const DividerThemeData(
-      color: greyLight,
-      thickness: 1,
-    ),
-  );
-
-  // Dark Theme
-  static ThemeData darkTheme = ThemeData.dark().copyWith(
-    useMaterial3: true,
-    primaryColor: primaryColor,
-    scaffoldBackgroundColor: const Color(0xFF121212),
-
-    colorScheme: const ColorScheme.dark(
-      primary: primaryColor,
-      secondary: secondaryColor,
-      error: errorColor,
-      surface: Color(0xFF1E1E1E),
-      onSurface: Color(0xFFE1E1E1),
-    ),
-
-    // AppBar Theme
-    appBarTheme: const AppBarTheme(
-      elevation: 0,
-      centerTitle: true,
-      backgroundColor: Color(0xFF1E1E1E),
-      foregroundColor: Colors.white,
-      iconTheme: IconThemeData(color: Colors.white),
-      titleTextStyle: TextStyle(
-        color: Colors.white,
-        fontSize: 20,
-        fontWeight: FontWeight.bold,
-      ),
-    ),
-
-    // Card Theme
-    cardTheme: const CardThemeData(
-      elevation: 2,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.all(Radius.circular(12)),
-      ),
-      color: Color(0xFF1E1E1E),
-    ),
-
-    // Elevated Button Theme
-    elevatedButtonTheme: ElevatedButtonThemeData(
-      style: ElevatedButton.styleFrom(
-        backgroundColor: primaryColor,
+      floatingActionButtonTheme: const FloatingActionButtonThemeData(
+        backgroundColor: AppColors.primary,
         foregroundColor: Colors.white,
-        padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 16),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(8),
-        ),
-        elevation: 2,
+        elevation: 0,
       ),
-    ),
-
-    // Text Button Theme
-    textButtonTheme: TextButtonThemeData(
-      style: TextButton.styleFrom(
-        foregroundColor: primaryColor,
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+      inputDecorationTheme: InputDecorationTheme(
+        filled: true,
+        fillColor: AppColors.surfaceAlt,
+        border: _border(AppColors.border),
+        enabledBorder: _border(AppColors.border),
+        focusedBorder: _border(AppColors.accent, 1.6),
+        errorBorder: _border(AppColors.error),
+        focusedErrorBorder: _border(AppColors.error, 1.6),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
+        hintStyle: const TextStyle(color: AppColors.textHint),
+        labelStyle: const TextStyle(color: AppColors.textSecondary),
+        prefixIconColor: AppColors.accent,
+        suffixIconColor: AppColors.textSecondary,
       ),
-    ),
-
-    // Input Decoration Theme
-    inputDecorationTheme: InputDecorationTheme(
-      filled: true,
-      fillColor: const Color(0xFF2C2C2C),
-      border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(8),
-        borderSide: const BorderSide(color: Color(0xFF424242)),
+      chipTheme: base.chipTheme.copyWith(
+        backgroundColor: AppColors.surfaceAlt,
+        selectedColor: AppColors.accent.withAlpha(50),
+        side: const BorderSide(color: AppColors.border),
+        labelStyle: const TextStyle(color: AppColors.textPrimary),
+        checkmarkColor: AppColors.accent,
       ),
-      enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(8),
-        borderSide: const BorderSide(color: Color(0xFF424242)),
+      dialogTheme: const DialogThemeData(backgroundColor: AppColors.surface, surfaceTintColor: Colors.transparent),
+      bottomSheetTheme: const BottomSheetThemeData(backgroundColor: AppColors.surface, surfaceTintColor: Colors.transparent),
+      drawerTheme: const DrawerThemeData(backgroundColor: Color(0xF0070C1F), surfaceTintColor: Colors.transparent),
+      popupMenuTheme: const PopupMenuThemeData(color: AppColors.surface, surfaceTintColor: Colors.transparent),
+      snackBarTheme: const SnackBarThemeData(behavior: SnackBarBehavior.floating),
+      tabBarTheme: const TabBarThemeData(
+        labelColor: AppColors.accent,
+        unselectedLabelColor: AppColors.textSecondary,
+        indicatorColor: AppColors.accent,
+        dividerColor: Colors.transparent,
       ),
-      focusedBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(8),
-        borderSide: const BorderSide(color: primaryColor, width: 2),
+      switchTheme: SwitchThemeData(
+        thumbColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? AppColors.accent : AppColors.textSecondary),
+        trackColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? AppColors.accent.withAlpha(70) : AppColors.surfaceAlt),
       ),
-      errorBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(8),
-        borderSide: const BorderSide(color: errorColor),
-      ),
-      contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
-    ),
-
-    // Text Theme
-    textTheme: const TextTheme(
-      displayLarge: TextStyle(fontSize: 32, fontWeight: FontWeight.bold, color: Colors.white),
-      displayMedium: TextStyle(fontSize: 28, fontWeight: FontWeight.bold, color: Colors.white),
-      displaySmall: TextStyle(fontSize: 24, fontWeight: FontWeight.bold, color: Colors.white),
-      headlineLarge: TextStyle(fontSize: 22, fontWeight: FontWeight.w600, color: Colors.white),
-      headlineMedium: TextStyle(fontSize: 20, fontWeight: FontWeight.w600, color: Colors.white),
-      headlineSmall: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: Colors.white),
-      titleLarge: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: Colors.white),
-      titleMedium: TextStyle(fontSize: 16, fontWeight: FontWeight.w500, color: Colors.white),
-      titleSmall: TextStyle(fontSize: 14, fontWeight: FontWeight.w500, color: Colors.white),
-      bodyLarge: TextStyle(fontSize: 16, color: Color(0xFFE1E1E1)),
-      bodyMedium: TextStyle(fontSize: 14, color: Color(0xFFE1E1E1)),
-      bodySmall: TextStyle(fontSize: 12, color: Color(0xFFB0B0B0)),
-      labelLarge: TextStyle(fontSize: 14, fontWeight: FontWeight.w500, color: Colors.white),
-      labelSmall: TextStyle(fontSize: 10, color: Color(0xFFB0B0B0)),
-    ),
-
-    // Icon Theme
-    iconTheme: const IconThemeData(
-      color: Color(0xFFE1E1E1),
-    ),
-
-    // Divider Theme
-    dividerTheme: const DividerThemeData(
-      color: Color(0xFF424242),
-      thickness: 1,
-    ),
-  );
-
-  // Helper methods for role colors
-  static Color getRoleColor(String role) {
-    switch (role.toLowerCase()) {
-      case 'admin':
-        return adminColor;
-      case 'regulator':
-        return regulatorColor;
-      case 'analyst':
-        return analystColor;
-      case 'inspector':
-        return inspectorColor;
-      default:
-        return primaryColor;
-    }
+      listTileTheme: const ListTileThemeData(iconColor: AppColors.accent, textColor: AppColors.textPrimary),
+      iconTheme: const IconThemeData(color: AppColors.textPrimary, size: 22),
+      dividerTheme: const DividerThemeData(color: AppColors.border, thickness: 1),
+      progressIndicatorTheme: const ProgressIndicatorThemeData(color: AppColors.accent),
+    );
   }
 
-  // Helper method for status colors
-  static Color getStatusColor(String status) {
-    switch (status.toLowerCase()) {
-      case 'active':
-      case 'approved':
-      case 'success':
-        return successColor;
-      case 'pending':
-      case 'warning':
-        return warningColor;
-      case 'inactive':
-      case 'rejected':
-      case 'error':
-        return errorColor;
-      case 'info':
-        return infoColor;
-      default:
-        return grey;
-    }
-  }
+  /// The 2050 interface is dark by design; both modes use it.
+  static final ThemeData lightTheme = _build();
+  static final ThemeData darkTheme = lightTheme;
+
+  static Color getRoleColor(String role) => AppColors.getRoleColor(role);
+  static Color getStatusColor(String status) => AppColors.getStatusColor(status);
 }

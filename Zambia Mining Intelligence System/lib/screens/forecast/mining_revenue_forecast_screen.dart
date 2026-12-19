@@ -108,8 +108,6 @@ class _MiningRevenueForecastScreenState
       appBar: AppBar(
         title: const Text('Economic Forecasting'),
         centerTitle: true,
-        backgroundColor: AppColors.info,
-        foregroundColor: Colors.white,
         actions: [
           if (_forecastResult != null || _multiScenarioResults != null)
             IconButton(
@@ -188,7 +186,7 @@ class _MiningRevenueForecastScreenState
                     style: TextStyle(
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
-                      color: Colors.black87,
+                      color: AppColors.textPrimary,
                     ),
                   ),
                   const SizedBox(height: 4),
@@ -196,7 +194,7 @@ class _MiningRevenueForecastScreenState
                     'Data: World Bank, FRED, Metals-API',
                     style: TextStyle(
                       fontSize: 12,
-                      color: Colors.grey.shade700,
+                      color: AppColors.textSecondary,
                     ),
                   ),
                 ],
@@ -219,7 +217,7 @@ class _MiningRevenueForecastScreenState
             style: TextStyle(
               fontSize: 18,
               fontWeight: FontWeight.bold,
-              color: Colors.black87,
+              color: AppColors.textPrimary,
             ),
           ),
           const SizedBox(height: 20),
@@ -303,7 +301,7 @@ class _MiningRevenueForecastScreenState
           style: TextStyle(
             fontSize: 14,
             fontWeight: FontWeight.w600,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         const SizedBox(height: 8),
@@ -312,10 +310,10 @@ class _MiningRevenueForecastScreenState
           decoration: InputDecoration(
             prefixIcon: const Icon(Icons.diamond, color: AppColors.info),
             filled: true,
-            fillColor: Colors.grey[50],
+            fillColor: AppColors.surfaceAlt,
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(8),
-              borderSide: BorderSide(color: Colors.grey[300]!),
+              borderSide: BorderSide(color: AppColors.border),
             ),
             contentPadding:
                 const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
@@ -345,7 +343,7 @@ class _MiningRevenueForecastScreenState
           style: TextStyle(
             fontSize: 14,
             fontWeight: FontWeight.w600,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         const SizedBox(height: 8),
@@ -355,10 +353,10 @@ class _MiningRevenueForecastScreenState
             prefixIcon:
                 const Icon(Icons.show_chart, color: AppColors.info),
             filled: true,
-            fillColor: Colors.grey[50],
+            fillColor: AppColors.surfaceAlt,
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(8),
-              borderSide: BorderSide(color: Colors.grey[300]!),
+              borderSide: BorderSide(color: AppColors.border),
             ),
             contentPadding:
                 const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
@@ -393,7 +391,7 @@ class _MiningRevenueForecastScreenState
               style: TextStyle(
                 fontSize: 14,
                 fontWeight: FontWeight.w600,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             Container(
@@ -435,7 +433,7 @@ class _MiningRevenueForecastScreenState
                 fontSize: 12,
                 color: period == _forecastPeriod
                     ? AppColors.info
-                    : Colors.grey.shade600,
+                    : AppColors.textSecondary,
                 fontWeight: period == _forecastPeriod
                     ? FontWeight.bold
                     : FontWeight.normal,
@@ -471,7 +469,7 @@ class _MiningRevenueForecastScreenState
                     'Compare Optimistic, Base, and Pessimistic scenarios',
                     style: TextStyle(
                       fontSize: 12,
-                      color: Colors.grey.shade600,
+                      color: AppColors.textSecondary,
                     ),
                   ),
                 ],
@@ -505,7 +503,7 @@ class _MiningRevenueForecastScreenState
           style: TextStyle(
             fontSize: 18,
             fontWeight: FontWeight.bold,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         const SizedBox(height: 16),
@@ -545,7 +543,7 @@ class _MiningRevenueForecastScreenState
           style: TextStyle(
             fontSize: 18,
             fontWeight: FontWeight.bold,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
         const SizedBox(height: 16),
@@ -588,7 +586,7 @@ class _MiningRevenueForecastScreenState
             const SizedBox(height: 12),
             const Text(
               'Total Projected Revenue',
-              style: TextStyle(fontSize: 14, color: Colors.black54),
+              style: TextStyle(fontSize: 14, color: AppColors.textSecondary),
             ),
             const SizedBox(height: 8),
             Text(
@@ -602,7 +600,7 @@ class _MiningRevenueForecastScreenState
             const SizedBox(height: 8),
             Text(
               '${forecast.forecastPeriod} months | ${forecast.scenario.toUpperCase()} scenario',
-              style: TextStyle(fontSize: 12, color: Colors.grey.shade600),
+              style: TextStyle(fontSize: 12, color: AppColors.textSecondary),
             ),
             const SizedBox(height: 12),
             Row(
@@ -677,7 +675,7 @@ class _MiningRevenueForecastScreenState
                   'Monthly Avg',
                   style: TextStyle(
                     fontSize: 12,
-                    color: Colors.grey.shade600,
+                    color: AppColors.textSecondary,
                   ),
                 ),
                 Text(
@@ -714,7 +712,7 @@ class _MiningRevenueForecastScreenState
               style: TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 20),
@@ -728,7 +726,7 @@ class _MiningRevenueForecastScreenState
                     horizontalInterval: _calculateInterval(forecasts),
                     getDrawingHorizontalLine: (value) {
                       return FlLine(
-                        color: Colors.grey.shade300,
+                        color: AppColors.border,
                         strokeWidth: 1,
                       );
                     },
@@ -745,7 +743,7 @@ class _MiningRevenueForecastScreenState
                             'M${value.toInt()}',
                             style: const TextStyle(
                               fontSize: 10,
-                              color: Colors.black54,
+                              color: AppColors.textSecondary,
                             ),
                           );
                         },
@@ -760,7 +758,7 @@ class _MiningRevenueForecastScreenState
                             _formatShortCurrency(value),
                             style: const TextStyle(
                               fontSize: 10,
-                              color: Colors.black54,
+                              color: AppColors.textSecondary,
                             ),
                           );
                         },
@@ -880,7 +878,7 @@ class _MiningRevenueForecastScreenState
                   style: TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.bold,
-                    color: Colors.black87,
+                    color: AppColors.textPrimary,
                   ),
                 ),
               ],
@@ -916,7 +914,7 @@ class _MiningRevenueForecastScreenState
                 style: TextStyle(
                   fontSize: 11,
                   fontStyle: FontStyle.italic,
-                  color: Colors.grey.shade600,
+                  color: AppColors.textSecondary,
                 ),
               ),
             ],
@@ -931,12 +929,12 @@ class _MiningRevenueForecastScreenState
       padding: const EdgeInsets.symmetric(vertical: 8),
       child: Row(
         children: [
-          Icon(icon, size: 16, color: Colors.grey.shade600),
+          Icon(icon, size: 16, color: AppColors.textSecondary),
           const SizedBox(width: 8),
           Expanded(
             child: Text(
               label,
-              style: const TextStyle(fontSize: 14, color: Colors.black54),
+              style: const TextStyle(fontSize: 14, color: AppColors.textSecondary),
             ),
           ),
           Text(
@@ -944,7 +942,7 @@ class _MiningRevenueForecastScreenState
             style: const TextStyle(
               fontSize: 14,
               fontWeight: FontWeight.w600,
-              color: Colors.black87,
+              color: AppColors.textPrimary,
             ),
           ),
         ],
@@ -966,7 +964,7 @@ class _MiningRevenueForecastScreenState
               style: TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 12),
@@ -1025,7 +1023,7 @@ class _MiningRevenueForecastScreenState
               style: TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 12),
@@ -1036,13 +1034,13 @@ class _MiningRevenueForecastScreenState
                 2: FlexColumnWidth(3),
               },
               border: TableBorder.all(
-                color: Colors.grey.shade300,
+                color: AppColors.border,
                 borderRadius: BorderRadius.circular(8),
               ),
               children: [
                 TableRow(
                   decoration: BoxDecoration(
-                    color: Colors.grey.shade100,
+                    color: AppColors.surfaceAlt,
                   ),
                   children: const [
                     Padding(
@@ -1107,7 +1105,7 @@ class _MiningRevenueForecastScreenState
           label,
           style: TextStyle(
             fontSize: 12,
-            color: Colors.grey.shade600,
+            color: AppColors.textSecondary,
           ),
         ),
         const SizedBox(height: 4),
@@ -1116,7 +1114,7 @@ class _MiningRevenueForecastScreenState
           style: const TextStyle(
             fontSize: 16,
             fontWeight: FontWeight.bold,
-            color: Colors.black87,
+            color: AppColors.textPrimary,
           ),
         ),
       ],

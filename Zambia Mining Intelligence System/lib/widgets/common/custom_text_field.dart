@@ -60,9 +60,10 @@ class _CustomTextFieldState extends State<CustomTextField> {
         Text(
           widget.label,
           style: const TextStyle(
-            fontSize: 14,
-            fontWeight: FontWeight.w600,
-            color: Colors.black87,
+            fontSize: 12.5,
+            fontWeight: FontWeight.w700,
+            letterSpacing: 1.1,
+            color: AppColors.textSecondary,
           ),
         ),
         const SizedBox(height: 8),
@@ -76,34 +77,34 @@ class _CustomTextFieldState extends State<CustomTextField> {
           decoration: InputDecoration(
             hintText: widget.hint,
             hintStyle: TextStyle(
-              color: Colors.grey[400],
+              color: AppColors.textHint,
               fontSize: 14,
             ),
             errorText: widget.errorText,
             prefixIcon: widget.prefixIcon != null
-                ? Icon(widget.prefixIcon, color: AppColors.primary)
+                ? Icon(widget.prefixIcon, color: AppColors.accent)
                 : null,
             suffixIcon: _buildSuffixIcon(),
             filled: true,
-            fillColor: widget.enabled ? Colors.grey[50] : Colors.grey[200],
+            fillColor: widget.enabled ? AppColors.surfaceAlt : AppColors.border,
             border: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(8),
-              borderSide: BorderSide(color: Colors.grey[300]!),
+              borderRadius: BorderRadius.circular(14),
+              borderSide: BorderSide(color: AppColors.border),
             ),
             enabledBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(8),
-              borderSide: BorderSide(color: Colors.grey[300]!),
+              borderRadius: BorderRadius.circular(14),
+              borderSide: BorderSide(color: AppColors.border),
             ),
             focusedBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(8),
-              borderSide: BorderSide(color: AppColors.primary, width: 2),
+              borderRadius: BorderRadius.circular(14),
+              borderSide: BorderSide(color: AppColors.accent, width: 1.6),
             ),
             errorBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(8),
+              borderRadius: BorderRadius.circular(14),
               borderSide: BorderSide(color: AppColors.error, width: 2),
             ),
             focusedErrorBorder: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(8),
+              borderRadius: BorderRadius.circular(14),
               borderSide: BorderSide(color: AppColors.error, width: 2),
             ),
             contentPadding: const EdgeInsets.symmetric(
@@ -125,7 +126,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
       return IconButton(
         icon: Icon(
           _obscureText ? Icons.visibility_outlined : Icons.visibility_off_outlined,
-          color: Colors.grey[600],
+          color: AppColors.textSecondary,
         ),
         onPressed: () {
           setState(() {
@@ -135,7 +136,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
       );
     } else if (widget.suffixIcon != null) {
       return IconButton(
-        icon: Icon(widget.suffixIcon, color: Colors.grey[600]),
+        icon: Icon(widget.suffixIcon, color: AppColors.textSecondary),
         onPressed: widget.onSuffixIconTap,
       );
     }

@@ -3,85 +3,94 @@ import 'package:flutter/material.dart';
 /// App Colors
 /// Centralized color palette for consistency
 class AppColors {
+  // ZMIS 2050 palette: deep space background, glass surfaces, neon accents.
+
   // ============ Primary Colors ============
-  static const Color primary = Color(0xFF1976D2);
-  static const Color primaryDark = Color(0xFF115293);
-  static const Color primaryLight = Color(0xFF4791DB);
+  static const Color primary = Color(0xFF2F7BFF); // electric blue
+  static const Color primaryDark = Color(0xFF1B4FD8);
+  static const Color primaryLight = Color(0xFF6FA6FF);
+  static const Color accent = Color(0xFF00E5FF); // neon cyan
+  static const Color accentViolet = Color(0xFF9D6BFF);
 
   // ============ Secondary Colors ============
-  static const Color secondary = Color(0xFF388E3C);
-  static const Color secondaryDark = Color(0xFF00600F);
-  static const Color secondaryLight = Color(0xFF6ABF69);
+  static const Color secondary = Color(0xFF9D6BFF);
+  static const Color secondaryDark = Color(0xFF6C3EF5);
+  static const Color secondaryLight = Color(0xFFC3A6FF);
 
   // ============ Status Colors ============
-  static const Color success = Color(0xFF4CAF50);
-  static const Color warning = Color(0xFFFFA000);
-  static const Color error = Color(0xFFF44336);
-  static const Color info = Color(0xFF2196F3);
+  static const Color success = Color(0xFF00E09A);
+  static const Color warning = Color(0xFFFFB020);
+  static const Color error = Color(0xFFFF4D8D);
+  static const Color info = Color(0xFF4DA3FF);
 
   // ============ Neutral Colors ============
   static const Color white = Color(0xFFFFFFFF);
   static const Color black = Color(0xFF000000);
-  static const Color grey = Color(0xFF9E9E9E);
-  static const Color greyLight = Color(0xFFE0E0E0);
-  static const Color greyDark = Color(0xFF616161);
+  static const Color grey = Color(0xFF8FA3C7);
+  static const Color greyLight = Color(0x1FFFFFFF);
+  static const Color greyDark = Color(0xFF5B6B8C);
 
   // ============ Background Colors ============
-  static const Color background = Color(0xFFF5F5F5);
-  static const Color surface = Color(0xFFFFFFFF);
-  static const Color card = Color(0xFFFFFFFF);
+  static const Color background = Color(0xFF050816);
+  static const Color backgroundDeep = Color(0xFF02040C);
+  static const Color surface = Color(0xFF0C1328);
+  static const Color card = Color(0xB30F1832); // translucent glass
+  static const Color surfaceAlt = Color(0x12FFFFFF);
+  static const Color border = Color(0x2E7FD4FF);
+  static const Color borderStrong = Color(0x5500E5FF);
 
   // ============ Text Colors ============
-  static const Color textPrimary = Color(0xFF212121);
-  static const Color textSecondary = Color(0xFF757575);
-  static const Color textHint = Color(0xFFBDBDBD);
+  static const Color textPrimary = Color(0xFFEAF2FF);
+  static const Color textSecondary = Color(0xFF8FA3C7);
+  static const Color textHint = Color(0xFF55657F);
   static const Color textWhite = Color(0xFFFFFFFF);
 
   // ============ Role-specific Colors ============
-  static const Color adminColor = Color(0xFF9C27B0); // Purple
-  static const Color regulatorColor = Color(0xFF3F51B5); // Indigo
-  static const Color analystColor = Color(0xFF00BCD4); // Cyan
-  static const Color inspectorColor = Color(0xFF4CAF50); // Green
+  static const Color adminColor = Color(0xFFB388FF); // violet
+  static const Color regulatorColor = Color(0xFF4DA3FF); // blue
+  static const Color analystColor = Color(0xFF00E5FF); // cyan
+  static const Color inspectorColor = Color(0xFF00E09A); // green
 
   // ============ Mineral Colors (for charts) ============
-  static const Color copperColor = Color(0xFFB87333); // Copper/Brown
-  static const Color cobaltColor = Color(0xFF0047AB); // Cobalt Blue
-  static const Color goldColor = Color(0xFFFFD700); // Gold
-  static const Color emeraldColor = Color(0xFF50C878); // Emerald Green
-  static const Color manganeseColor = Color(0xFF9966CC); // Purple
-  static const Color limestoneColor = Color(0xFFD3D3D3); // Light Grey
+  static const Color copperColor = Color(0xFFFF8A4C);
+  static const Color cobaltColor = Color(0xFF4D7CFF);
+  static const Color goldColor = Color(0xFFFFD54A);
+  static const Color emeraldColor = Color(0xFF00E09A);
+  static const Color manganeseColor = Color(0xFFC77DFF);
+  static const Color limestoneColor = Color(0xFFB8C4DA);
 
   // ============ Chart Colors ============
   static const List<Color> chartColors = [
-    Color(0xFF1976D2), // Blue
-    Color(0xFF388E3C), // Green
-    Color(0xFFFFA000), // Amber
-    Color(0xFFD32F2F), // Red
-    Color(0xFF7B1FA2), // Purple
-    Color(0xFF0097A7), // Cyan
-    Color(0xFFF57C00), // Orange
-    Color(0xFF5D4037), // Brown
+    Color(0xFF00E5FF),
+    Color(0xFF9D6BFF),
+    Color(0xFF00E09A),
+    Color(0xFFFFB020),
+    Color(0xFFFF4D8D),
+    Color(0xFF4DA3FF),
+    Color(0xFFFF8A4C),
+    Color(0xFFC77DFF),
   ];
 
   // ============ Gradient Colors ============
   static const List<Color> primaryGradient = [
-    Color(0xFF1976D2),
-    Color(0xFF2196F3),
+    Color(0xFF00E5FF),
+    Color(0xFF2F7BFF),
+    Color(0xFF9D6BFF),
   ];
 
   static const List<Color> successGradient = [
-    Color(0xFF388E3C),
-    Color(0xFF4CAF50),
+    Color(0xFF00E09A),
+    Color(0xFF00B4D8),
   ];
 
   static const List<Color> warningGradient = [
-    Color(0xFFF57C00),
-    Color(0xFFFFA000),
+    Color(0xFFFF8A4C),
+    Color(0xFFFFB020),
   ];
 
   static const List<Color> errorGradient = [
-    Color(0xFFC62828),
-    Color(0xFFF44336),
+    Color(0xFFFF4D8D),
+    Color(0xFFB04DFF),
   ];
 
   // ============ Status Colors by String ============
@@ -149,7 +158,7 @@ class AppColors {
       case 'medium':
         return warning;
       case 'high':
-        return Color(0xFFFF5722); // Deep Orange
+        return const Color(0xFFFF8A4C);
       case 'critical':
         return error;
       default:

@@ -10,6 +10,7 @@ import 'providers/analytics_provider.dart';
 import 'providers/forecast_provider.dart';
 import 'providers/theme_provider.dart';
 import 'utils/logger.dart';
+import 'widgets/futuristic/cosmic_background.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -51,6 +52,7 @@ class MyApp extends StatelessWidget {
             initialRoute: AppRoutes.splash,
             onGenerateRoute: AppRoutes.generateRoute,
             routes: AppRoutes.getRoutes(),
+            builder: (context, child) => CosmicBackground(child: child),
           );
         },
       ),

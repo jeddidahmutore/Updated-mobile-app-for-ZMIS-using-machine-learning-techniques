@@ -39,7 +39,7 @@ class RevenueLineChart extends StatelessWidget {
               style: const TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 20),
@@ -53,7 +53,7 @@ class RevenueLineChart extends StatelessWidget {
                     horizontalInterval: _calculateYInterval(),
                     getDrawingHorizontalLine: (value) {
                       return FlLine(
-                        color: Colors.grey.shade200,
+                        color: AppColors.border,
                         strokeWidth: 1,
                       );
                     },
@@ -89,13 +89,13 @@ class RevenueLineChart extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(Icons.show_chart, size: 48, color: Colors.grey.shade400),
+            Icon(Icons.show_chart, size: 48, color: AppColors.textHint),
             const SizedBox(height: 12),
             Text(
               'No data available',
               style: TextStyle(
                 fontSize: 14,
-                color: Colors.grey.shade600,
+                color: AppColors.textSecondary,
               ),
             ),
           ],
@@ -121,7 +121,7 @@ class RevenueLineChart extends StatelessWidget {
                   data[index].label,
                   style: const TextStyle(
                     fontSize: 10,
-                    color: Colors.black54,
+                    color: AppColors.textSecondary,
                   ),
                 ),
               );
@@ -139,7 +139,7 @@ class RevenueLineChart extends StatelessWidget {
               _formatYValue(value),
               style: const TextStyle(
                 fontSize: 10,
-                color: Colors.black54,
+                color: AppColors.textSecondary,
               ),
             );
           },

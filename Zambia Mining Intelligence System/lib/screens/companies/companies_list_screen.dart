@@ -96,8 +96,6 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
       appBar: AppBar(
         title: const Text('Mining Companies'),
         centerTitle: true,
-        backgroundColor: AppColors.primary,
-        foregroundColor: Colors.white,
         actions: [
           IconButton(
             icon: const Icon(Icons.filter_list_off),
@@ -177,7 +175,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
   Widget _buildSearchBar() {
     return Container(
       padding: const EdgeInsets.all(16),
-      color: Colors.white,
+      color: AppColors.card,
       child: TextField(
         controller: _searchController,
         decoration: InputDecoration(
@@ -194,18 +192,18 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
               : null,
           border: OutlineInputBorder(
             borderRadius: BorderRadius.circular(12),
-            borderSide: BorderSide(color: Colors.grey.shade300),
+            borderSide: BorderSide(color: AppColors.border),
           ),
           enabledBorder: OutlineInputBorder(
             borderRadius: BorderRadius.circular(12),
-            borderSide: BorderSide(color: Colors.grey.shade300),
+            borderSide: BorderSide(color: AppColors.border),
           ),
           focusedBorder: OutlineInputBorder(
             borderRadius: BorderRadius.circular(12),
             borderSide: const BorderSide(color: AppColors.primary, width: 2),
           ),
           filled: true,
-          fillColor: Colors.grey.shade50,
+          fillColor: AppColors.surfaceAlt,
           contentPadding: const EdgeInsets.symmetric(vertical: 12),
         ),
         onChanged: _onSearch,
@@ -216,7 +214,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
   Widget _buildStatusFilter() {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-      color: Colors.white,
+      color: AppColors.card,
       child: Row(
         children: [
           const Text(
@@ -224,7 +222,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
             style: TextStyle(
               fontSize: 14,
               fontWeight: FontWeight.w500,
-              color: Colors.black87,
+              color: AppColors.textPrimary,
             ),
           ),
           const SizedBox(width: 12),
@@ -258,7 +256,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
       selectedColor: AppColors.primary.withAlpha(51),
       checkmarkColor: AppColors.primary,
       labelStyle: TextStyle(
-        color: isSelected ? AppColors.primary : Colors.black87,
+        color: isSelected ? AppColors.primary : AppColors.textPrimary,
         fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
       ),
     );
@@ -282,7 +280,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
               style: const TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 8),
@@ -291,7 +289,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
               textAlign: TextAlign.center,
               style: const TextStyle(
                 fontSize: 14,
-                color: Colors.black54,
+                color: AppColors.textSecondary,
               ),
             ),
             const SizedBox(height: 24),
@@ -320,7 +318,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
             Icon(
               Icons.business_outlined,
               size: 64,
-              color: Colors.grey.shade400,
+              color: AppColors.textHint,
             ),
             const SizedBox(height: 16),
             const Text(
@@ -328,7 +326,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
               style: TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 8),
@@ -339,7 +337,7 @@ class _CompaniesListScreenState extends State<CompaniesListScreen> {
               textAlign: TextAlign.center,
               style: const TextStyle(
                 fontSize: 14,
-                color: Colors.black54,
+                color: AppColors.textSecondary,
               ),
             ),
             if (_canCreateCompany()) ...[

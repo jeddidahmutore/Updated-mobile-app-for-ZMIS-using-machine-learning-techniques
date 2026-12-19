@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../widgets/futuristic/command_header.dart';
 import 'package:provider/provider.dart';
 import '../../providers/auth_provider.dart';
 import '../../providers/analytics_provider.dart';
@@ -44,8 +45,6 @@ class _RegulatorDashboardState extends State<RegulatorDashboard> {
       appBar: AppBar(
         title: const Text('Regulator Dashboard'),
         centerTitle: true,
-        backgroundColor: AppColors.getRoleColor('regulator'),
-        foregroundColor: Colors.white,
         actions: [
           IconButton(
             icon: const Icon(Icons.refresh),
@@ -72,22 +71,12 @@ class _RegulatorDashboardState extends State<RegulatorDashboard> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             // Welcome Section
-            Text(
-              'Welcome back, ${user.fullName}',
-              style: const TextStyle(
-                fontSize: 24,
-                fontWeight: FontWeight.bold,
-              ),
-            ),
-            const SizedBox(height: 8),
-            Text(
-              'Mining Regulator',
-              style: TextStyle(
-                fontSize: 16,
-                color: AppColors.getRoleColor('regulator'),
-                fontWeight: FontWeight.w600,
-              ),
-            ),
+            CommandHeader(
+                      name: user.fullName,
+                      role: 'Mining Regulator',
+                      color: AppColors.getRoleColor('regulator'),
+                      icon: Icons.gavel_rounded,
+                    ),
             const SizedBox(height: 24),
 
             // Stats Grid
@@ -100,7 +89,7 @@ class _RegulatorDashboardState extends State<RegulatorDashboard> {
                   physics: const NeverScrollableScrollPhysics(),
                   crossAxisSpacing: 16,
                   mainAxisSpacing: 16,
-                  childAspectRatio: 0.85,
+                  childAspectRatio: 1.0,
                   children: [
                     StatsCard(
                       title: 'Licensed Companies',
@@ -195,12 +184,17 @@ class _RegulatorDashboardState extends State<RegulatorDashboard> {
         children: [
           UserAccountsDrawerHeader(
             decoration: BoxDecoration(
-              color: AppColors.getRoleColor('regulator'),
+              gradient: LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: [AppColors.getRoleColor('regulator').withAlpha(150), const Color(0xFF0A1030)],
+              ),
+              border: Border(bottom: BorderSide(color: AppColors.getRoleColor('regulator').withAlpha(120))),
             ),
             accountName: Text(user.fullName),
             accountEmail: Text(user.email),
             currentAccountPicture: CircleAvatar(
-              backgroundColor: Colors.white,
+              backgroundColor: AppColors.surface,
               child: Icon(
                 Icons.verified_user,
                 color: AppColors.getRoleColor('regulator'),

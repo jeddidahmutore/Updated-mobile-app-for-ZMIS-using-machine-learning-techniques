@@ -17,8 +17,6 @@ class CompanyDetailScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Company Details'),
         centerTitle: true,
-        backgroundColor: AppColors.primary,
-        foregroundColor: Colors.white,
       ),
       body: company == null
           ? _buildNotFoundState(context)
@@ -244,7 +242,7 @@ class CompanyDetailScreen extends StatelessWidget {
                   style: const TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.bold,
-                    color: Colors.black87,
+                    color: AppColors.textPrimary,
                   ),
                 ),
               ],
@@ -283,7 +281,7 @@ class CompanyDetailScreen extends StatelessWidget {
                   style: const TextStyle(
                     fontSize: 12,
                     fontWeight: FontWeight.w500,
-                    color: Colors.black54,
+                    color: AppColors.textSecondary,
                   ),
                 ),
                 const SizedBox(height: 4),
@@ -291,7 +289,7 @@ class CompanyDetailScreen extends StatelessWidget {
                   value,
                   style: const TextStyle(
                     fontSize: 14,
-                    color: Colors.black87,
+                    color: AppColors.textPrimary,
                   ),
                   maxLines: maxLines,
                   overflow: TextOverflow.ellipsis,
@@ -322,7 +320,7 @@ class CompanyDetailScreen extends StatelessWidget {
               style: TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 8),
@@ -331,7 +329,7 @@ class CompanyDetailScreen extends StatelessWidget {
               textAlign: TextAlign.center,
               style: const TextStyle(
                 fontSize: 14,
-                color: Colors.black54,
+                color: AppColors.textSecondary,
               ),
             ),
             const SizedBox(height: 24),
@@ -360,7 +358,7 @@ class CompanyDetailScreen extends StatelessWidget {
             Icon(
               Icons.business_outlined,
               size: 64,
-              color: Colors.grey.shade400,
+              color: AppColors.textHint,
             ),
             const SizedBox(height: 16),
             const Text(
@@ -368,7 +366,7 @@ class CompanyDetailScreen extends StatelessWidget {
               style: TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: AppColors.textPrimary,
               ),
             ),
             const SizedBox(height: 24),

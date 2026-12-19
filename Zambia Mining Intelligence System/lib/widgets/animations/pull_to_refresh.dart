@@ -14,7 +14,7 @@ class MiningRefreshIndicator extends StatelessWidget {
     required this.child,
     required this.onRefresh,
     this.color = AppColors.primary,
-    this.backgroundColor = Colors.white,
+    this.backgroundColor = AppColors.surface,
   });
 
   @override
@@ -196,7 +196,7 @@ class _PullDownRefreshState extends State<PullDownRefresh> {
         RefreshIndicator(
           onRefresh: _handleRefresh,
           color: AppColors.primary,
-          backgroundColor: Colors.white,
+          backgroundColor: AppColors.surface,
           displacement: 60,
           child: widget.child,
         ),

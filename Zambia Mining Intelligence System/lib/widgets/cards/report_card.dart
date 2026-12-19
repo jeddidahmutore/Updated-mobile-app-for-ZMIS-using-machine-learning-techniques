@@ -41,7 +41,7 @@ class ReportCard extends StatelessWidget {
                       style: const TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.bold,
-                        color: Colors.black87,
+                        color: AppColors.textPrimary,
                       ),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
@@ -75,14 +75,14 @@ class ReportCard extends StatelessWidget {
                   Icon(
                     Icons.calendar_today,
                     size: 14,
-                    color: Colors.grey.shade600,
+                    color: AppColors.textSecondary,
                   ),
                   const SizedBox(width: 6),
                   Text(
                     DateFormat('MMM dd, yyyy').format(report.reportDate),
                     style: TextStyle(
                       fontSize: 12,
-                      color: Colors.grey.shade600,
+                      color: AppColors.textSecondary,
                     ),
                   ),
                 ],
@@ -126,7 +126,7 @@ class ReportCard extends StatelessWidget {
                     label: 'Total Value',
                     value:
                         '${report.currency} ${_formatCurrency(report.totalValue)}',
-                    color: Colors.black87,
+                    color: AppColors.textPrimary,
                   ),
                   _buildFinancialItem(
                     label: 'Royalty Due (${report.royaltyPercentage.toStringAsFixed(0)}%)',
@@ -203,7 +203,7 @@ class ReportCard extends StatelessWidget {
         Icon(
           icon,
           size: 16,
-          color: Colors.grey.shade600,
+          color: AppColors.textSecondary,
         ),
         const SizedBox(width: 6),
         Flexible(
@@ -214,7 +214,7 @@ class ReportCard extends StatelessWidget {
                 label,
                 style: TextStyle(
                   fontSize: 10,
-                  color: Colors.grey.shade600,
+                  color: AppColors.textSecondary,
                 ),
               ),
               Text(
@@ -222,7 +222,7 @@ class ReportCard extends StatelessWidget {
                 style: const TextStyle(
                   fontSize: 12,
                   fontWeight: FontWeight.w600,
-                  color: Colors.black87,
+                  color: AppColors.textPrimary,
                 ),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
@@ -247,7 +247,7 @@ class ReportCard extends StatelessWidget {
           label,
           style: TextStyle(
             fontSize: 11,
-            color: Colors.grey.shade600,
+            color: AppColors.textSecondary,
           ),
         ),
         const SizedBox(height: 2),
