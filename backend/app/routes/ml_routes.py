@@ -108,8 +108,8 @@ def predict_revenue():
             },
             'model_info': {
                 'model': prediction['model_used'],
-                'accuracy': '99.9993%',
-                'average_error': '$523'
+                'accuracy': 'R² > 0.99 (synthetic test data)',
+                'average_error': 'See README'
             },
             'timestamp': datetime.now().isoformat()
         }), 200
@@ -197,9 +197,9 @@ def detect_fraud():
             },
             'model_info': {
                 'model': fraud_result['model_used'],
-                'accuracy': '99.99%',
-                'recall': '100%',
-                'precision': '99.79%'
+                'accuracy': '> 0.99 (synthetic test data)',
+                'recall': 'High on synthetic data',
+                'precision': 'High on synthetic data'
             },
             'timestamp': datetime.now().isoformat()
         }
